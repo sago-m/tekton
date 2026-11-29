@@ -1,25 +1,66 @@
 {
-  "date": "2026-11-28",
-  "dailyStatement": "Don’t just watch technology change—learn enough to help guide it.",
-  "updatedAt": "2026-11-28T15:07:58+00:00",
+  "date": "2026-11-29",
+  "dailyStatement": "One new insight today can make you safer and more capable tomorrow.",
+  "updatedAt": "2026-11-29T15:10:18+00:00",
   "stories": [
     {
-      "id": "98be6a877e816947",
+      "id": "f5da9e15c2fe7add",
       "category": "cyber",
       "label": "CYBERSECURITY",
-      "time": "08:08 UTC",
-      "publishedAt": "2026-11-28T08:08:11+00:00",
-      "source": "The Hacker News",
-      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-      "description": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in respo",
-      "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email",
-      "detail": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email",
-      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizySCkvtf5mXH_3zoxzuk-QyEdUnYmspglEsVYdqRITloUFrUDZCQJcwtQG09teFmXo2IJOknOQb7CXhUpjKjGnadD6TuOIvVWIoWmKcaxb8-1uwf-3AiXZPYCFf2RzDkHNZ06d2Q5OS6AcCV7JHjTACCJH2f5aipC8vllpOwj1dSBYQJtqJ_wDc5nXQwU/s1600/pcloud.jpg",
+      "time": "14:20 UTC",
+      "publishedAt": "2026-11-29T14:20:29+00:00",
+      "source": "BleepingComputer",
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "description": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
+      "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
+      "detail": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
       "featured": true
     }
   ],
   "archive": {
+    "2026-11-28": [
+      {
+        "id": "0682af214998d416",
+        "category": "cyber",
+        "label": "CYBERSECURITY",
+        "time": "17:45 UTC",
+        "publishedAt": "2026-11-28T17:45:59+00:00",
+        "source": "BleepingComputer",
+        "title": "College Board confirms data breach after unauthorized password changes",
+        "description": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+        "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+        "detail": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+      },
+      {
+        "id": "f8b6c594d05d4108",
+        "category": "cyber",
+        "label": "CYBERSECURITY",
+        "time": "15:32 UTC",
+        "publishedAt": "2026-11-28T15:32:49+00:00",
+        "source": "BleepingComputer",
+        "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+        "description": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+        "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+        "detail": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"
+      },
+      {
+        "id": "98be6a877e816947",
+        "category": "cyber",
+        "label": "CYBERSECURITY",
+        "time": "08:08 UTC",
+        "publishedAt": "2026-11-28T08:08:11+00:00",
+        "source": "The Hacker News",
+        "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+        "description": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in respo",
+        "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email",
+        "detail": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email",
+        "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizySCkvtf5mXH_3zoxzuk-QyEdUnYmspglEsVYdqRITloUFrUDZCQJcwtQG09teFmXo2IJOknOQb7CXhUpjKjGnadD6TuOIvVWIoWmKcaxb8-1uwf-3AiXZPYCFf2RzDkHNZ06d2Q5OS6AcCV7JHjTACCJH2f5aipC8vllpOwj1dSBYQJtqJ_wDc5nXQwU/s1600/pcloud.jpg"
+      }
+    ],
     "2026-11-27": [
       {
         "id": "dfa374b101675a2c",

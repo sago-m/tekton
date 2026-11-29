@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-11-28T15:07:57+00:00",
+  "updatedAt": "2026-11-29T15:10:17+00:00",
   "videos": [
+    {
+      "id": "iR4Cy-RURbo",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "Why AI Agents Need Sandboxes for Security & Access Control",
+      "description": "Learn more about AI Agent Security here → Giving AI agents more access also creates more risk. Legare Kerrison explains how sandboxes protect AI agents with default-deny policies, secret isolation, and access controls. Learn how sandboxing limits prompt inject",
+      "summary": "Learn more about AI Agent Security here → Giving AI agents more access also creates more risk. Legare Kerrison explains how sandboxes protect AI agents with default-deny policies, secret isolation, and access controls. Learn how sandboxing limits prompt injection and protects production systems. 00:00 – See Why Powerful AI Agents Create Security Risk 00:30 – Understand Prompt Injection Against AI Agents 00:56 – Sandbox AI Agents with Policy Controls 01:32 – Restrict Agent Access with Default Deny 02:14 – Protect AI Agent Secrets and Credentials 03:14 – Enforce AI Agent Policies with a Supervisor 04:10 – Manage Agent Sandboxes from a Gateway 04:35 – Deploy Sandboxes Across Containers and Kubernetes 05:00 – Monitor and Update AI Agent Policies 05:36 – Keep AI Agents Inside Their Security Boundary AI news moves fast. Sign up for a monthly ne",
+      "thumbnail": "https://i2.ytimg.com/vi/iR4Cy-RURbo/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=iR4Cy-RURbo",
+      "publishedAt": "2026-11-29T12:00:11+00:00"
+    },
+    {
+      "id": "n8V1TlUGGc4",
+      "category": "cyber",
+      "source": "John Hammond",
+      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
+      "title": "Minecraft Malware Lab",
+      "description": "I've been pushing this Minecraft security research project quite a bit further. There's now real infrastructure behind the experiment, and we're working out how to make the game interface useful for malware research. Watch the full video:",
+      "summary": "I've been pushing this Minecraft security research project quite a bit further. There's now real infrastructure behind the experiment, and we're working out how to make the game interface useful for malware research. Watch the full video:",
+      "thumbnail": "https://i3.ytimg.com/vi/n8V1TlUGGc4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=n8V1TlUGGc4",
+      "publishedAt": "2026-11-28T17:46:27+00:00"
+    },
     {
       "id": "8zo0sFIhTPI",
       "category": "ai",
@@ -264,30 +288,6 @@
       "thumbnail": "https://i2.ytimg.com/vi/-m7pPKq-f2o/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=-m7pPKq-f2o",
       "publishedAt": "2026-11-16T18:22:21+00:00"
-    },
-    {
-      "id": "iv32wI3MBpw",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "Software Supply Chain Security: What AI Coding Changes",
-      "description": "Learn more about Supply Chain Security here → Your code is only part of what reaches production. Cedric Clyburn explains how dependencies, CI/CD pipelines, open source, and AI-generated code expand the software supply chain. Learn how SBOMs, automated checks, ",
-      "summary": "Learn more about Supply Chain Security here → Your code is only part of what reaches production. Cedric Clyburn explains how dependencies, CI/CD pipelines, open source, and AI-generated code expand the software supply chain. Learn how SBOMs, automated checks, independent review, and provenance reduce risk. 00:00 – See What Really Enters Your Application 01:00 – Define the Modern Software Supply Chain 02:02 – Understand Dependency Risk with Log4j 03:03 – Protect Package Registries from Ecosystem Poisoning 04:00 – See How Build Pipelines Become Attack Vectors 04:47 – Treat AI Coding Agents as Software Suppliers 06:01 – Shift Software Supply Chain Security Left 06:31 – Build an SBOM for Every Application 07:04 – Automate Security Checks and Verify AI Code 08:08 – Prove Software Provenance Before Production AI news moves fast. Sign up for a m",
-      "thumbnail": "https://i2.ytimg.com/vi/iv32wI3MBpw/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=iv32wI3MBpw",
-      "publishedAt": "2026-11-16T14:45:14+00:00"
-    },
-    {
-      "id": "K6ffYKrlPdU",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "AI Model Debugging: Find the First Divergence Across AI Accelerators",
-      "description": "Learn more about AI Debugging here → The same AI model can produce different results across accelerators. Kaoutar El Maghraoui explains AI model debugging by finding the first observed divergence between executions. Learn how tensor comparisons, tolerances, an",
-      "summary": "Learn more about AI Debugging here → The same AI model can produce different results across accelerators. Kaoutar El Maghraoui explains AI model debugging by finding the first observed divergence between executions. Learn how tensor comparisons, tolerances, and minimal tests help isolate failures. 00:00 – Debug Different AI Model Results Across Accelerators 00:53 – Trace Errors Through the AI Software Stack 02:40 – Separate Expected Variation from Correctness Bugs 03:05 – See How Small Differences Propagate Through Models 04:45 – Localize the Difference Before Diagnosing It 05:52 – Build a Validated Reference Execution 06:50 – Find the First Observed Divergence 08:42 – Compare Tensors with Numerical Tolerances 10:23 – Isolate the Operation with a Minimal Test 12:32 – Turn the Fix into a Regression Test Continue your education in the cours",
-      "thumbnail": "https://i4.ytimg.com/vi/K6ffYKrlPdU/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=K6ffYKrlPdU",
-      "publishedAt": "2026-11-15T12:00:36+00:00"
     }
   ]
 }
