@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-11-29T15:10:17+00:00",
+  "updatedAt": "2026-11-30T18:30:20+00:00",
   "videos": [
+    {
+      "id": "sJf0dOU2JJs",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "Why \"Fixing\" Vulnerabilities Fails",
+      "description": "Patching vulnerabilities isn't always simple. One fix can break 300 legacy apps. Discover why 'fixing' security is more complex than it seems. --------------------------------------------------------------------------------------------------------- Find us on ",
+      "summary": "Patching vulnerabilities isn't always simple. One fix can break 300 legacy apps. Discover why 'fixing' security is more complex than it seems. --------------------------------------------------------------------------------------------------------- Find us on YouTube: 🔵 IBM Technology: 🔵 IBM: 🔵 IBM Developer:",
+      "thumbnail": "https://i4.ytimg.com/vi/sJf0dOU2JJs/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=sJf0dOU2JJs",
+      "publishedAt": "2026-11-30T17:00:11+00:00"
+    },
+    {
+      "id": "abDF1dmWFdE",
+      "category": "cyber",
+      "source": "John Hammond",
+      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
+      "title": "We Hacked a Water Tower",
+      "description": "Use Keeper Security's Developer Center to keep your team and AI agents in check: Check out Dahvid and his channel: Learn Cybersecurity and more with Just Hacking Training: See what else I'm up to with: ℹ️ Resources: See what cybersecurity events are happening:",
+      "summary": "Use Keeper Security's Developer Center to keep your team and AI agents in check: Check out Dahvid and his channel: Learn Cybersecurity and more with Just Hacking Training: See what else I'm up to with: ℹ️ Resources: See what cybersecurity events are happening: Learn how to code with CodeCrafters: Host your own VPN with OpenVPN: Get Blue Team Training and SOC Analyst Certifications with CyberDefenders:",
+      "thumbnail": "https://i2.ytimg.com/vi/abDF1dmWFdE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=abDF1dmWFdE",
+      "publishedAt": "2026-11-30T16:00:10+00:00"
+    },
+    {
+      "id": "A4mVHSblhXM",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "AI Coding Agents: Can You Trust the Code Enough to Ship?",
+      "description": "Learn more about Code Governance here → AI can generate code fast, but can you trust it? Sam Anthony explains how validation and governance help teams verify AI coding agents across testing, security, requirements, and outcomes. Learn what AI-generated code ne",
+      "summary": "Learn more about Code Governance here → AI can generate code fast, but can you trust it? Sam Anthony explains how validation and governance help teams verify AI coding agents across testing, security, requirements, and outcomes. Learn what AI-generated code needs before it's ready to ship. 00:00 – Ask If AI-Generated Code Is Ready to Ship 01:04 – Govern AI Coding Agents Across the SDLC 01:37 – Build Guardrails and Validation Into Development 02:16 – Validate AI Outcomes, Not Just Code Outputs 02:48 – Scale Verification with AI Agent Autonomy 03:33 – Make AI Governance Continuous 03:56 – Catch AI-Generated Bugs Earlier 04:41 – Validate Every Feature, Commit & Pull Request 05:01 – Use Governance to Ship AI Code Faster 05:28 – Move AI Code from Prompt to Production AI news moves fast. Sign up for a monthly newsletter for AI updates from IBM",
+      "thumbnail": "https://i2.ytimg.com/vi/A4mVHSblhXM/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=A4mVHSblhXM",
+      "publishedAt": "2026-11-30T12:00:21+00:00"
+    },
     {
       "id": "iR4Cy-RURbo",
       "category": "ai",
@@ -252,42 +288,6 @@
       "thumbnail": "https://i4.ytimg.com/vi/w9VqhLZhRks/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=w9VqhLZhRks",
       "publishedAt": "2026-11-18T17:00:25+00:00"
-    },
-    {
-      "id": "Bn8DhYpy-qI",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "Grok Build leaks apps and Outlook goes dark worldwide",
-      "description": "Visit Security Intelligence podcast page to get more AI content → What happens when your private AI app isn't so private? This week on Security Intelligence, Austin Zeizel, Sophie Cunningham and Bryan Clark join host Patrick Austin to unpack this week's cybers",
-      "summary": "Visit Security Intelligence podcast page to get more AI content → What happens when your private AI app isn't so private? This week on Security Intelligence, Austin Zeizel, Sophie Cunningham and Bryan Clark join host Patrick Austin to unpack this week's cybersecurity news. First, Claroc finds tens of thousands of Grok Build apps open to anyone who knew where to look, exposing business plans, medical results and employee IDs. The panel asks why secure defaults still aren’t the default. Then, a Microsoft 365 outage takes Outlook offline for users around the world. You can’t control when a major provider goes down, but you can control what happens next. Finally, Shinobi Security researchers rebuild a real wind farm attack and turn two AI models loose on it. The original attackers needed 11 days. The models needed two hours, and one threatene",
-      "thumbnail": "https://i3.ytimg.com/vi/Bn8DhYpy-qI/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Bn8DhYpy-qI",
-      "publishedAt": "2026-11-18T09:30:38+00:00"
-    },
-    {
-      "id": "0MvcuIrects",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "Is AI Really Superintelligence? ANI, AGI & ASI Explained",
-      "description": "Learn more about Artificial Superintelligence? here → Is today’s AI truly superintelligent, or are we overstating its capabilities? Jeff Crume explains intelligence through perception, thinking, learning, and action, then compares ANI, AGI, and ASI. Learn why ",
-      "summary": "Learn more about Artificial Superintelligence? here → Is today’s AI truly superintelligent, or are we overstating its capabilities? Jeff Crume explains intelligence through perception, thinking, learning, and action, then compares ANI, AGI, and ASI. Learn why current AI remains narrow and why greater capability demands security, governance, testing, and human control. 00:00 – Ask If AI Is Really Superintelligence 00:29 – Define What Intelligence Actually Means 02:23 – Understand Perception in Intelligent Systems 03:31 – Explore AI Thinking and Reasoning 04:28 – See How Intelligent Systems Learn 05:29 – Turn Intelligence into Action 06:41 – Define Artificial Intelligence 07:27 – Compare ANI, AGI & ASI 10:21 – See Why Today’s AI Is Not Superintelligent 11:01 – Control AI Capability with Safety and Governance AI news moves fast. Sign up for",
-      "thumbnail": "https://i1.ytimg.com/vi/0MvcuIrects/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=0MvcuIrects",
-      "publishedAt": "2026-11-17T12:00:39+00:00"
-    },
-    {
-      "id": "-m7pPKq-f2o",
-      "category": "cyber",
-      "source": "John Hammond",
-      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
-      "title": "Minecraft Malware Research",
-      "description": "I've been experimenting with using Minecraft as an interface for malware research. I bring a hunt-derived sample into a contained sandbox, keep the VM running, and interact with the environment through an agent. It's a pretty unusual workflow, but that's part ",
-      "summary": "I've been experimenting with using Minecraft as an interface for malware research. I bring a hunt-derived sample into a contained sandbox, keep the VM running, and interact with the environment through an agent. It's a pretty unusual workflow, but that's part of the fun. Watch the full video:",
-      "thumbnail": "https://i2.ytimg.com/vi/-m7pPKq-f2o/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=-m7pPKq-f2o",
-      "publishedAt": "2026-11-16T18:22:21+00:00"
     }
   ]
 }
