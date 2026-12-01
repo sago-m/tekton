@@ -533,10 +533,10 @@ def update_podcasts() -> None:
     PODCAST_FILE.write_text(json.dumps({
         "updatedAt": dt.datetime.now(UTC).replace(microsecond=0).isoformat(),
         "episodes": episodes,
-    }, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Collected {len(episodes)} latest podcast episode(s).")
     if errors:
-        print("Some podcasts could not be refreshed:\\n" + "\\n".join(errors), file=sys.stderr)
+        print("Some podcasts could not be refreshed:\\n" + "\n".join(errors), file=sys.stderr)
 
 
 def update_videos(today: dt.date) -> None:
