@@ -424,11 +424,11 @@ def fetch_youtube_channel(name: str, category: str, channel_id: str) -> list[dic
 
 def transcript_sentences(text: str, limit: int = 6) -> list[str]:
     """Choose representative transcript sentences for a concise episode review."""
-    cleaned = re.sub(r"(?i)\\[(music|applause|laughter|inaudible)\\]", " ", text or "")
-    cleaned = re.sub(r"\\s+", " ", cleaned).strip()
+    cleaned = re.sub(r"(?i)\[(music|applause|laughter|inaudible)\]", " ", text or "")
+    cleaned = re.sub(r"\s+", " ", cleaned).strip()
     sentences = []
     seen = set()
-    for part in re.split(r"(?<=[.!?])\\s+", cleaned):
+    for part in re.split(r"(?<=[.!?])\s+", cleaned):
         sentence = part.strip(" -–|")
         words = re.findall(r"[A-Za-z][A-Za-z'-]{2,}", sentence)
         key = re.sub(r"[^a-z0-9]+", " ", sentence.lower()).strip()
@@ -471,7 +471,7 @@ def make_podcast_summary(transcript: str, description: str, title: str, channel:
     description_points = transcript_sentences(description, limit=4)
     if not description_points:
         description_points = [sentence.strip() for sentence in
-                              re.split(r"(?<=[.!?])\\s+", fallback)
+                              re.split(r"(?<=[.!?])\s+", fallback)
                               if len(sentence.strip()) > 35][:4]
     return fallback[:1100], description_points, "description"
 
