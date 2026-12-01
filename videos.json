@@ -1,6 +1,78 @@
 {
-  "updatedAt": "2026-11-30T18:30:20+00:00",
+  "updatedAt": "2026-12-01T19:01:08+00:00",
   "videos": [
+    {
+      "id": "J1DpMXlboWA",
+      "category": "cyber",
+      "source": "John Hammond",
+      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
+      "title": "Minecraft Meets Infosec",
+      "description": "I've been exploring a pretty unconventional way to approach security research. The more I work on this Minecraft project, the more interesting the possibilities become. There's a lot of room to experiment when you rethink what an interface for security tooling",
+      "summary": "I've been exploring a pretty unconventional way to approach security research. The more I work on this Minecraft project, the more interesting the possibilities become. There's a lot of room to experiment when you rethink what an interface for security tooling could look like. Watch the full video:",
+      "thumbnail": "https://i3.ytimg.com/vi/J1DpMXlboWA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=J1DpMXlboWA",
+      "publishedAt": "2026-12-01T18:26:47+00:00"
+    },
+    {
+      "id": "cmRi26X8i00",
+      "category": "cyber",
+      "source": "John Hammond",
+      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
+      "title": "ContinuumCon in 2027!",
+      "description": "Just Hacking Training livestream with Anthony Bendas for ContinuumCon in 2027!",
+      "summary": "Just Hacking Training livestream with Anthony Bendas for ContinuumCon in 2027!",
+      "thumbnail": "https://i4.ytimg.com/vi/cmRi26X8i00/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=cmRi26X8i00",
+      "publishedAt": "2026-12-01T18:04:26+00:00"
+    },
+    {
+      "id": "OMJP67YRNXc",
+      "category": "ai",
+      "source": "Google DeepMind",
+      "channelUrl": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "title": "CellGemma: Simulating how cells respond to drugs",
+      "description": "Taking a new drug from conception to approval can take 10 to 15 years and cost more than a billion dollars. CellGemma is an open AI model that simulates how cells respond to drugs and other biological perturbations in silico, turning months of physical trial a",
+      "summary": "Taking a new drug from conception to approval can take 10 to 15 years and cost more than a billion dollars. CellGemma is an open AI model that simulates how cells respond to drugs and other biological perturbations in silico, turning months of physical trial and error into hours on a single GPU. It works by representing a cell's RNA gene expression in text format and sorting genes by expression count, enabling it to learn cellular states and predict responses to interventions before entering the wet lab. In a research collaboration with cellular immunologist Daniel Baker, PhD at the University of Pennsylvania, Google DeepMind researchers ran a large virtual screen using CellGemma to look for drugs and gene targets that could increase expression of GPNMB—a protective protein against cellular stress—on thyroid cancer cells, turning GPNMB-ne",
+      "thumbnail": "https://i4.ytimg.com/vi/OMJP67YRNXc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=OMJP67YRNXc",
+      "publishedAt": "2026-12-01T17:05:42+00:00"
+    },
+    {
+      "id": "1rQEGKjcVEM",
+      "category": "cyber",
+      "source": "Computerphile",
+      "channelUrl": "https://www.youtube.com/channel/UC9-y-6csu5WGm29I7JiwpnA",
+      "title": "Is Bank Encryption Broken? - Computerphile",
+      "description": "The latest revelation from the AI labs suggested there's a way to break lattice encryption, but as Mike explains, it's very much an academic problem! Paper: Response from the cryptography community: Shor's Algorithm for Quantum Computing: Computerphile is supp",
+      "summary": "The latest revelation from the AI labs suggested there's a way to break lattice encryption, but as Mike explains, it's very much an academic problem! Paper: Response from the cryptography community: Shor's Algorithm for Quantum Computing: Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: This video was filmed and edited by Sean Riley. Computerphile is a sister project to Brady Haran's Numberphile. More at",
+      "thumbnail": "https://i2.ytimg.com/vi/1rQEGKjcVEM/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=1rQEGKjcVEM",
+      "publishedAt": "2026-12-01T16:37:34+00:00"
+    },
+    {
+      "id": "c9PXZNY2zQ8",
+      "category": "cyber",
+      "source": "John Hammond",
+      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
+      "title": "Payload Podcast 013 - Catchup",
+      "description": "Learn Cybersecurity and more with Just Hacking Training: See what else I'm up to with: ℹ️ Resources: See what cybersecurity events are happening: Learn how to code with CodeCrafters: Host your own VPN with OpenVPN: Get Blue Team Training and SOC Analyst Certif",
+      "summary": "Learn Cybersecurity and more with Just Hacking Training: See what else I'm up to with: ℹ️ Resources: See what cybersecurity events are happening: Learn how to code with CodeCrafters: Host your own VPN with OpenVPN: Get Blue Team Training and SOC Analyst Certifications with CyberDefenders:",
+      "thumbnail": "https://i4.ytimg.com/vi/c9PXZNY2zQ8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=c9PXZNY2zQ8",
+      "publishedAt": "2026-12-01T16:27:26+00:00"
+    },
+    {
+      "id": "j04HOCQgRrA",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "Can You Prove What Data Your AI Is Using?",
+      "description": "Learn more about Data Provenance here → Your AI cited a source, but was it real? Martin Keen explains how pretraining, fine-tuning, RAG, prompts, and tools supply data to AI models. Learn how visibility, lineage, residency, and evidence improve AI traceability",
+      "summary": "Learn more about Data Provenance here → Your AI cited a source, but was it real? Martin Keen explains how pretraining, fine-tuning, RAG, prompts, and tools supply data to AI models. Learn how visibility, lineage, residency, and evidence improve AI traceability and trust. 00:00 – Question Where AI Gets Its Answers 00:41 – Identify the 4 Sources of AI Data 01:09 – Trace Pretraining and Fine-Tuning Data 01:58 – Retrieve AI Context with RAG 02:42 – Add Prompts and Tool Data to AI Context 03:11 – Attribute AI Answers to the Context Window 03:50 – Understand the Limits of Training Data Attribution 05:16 – Build AI Trust with 5 Data Controls 05:31 – Add Visibility and Lineage to RAG Data 07:54 – Track Residency, Evidence & Trust AI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → AI was used in the creation of the tran",
+      "thumbnail": "https://i3.ytimg.com/vi/j04HOCQgRrA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=j04HOCQgRrA",
+      "publishedAt": "2026-12-01T12:00:16+00:00"
+    },
     {
       "id": "sJf0dOU2JJs",
       "category": "ai",
@@ -216,78 +288,6 @@
       "thumbnail": "https://i2.ytimg.com/vi/Y6npte_lEKU/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Y6npte_lEKU",
       "publishedAt": "2026-11-20T09:30:19+00:00"
-    },
-    {
-      "id": "FORdPIWOH5k",
-      "category": "ai",
-      "source": "Google DeepMind",
-      "channelUrl": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "title": "Is Gemini our path to AGI?",
-      "description": "Seven years after their last conversation at Google DeepMind’s London office, Professor Hannah Fry reunites with Koray Kavukcuoglu, SVP at Google DeepMind and Chief AI Architect at Google. Back then, DeepMind was focused on specialized breakthroughs; today, Ko",
-      "summary": "Seven years after their last conversation at Google DeepMind’s London office, Professor Hannah Fry reunites with Koray Kavukcuoglu, SVP at Google DeepMind and Chief AI Architect at Google. Back then, DeepMind was focused on specialized breakthroughs; today, Koray is leading the charge toward general-purpose intelligence with Gemini. In this episode, they discuss why real-world products are essential to building artificial general intelligence (AGI), how Gemini’s architecture continuously evolves, and the topic on everyone's mind: recursive self-improvement (RSI). Timecodes: 00:00 Introduction 01:26 Evolution of Google DeepMind 04:41 Products as a path to AGI 13:01 Architectures and models 24:40 Recursive self improvement 30:50 Safety and agent teams 40:35 Benchmarks ___ Subscribe to our channel Find us on X Follow us on Instagram Add us o",
-      "thumbnail": "https://i3.ytimg.com/vi/FORdPIWOH5k/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=FORdPIWOH5k",
-      "publishedAt": "2026-11-19T19:58:06+00:00"
-    },
-    {
-      "id": "eoE8WQALJrc",
-      "category": "cyber",
-      "source": "John Hammond",
-      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
-      "title": "Minecraft Malware Lab",
-      "description": "What happens when you bring a malware research environment into Minecraft? I'm exploring how to connect the game to real analysis infrastructure, including MWDB, and turn an unconventional interface into something genuinely useful. Watch the full video:",
-      "summary": "What happens when you bring a malware research environment into Minecraft? I'm exploring how to connect the game to real analysis infrastructure, including MWDB, and turn an unconventional interface into something genuinely useful. Watch the full video:",
-      "thumbnail": "https://i2.ytimg.com/vi/eoE8WQALJrc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=eoE8WQALJrc",
-      "publishedAt": "2026-11-19T16:50:42+00:00"
-    },
-    {
-      "id": "4LINhsEZEDI",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "4 Types of AI Agent Loops: From Human-Led to Autonomous",
-      "description": "Learn more about Loop Engineering here → Not every AI agent should have the same autonomy. Martin Keen explains four AI agent loops: interactive, delegated, scheduled, and event-driven. Learn how goals, triggers, stopping conditions, and human review shape eac",
-      "summary": "Learn more about Loop Engineering here → Not every AI agent should have the same autonomy. Martin Keen explains four AI agent loops: interactive, delegated, scheduled, and event-driven. Learn how goals, triggers, stopping conditions, and human review shape each agentic workflow. 00:00 – Understand How AI Agent Loops Work 00:19 – Follow the Goal, Act, Observe & Adjust Cycle 01:12 – Decide Who Controls the AI Agent Loop 01:31 – Use Interactive Loops for Human-Led Tasks 03:30 – Delegate Stopping Conditions to AI 05:17 – Schedule Recurring AI Agent Workflows 06:40 – Trigger AI Agent Loops with Events 07:15 – Review AI Work with a Second Agent 08:01 – Escalate Agent Exceptions to Humans 08:32 – Compare the 4 Types of AI Agent Loops AI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → Correction: The event-driven loop",
-      "thumbnail": "https://i1.ytimg.com/vi/4LINhsEZEDI/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=4LINhsEZEDI",
-      "publishedAt": "2026-11-19T12:00:08+00:00"
-    },
-    {
-      "id": "pVc6KkjeCfU",
-      "category": "ai",
-      "source": "Google DeepMind",
-      "channelUrl": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "title": "Behind the scenes with Genie 4",
-      "description": "Go behind the scenes of our recent Genie 4 film as we explore our most realistic and interactive world model yet. Instead of generating static video, Genie 4 simulates dynamic worlds in real time. Watch how our team used Genie 4 and Project Genie to turn text ",
-      "summary": "Go behind the scenes of our recent Genie 4 film as we explore our most realistic and interactive world model yet. Instead of generating static video, Genie 4 simulates dynamic worlds in real time. Watch how our team used Genie 4 and Project Genie to turn text prompts into explorable environments in seconds, navigate scenes with keyboard controls, and direct action on the fly with live prompts. Using the built-in agent in Project Genie, the team also built custom apps mapped to keyboard hotkeys—triggering character movement, dialogue, and events in real time—and used prompts as repeatable seeds for everything from creative prototyping to robotics training environments. Genie 4 is now available in Project Genie, starting with eligible Google AI Ultra subscribers. Team: Google DeepMind, SpecialGuestX Learn more about Genie 4: ___ Subscribe t",
-      "thumbnail": "https://i1.ytimg.com/vi/pVc6KkjeCfU/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=pVc6KkjeCfU",
-      "publishedAt": "2026-11-18T18:12:24+00:00"
-    },
-    {
-      "id": "EDp4IoAUsXY",
-      "category": "ai",
-      "source": "Google DeepMind",
-      "channelUrl": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "title": "Introducing the new Project Genie, powered by Genie 4",
-      "description": "Step inside your imagination with Project Genie, now powered by Google DeepMind’s most realistic and interactive world model yet, Genie 4. Project Genie brings our most advanced world and multimodal models together with Gemini so you can turn ideas into explor",
-      "summary": "Step inside your imagination with Project Genie, now powered by Google DeepMind’s most realistic and interactive world model yet, Genie 4. Project Genie brings our most advanced world and multimodal models together with Gemini so you can turn ideas into explorable, shareable worlds right in your browser: • Shape worlds in real time with Genie 4: Trigger dynamic events using natural language—like shifting the weather, introducing new characters, or changing the action mid-session—complete with simulated physics, natural lighting, and native scene-matched audio and character dialogue. • Build with the Project Genie agent: Describe the story or simulation you want to create, and the new agent generates starting visuals and custom background music, while Gemini observes in-session to suggest or trigger live events. • Explore & remix the commu",
-      "thumbnail": "https://i2.ytimg.com/vi/EDp4IoAUsXY/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=EDp4IoAUsXY",
-      "publishedAt": "2026-11-18T18:12:21+00:00"
-    },
-    {
-      "id": "w9VqhLZhRks",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "Preparing for Service Outages",
-      "description": "What happens when your communication tools go down? Watch Security Intelligence to learn how to keep your business running when critical services fail. Plan ahead, stay resilient. --------------------------------------------------------------------------------",
-      "summary": "What happens when your communication tools go down? Watch Security Intelligence to learn how to keep your business running when critical services fail. Plan ahead, stay resilient. --------------------------------------------------------------------------------------------------------- Find us on YouTube: 🔵 IBM Technology: 🔵 IBM: 🔵 IBM Developer:",
-      "thumbnail": "https://i4.ytimg.com/vi/w9VqhLZhRks/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=w9VqhLZhRks",
-      "publishedAt": "2026-11-18T17:00:25+00:00"
     }
   ]
 }
