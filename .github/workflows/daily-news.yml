@@ -2,7 +2,8 @@ name: Refresh daily security briefing
 
 on:
   schedule:
-    - cron: "0 6 * * *"
+    # Avoid the top-of-hour Actions queue while keeping the refresh in the 6am London hour.
+    - cron: "15 6 * * *"
       timezone: "Europe/London"
   workflow_dispatch:
 
