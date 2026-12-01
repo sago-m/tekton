@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Collect daily security and AI headlines from public RSS feeds."""
+"""Collect daily security, AI, and vulnerability updates from RSS and public data feeds."""
 from __future__ import annotations
 
 import datetime as dt
 import email.utils
+import gzip
 import hashlib
 import html
 import json
@@ -21,11 +22,21 @@ DATA_FILE = ROOT / "news.json"
 VIDEO_FILE = ROOT / "videos.json"
 FEEDS = [
     ("CISA advisories", "vuln", "https://www.cisa.gov/cybersecurity-advisories/all.xml"),
+    ("CERT-EU", "vuln", "https://cert.europa.eu/publications/security-advisories-rss"),
     ("BleepingComputer", "cyber", "https://www.bleepingcomputer.com/feed/"),
     ("The Hacker News", "cyber", "https://feeds.feedburner.com/TheHackersNews"),
+    ("Krebs on Security", "cyber", "https://krebsonsecurity.com/feed/"),
+    ("Unit 42", "cyber", "https://unit42.paloaltonetworks.com/feed/"),
     ("OpenAI News", "ai", "https://openai.com/news/rss.xml"),
     ("Google AI", "ai", "https://blog.google/technology/ai/rss/"),
+    ("Google DeepMind", "ai", "https://deepmind.google/blog/rss.xml"),
+    ("Hugging Face", "ai", "https://huggingface.co/blog/feed.xml"),
+    ("arXiv cs.AI", "ai", "https://rss.arxiv.org/rss/cs.AI"),
 ]
+FEED_LIMITS = {"Hugging Face": 5, "arXiv cs.AI": 4}
+CISA_KEV_URL = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+NVD_RECENT_URL = "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-recent.json.gz"
+NVD_DAILY_LIMIT = 8
 YOUTUBE_CHANNELS = [
     ("Google DeepMind", "ai", "UCP7jMXSY2xbc3KCAE0MHQ-A"),
     ("IBM Technology", "ai", "UCKWaEZ-_VweaEx1j62do_vQ"),
@@ -205,6 +216,128 @@ def fetch_feed(name: str, category: str, url: str) -> list[dict]:
     return results
 
 
+
+def fetch_json(url: str) -> dict:
+    req = urllib.request.Request(
+        url,
+        headers={"User-Agent": "TeklonNewsBot/1.0 (+public vulnerability data collector)",
+                 "Accept": "application/json"},
+    )
+    with urllib.request.urlopen(req, timeout=35) as response:
+        return json.loads(response.read())
+
+
+def fetch_cisa_kev(today: dt.date) -> tuple[list[dict], set[str]]:
+    """Collect only newly added CISA Known Exploited Vulnerabilities."""
+    data = fetch_json(CISA_KEV_URL)
+    entries = data.get("vulnerabilities", [])
+    kev_ids = {item.get("cveID", "") for item in entries if item.get("cveID")}
+    stories = []
+    for item in entries:
+        if item.get("dateAdded") != today.isoformat():
+            continue
+        cve_id = item.get("cveID", "").strip()
+        if not cve_id:
+            continue
+        published = dt.datetime.combine(today, dt.time.min, tzinfo=UTC)
+        description = item.get("shortDescription") or item.get("vulnerabilityName") or cve_id
+        action = item.get("requiredAction", "").strip()
+        due_date = item.get("dueDate", "").strip()
+        ransomware = item.get("knownRansomwareCampaignUse", "").strip()
+        detail = description
+        if action:
+            detail += f"\n\nRequired action: {action}"
+        if due_date:
+            detail += f"\n\nCISA remediation due date: {due_date}"
+        if ransomware:
+            detail += f"\n\nKnown ransomware campaign use: {ransomware}"
+        stories.append({
+            "id": hashlib.sha256(("cisa-kev:" + cve_id).encode("utf-8")).hexdigest()[:16],
+            "category": "vuln",
+            "label": "VULNERABILITY",
+            "time": published.strftime("%H:%M UTC"),
+            "publishedAt": published.isoformat(),
+            "source": "CISA KEV",
+            "title": f"{item.get('vulnerabilityName') or cve_id} ({cve_id})",
+            "description": description[:300],
+            "summary": detail[:900],
+            "detail": detail[:1600],
+            "url": f"https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext={cve_id}",
+        })
+    return stories, kev_ids
+
+
+def nvd_cvss(cve: dict) -> tuple[float, str]:
+    """Return the highest available CVSS score and severity label."""
+    metrics = cve.get("metrics", {})
+    candidates = []
+    for key in ("cvssMetricV40", "cvssMetricV31", "cvssMetricV30", "cvssMetricV2"):
+        for metric in metrics.get(key, []):
+            value = metric.get("cvssData", {})
+            try:
+                score = float(value.get("baseScore", 0))
+            except (TypeError, ValueError):
+                continue
+            severity = value.get("baseSeverity") or metric.get("baseSeverity") or ""
+            candidates.append((score, str(severity).title()))
+    return max(candidates, default=(0.0, ""))
+
+
+def fetch_nvd_recent(today: dt.date, kev_ids: set[str]) -> list[dict]:
+    """Collect today's high and critical CVEs from NVD's recent JSON feed."""
+    req = urllib.request.Request(
+        NVD_RECENT_URL,
+        headers={"User-Agent": "TeklonNewsBot/1.0 (+public vulnerability data collector)",
+                 "Accept": "application/json"},
+    )
+    with urllib.request.urlopen(req, timeout=45) as response:
+        payload = gzip.decompress(response.read())
+    data = json.loads(payload)
+    candidates = []
+    for item in data.get("vulnerabilities", []):
+        cve = item.get("cve", {})
+        cve_id = cve.get("id", "").strip()
+        if not cve_id or cve_id in kev_ids or cve.get("vulnStatus") == "Rejected":
+            continue
+        published_raw = cve.get("published", "")
+        try:
+            published = dt.datetime.fromisoformat(published_raw.replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if published.tzinfo is None:
+            published = published.replace(tzinfo=UTC)
+        published = published.astimezone(UTC)
+        if published.astimezone(ZoneInfo("Europe/London")).date() != today:
+            continue
+        score, severity = nvd_cvss(cve)
+        if score < 7.0:
+            continue
+        descriptions = cve.get("descriptions", [])
+        description = next((d.get("value", "") for d in descriptions if d.get("lang") == "en"), "")
+        if not description:
+            description = f"NVD published {cve_id} as a {severity or 'high'} severity vulnerability."
+        detail = description
+        if score:
+            detail += f"\n\nNVD CVSS score: {score:.1f}" + (f" ({severity})" if severity else "")
+        published_iso = published.replace(microsecond=0).isoformat()
+        story = {
+            "id": hashlib.sha256(("nvd:" + cve_id).encode("utf-8")).hexdigest()[:16],
+            "category": "vuln",
+            "label": "VULNERABILITY",
+            "time": published.strftime("%H:%M UTC"),
+            "publishedAt": published_iso,
+            "source": "NVD",
+            "title": f"{cve_id}: {description[:190]}",
+            "description": description[:300],
+            "summary": detail[:900],
+            "detail": detail[:1600],
+            "url": f"https://nvd.nist.gov/vuln/detail/{cve_id}",
+            "cvssScore": score,
+        }
+        candidates.append(story)
+    candidates.sort(key=lambda story: (story["cvssScore"], story["publishedAt"]), reverse=True)
+    return candidates[:NVD_DAILY_LIMIT]
+
 def video_summary(description: str, title: str, channel: str) -> str:
     """Make a readable short overview from the channel's public video description."""
     cleaned = re.sub(r"https?://\S+", "", description or "")
@@ -304,9 +437,21 @@ def main() -> None:
     errors = []
     for name, category, url in FEEDS:
         try:
-            fetched.extend(fetch_feed(name, category, url))
+            items = fetch_feed(name, category, url)
+            items.sort(key=lambda story: story["publishedAt"], reverse=True)
+            fetched.extend(items[:FEED_LIMITS[name]] if name in FEED_LIMITS else items)
         except (urllib.error.URLError, TimeoutError, ET.ParseError, OSError, ValueError) as exc:
             errors.append(f"{name}: {exc}")
+    kev_ids: set[str] = set()
+    try:
+        kev_stories, kev_ids = fetch_cisa_kev(today)
+        fetched.extend(kev_stories)
+    except (urllib.error.URLError, TimeoutError, OSError, ValueError) as exc:
+        errors.append(f"CISA KEV: {exc}")
+    try:
+        fetched.extend(fetch_nvd_recent(today, kev_ids))
+    except (urllib.error.URLError, TimeoutError, OSError, ValueError, gzip.BadGzipFile) as exc:
+        errors.append(f"NVD recent CVEs: {exc}")
     if not fetched:
         print("No feed items were retrieved; leaving the existing edition untouched.", file=sys.stderr)
         if errors:
