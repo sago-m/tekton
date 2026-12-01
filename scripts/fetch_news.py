@@ -491,7 +491,7 @@ def fetch_video_transcript(video_id: str) -> str:
 def update_podcasts() -> None:
     """Store the latest episode and a source-labelled review for each curated podcast."""
     previous = json.loads(PODCAST_FILE.read_text(encoding="utf-8")) if PODCAST_FILE.exists() else {}
-    prior_episodes = {item.get("channel"): item for item in previous.get("episodes", [])}
+    prior_episodes = {item.get("source"): item for item in previous.get("episodes", [])}
     episodes = []
     errors = []
     for name, channel_id in PODCAST_CHANNELS:
