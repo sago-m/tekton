@@ -48,7 +48,7 @@ jobs:
           commit-message: "content: refresh daily security briefing, videos, and podcasts"
           title: "Daily security briefing"
           body: |
-            Automated daily refresh of the Teklon security, vulnerability, and AI news feed, plus recent videos from curated channels.
+            Automated daily refresh of the Teklon security, vulnerability, and AI news feed, plus recent videos from curated channels and the latest podcast episode.
 
             This pull request is merged and published automatically after the feed refresh completes.
       - name: Merge the daily briefing PR
