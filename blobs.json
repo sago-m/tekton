@@ -104,6 +104,92 @@
         }
       ],
       "takeaway": "Let AI help you get started, then verify important information before you rely on it."
+    },
+    {
+      "id": "use-ai-effectively",
+      "title": "How to use AI effectively",
+      "subtitle": "Get clearer, more useful help from AI while staying in control.",
+      "topic": "PRACTICAL AI",
+      "readingTime": "5 min read",
+      "image": "assets/blobs/how-to-use-ai.webp",
+      "imageAlt": "A person working through a bright, simple checklist with an AI assistant nearby",
+      "intro": "AI works best when you treat it like a helpful assistant, not a magic answer machine. You bring the goal and the real-world judgement; AI can help you get started, organise ideas and try different approaches.",
+      "points": [
+        {
+          "title": "Start with the result you want",
+          "text": "Say what you are trying to do in ordinary language. Add a little context, such as who the answer is for or what you need to keep in mind.",
+          "example": "“Help me write a friendly message to my neighbour about a noisy renovation. Keep it polite and under 100 words.”"
+        },
+        {
+          "title": "Give it useful details",
+          "text": "A small amount of relevant detail can make the answer more helpful. Leave out private information such as passwords, bank details, addresses or other people’s confidential data.",
+          "example": "Instead of sharing a full work document, remove names and ask for help improving one short paragraph."
+        },
+        {
+          "title": "Break big jobs into steps",
+          "text": "If a task feels complicated, ask AI to make a simple plan first. Then work through one step at a time and correct anything that does not fit.",
+          "example": "“Help me plan a birthday lunch. First list the decisions I need to make, then we’ll choose the menu.”"
+        },
+        {
+          "title": "Ask for the shape of answer you need",
+          "text": "You can ask for a short list, a plain-English explanation, a draft, or a comparison. This helps make the response easier to use.",
+          "example": "“Explain this in five simple bullet points, as if I’m completely new to the subject.”"
+        },
+        {
+          "title": "Improve the answer through conversation",
+          "text": "You do not need to get the perfect wording on your first try. Tell AI what to change, what it missed, or what you liked, and ask it to try again.",
+          "example": "“That’s a good start. Make it warmer, remove the technical words and keep the same meaning.”"
+        },
+        {
+          "title": "Check important information",
+          "text": "AI can make mistakes or sound certain about something that is wrong. Check names, dates, facts and links before you rely on the answer—especially for health, money, legal or safety decisions.",
+          "example": "Ask AI to help you make questions for a doctor, then confirm advice with a qualified professional."
+        }
+      ],
+      "takeaway": "Be clear about your goal, share only what is needed, and keep refining the answer. AI can help with the work, but you stay responsible for the final choice."
+    },
+    {
+      "id": "future-of-ai",
+      "title": "What is the future of AI?",
+      "subtitle": "A simple guide to what may change—and how people can shape it.",
+      "topic": "AI & EVERYDAY LIFE",
+      "readingTime": "6 min read",
+      "image": "assets/blobs/ai-future.webp",
+      "imageAlt": "People looking toward a bright future where helpful digital tools connect with everyday life",
+      "intro": "No one can predict exactly what AI will become. But we can already see it appearing in everyday tools, workplaces, science and creative projects. The future will depend not only on what technology can do, but also on the choices people make about how to use it.",
+      "points": [
+        {
+          "title": "AI will show up in more everyday tools",
+          "text": "AI features are likely to become part of tools people already use, helping with tasks like finding information, sorting messages, translating languages and planning.",
+          "example": "A travel app might help compare routes and explain what to pack for the weather."
+        },
+        {
+          "title": "Some assistants may handle several steps",
+          "text": "Today, many AI tools answer one request at a time. Newer assistants may be able to carry out a sequence of tasks, such as researching options and preparing a draft plan. People will still need to set limits and check the result.",
+          "example": "An assistant could collect holiday ideas and build an itinerary for you to review before anything is booked."
+        },
+        {
+          "title": "People’s work may change",
+          "text": "AI can take on some repetitive tasks and help people get a first draft or spot patterns. Some jobs will change; new kinds of work may also appear. Human skills such as care, communication, practical experience and good judgement will remain important.",
+          "example": "A teacher might use AI to prepare practice questions, then spend more time helping students who need support."
+        },
+        {
+          "title": "New discoveries may come faster",
+          "text": "Researchers are using AI to help study large amounts of information, explore possible medicines and understand complex systems. These tools can help people ask new questions, but discoveries still need careful testing.",
+          "example": "A research team may use AI to shortlist ideas for an experiment, then check them in the laboratory."
+        },
+        {
+          "title": "Trust and safety will matter more",
+          "text": "AI can also make it easier to create misleading pictures, messages or voices, and it can repeat unfair patterns found in its examples. Clear rules, honest labels, privacy protection and ways to challenge mistakes can help people use it more safely.",
+          "example": "If a surprising video or voice message asks for money, check with the person through a different trusted channel."
+        },
+        {
+          "title": "People can help shape what comes next",
+          "text": "The future of AI is not fixed. Communities, workers, educators, governments and technology makers can all influence which problems AI should solve and what safeguards it should have.",
+          "example": "Learn how a new AI tool uses your information before deciding whether it is right for you."
+        }
+      ],
+      "takeaway": "AI will bring useful possibilities and real questions. Stay curious, learn the basics, and help shape a future where technology serves people."
     }
   ]
 }
