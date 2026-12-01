@@ -1,4 +1,22 @@
 {
-  "updatedAt": null,
-  "episodes": []
+  "updatedAt": "2026-12-01T19:34:43+00:00",
+  "episodes": [
+    {
+      "id": "4CbQQ6dXxrA",
+      "source": "The Diary Of A CEO",
+      "channelUrl": "https://www.youtube.com/channel/UCGq-a57w-aPwyi3pW7XLiHw",
+      "title": "WE HAVE 18 MONTHS LEFT...",
+      "description": "We're trusting AI with more of our lives. But do we actually understand how it thinks? Modern AI systems are often described as “black boxes” We can see the answers they produce, but understanding exactly how they arrive at those answers is far more complicate",
+      "summary": "We're trusting AI with more of our lives. But do we actually understand how it thinks? Modern AI systems are often described as “black boxes” We can see the answers they produce, but understanding exactly how they arrive at those answers is far more complicated. Nate Soares, a former Google and Microsoft engineer, has spent over a decade researching AI safety and believes this question is becoming increasingly important as these systems grow more capable. Because the more responsibility we give AI, the more important it becomes to understand how it's making decisions. Out now on all platforms ❤️",
+      "takeaways": [
+        "Modern AI systems are often described as “black boxes” We can see the answers they produce, but understanding exactly how they arrive at those answers is far more complicated.",
+        "Nate Soares, a former Google and Microsoft engineer, has spent over a decade researching AI safety and believes this question is becoming increasingly important as these systems grow more capable.",
+        "Because the more responsibility we give AI, the more important it becomes to understand how it's making decisions."
+      ],
+      "summarySource": "description",
+      "thumbnail": "https://i1.ytimg.com/vi/4CbQQ6dXxrA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=4CbQQ6dXxrA",
+      "publishedAt": "2026-12-01T15:00:15+00:00"
+    }
+  ]
 }
