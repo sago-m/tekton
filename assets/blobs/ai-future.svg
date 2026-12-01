@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-labelledby="title desc">
+  <title id="title">A future shaped by people and AI</title>
+  <desc id="desc">People look toward a bright horizon where thoughtful technology connects learning, care, work and discovery.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#dcebe3"/><stop offset="1" stop-color="#f5e9d5"/></linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7d977"/><stop offset="1" stop-color="#e8ab69"/></linearGradient>
+  </defs>
+  <rect width="900" height="700" rx="34" fill="url(#sky)"/>
+  <circle cx="684" cy="174" r="105" fill="url(#sun)" opacity=".88"/>
+  <path d="M0 444c105-70 216-78 324-24 115 58 220 55 332-9 89-50 171-57 244-25v314H0Z" fill="#c9ddcf"/>
+  <path d="M0 522c145-43 279-38 396 17 130 61 285 55 504-31v192H0Z" fill="#b4cbb9"/>
+  <path d="M77 446v-82h70v82m20 0V319h99v127m25 0V346h68v100m256 0V306h76v140m18 0V350h104v96" fill="#9ab3a1" opacity=".67"/>
+  <path d="M107 394h12m-12 19h12m98-61h16m-16 20h16m-16 20h16m-16 20h16m273-84h14m-14 20h14m-14 20h14m-14 20h14m109-49h14m-14 20h14m-14 20h14" stroke="#eaf2e6" stroke-width="6" stroke-linecap="round"/>
+  <g fill="none" stroke="#64876d" stroke-opacity=".63" stroke-width="3"><path d="m168 186 95 45 88-87 98 70 82-58 91 34"/><path d="m263 231 38 93 148-110 19 112 163-136"/><path d="m351 144 49 180 88-110"/></g>
+  <g fill="#64876d"><circle cx="168" cy="186" r="7"/><circle cx="263" cy="231" r="10"/><circle cx="351" cy="144" r="8"/><circle cx="449" cy="214" r="9"/><circle cx="531" cy="156" r="8"/><circle cx="622" cy="190" r="9"/><circle cx="301" cy="324" r="7"/><circle cx="449" cy="214" r="6"/><circle cx="468" cy="326" r="8"/></g>
+  <circle cx="445" cy="222" r="48" fill="#fffaf0" fill-opacity=".84" stroke="#86a66f" stroke-width="3"/>
+  <circle cx="445" cy="222" r="27" fill="#c9f36a"/>
+  <path d="M433 222h24m-12-12v24" stroke="#496049" stroke-width="5" stroke-linecap="round"/>
+  <path d="M218 548c10-52 37-79 73-79s63 27 73 79Z" fill="#66856c"/>
+  <ellipse cx="291" cy="448" rx="31" ry="37" fill="#bd8063"/>
+  <path d="M259 446c0-34 15-57 38-57 22 0 34 18 34 48-24-2-41-14-52-30-5 16-11 29-20 39Z" fill="#394c41"/>
+  <path d="M491 550c10-49 37-75 71-75s60 26 70 75Z" fill="#7a9378"/>
+  <ellipse cx="562" cy="453" rx="30" ry="36" fill="#dba27e"/>
+  <path d="M531 449c4-34 18-54 38-54 21 0 34 18 34 46-22 0-39-12-51-27-4 14-11 26-21 35Z" fill="#35483e"/>
+  <path d="M36 38h92M36 38v46M864 662h-92m92 0v-46" stroke="#758c6b" stroke-opacity=".5" stroke-width="3"/>
+</svg>
