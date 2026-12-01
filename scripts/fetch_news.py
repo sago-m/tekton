@@ -17,9 +17,15 @@ from pathlib import Path
 from urllib.parse import urlparse
 from zoneinfo import ZoneInfo
 
+try:
+    from youtube_transcript_api import YouTubeTranscriptApi
+except ImportError:
+    YouTubeTranscriptApi = None
+
 ROOT = Path(__file__).resolve().parents[1]
 DATA_FILE = ROOT / "news.json"
 VIDEO_FILE = ROOT / "videos.json"
+PODCAST_FILE = ROOT / "podcasts.json"
 FEEDS = [
     ("CISA advisories", "vuln", "https://www.cisa.gov/cybersecurity-advisories/all.xml"),
     ("CERT-EU", "vuln", "https://cert.europa.eu/publications/security-advisories-rss"),
@@ -44,6 +50,19 @@ YOUTUBE_CHANNELS = [
     ("LiveOverflow", "cyber", "UClcE-kVhqyiHCcjYwcpfj9w"),
     ("Computerphile", "mixed", "UC9-y-6csu5WGm29I7JiwpnA"),
 ]
+PODCAST_CHANNELS = [
+    ("The Diary Of A CEO", "UCGq-a57w-aPwyi3pW7XLiHw"),
+]
+TRANSCRIPT_STOPWORDS = {
+    "about", "after", "again", "also", "because", "before", "being", "could",
+    "does", "doing", "during", "from", "have", "having", "into", "just",
+    "more", "most", "only", "other", "over", "same", "some", "such", "than",
+    "that", "their", "them", "then", "there", "these", "they", "this",
+    "those", "through", "very", "what", "when", "where", "which", "while",
+    "will", "with", "would", "your", "you", "you're", "we", "our", "and",
+    "are", "for", "not", "but", "was", "were", "the", "a", "an", "to",
+    "of", "in", "on", "is", "it", "as", "at", "be", "by", "or", "if",
+}
 VIDEO_KEYWORDS = re.compile(
     r"\b(ai|artificial intelligence|machine learning|cyber|security|privacy|"
     r"malware|hacking|vulnerabilit|phishing|ransomware|deepfake|llm|"
@@ -402,6 +421,124 @@ def fetch_youtube_channel(name: str, category: str, channel_id: str) -> list[dic
     return results
 
 
+
+def transcript_sentences(text: str, limit: int = 6) -> list[str]:
+    """Choose representative transcript sentences for a concise episode review."""
+    cleaned = re.sub(r"(?i)\[(music|applause|laughter|inaudible)\]", " ", text or "")
+    cleaned = re.sub(r"\s+", " ", cleaned).strip()
+    sentences = []
+    seen = set()
+    for part in re.split(r"(?<=[.!?])\s+", cleaned):
+        sentence = part.strip(" -–|")
+        words = re.findall(r"[A-Za-z][A-Za-z'-]{2,}", sentence)
+        key = re.sub(r"[^a-z0-9]+", " ", sentence.lower()).strip()
+        if len(words) < 9 or len(sentence) < 55 or key in seen:
+            continue
+        seen.add(key)
+        sentences.append((sentence, words))
+    if not sentences:
+        return []
+    frequencies = {}
+    for _, words in sentences:
+        for word in words:
+            term = word.lower().strip("'")
+            if term not in TRANSCRIPT_STOPWORDS and len(term) > 3:
+                frequencies[term] = frequencies.get(term, 0) + 1
+    ranked = []
+    total = len(sentences)
+    for index, (sentence, words) in enumerate(sentences):
+        terms = [word.lower().strip("'") for word in words]
+        score = sum(min(frequencies.get(term, 0), 5) for term in terms
+                    if term not in TRANSCRIPT_STOPWORDS and len(term) > 3)
+        score /= max(1, len(words)) ** 0.5
+        position = index / max(1, total - 1)
+        if position < 0.025 or position > 0.975:
+            score *= 0.72
+        elif 0.12 <= position <= 0.88:
+            score *= 1.08
+        ranked.append((score, index, sentence))
+    selected = sorted(sorted(ranked, reverse=True)[:limit], key=lambda item: item[1])
+    return [sentence[:360].rstrip() for _, _, sentence in selected]
+
+
+def make_podcast_summary(transcript: str, description: str, title: str, channel: str) -> tuple[str, list[str], str]:
+    """Build a short, readable extractive review and identify its source."""
+    points = transcript_sentences(transcript, limit=5) if transcript else []
+    if points:
+        summary = " ".join(transcript_sentences(transcript, limit=3))
+        return summary[:1100], points, "transcript"
+    fallback = video_summary(description, title, channel)
+    description_points = transcript_sentences(description, limit=4)
+    if not description_points:
+        description_points = [sentence.strip() for sentence in
+                              re.split(r"(?<=[.!?])\s+", fallback)
+                              if len(sentence.strip()) > 35][:4]
+    return fallback[:1100], description_points, "description"
+
+
+def fetch_video_transcript(video_id: str) -> str:
+    """Fetch public English captions when YouTube allows this hosted runner."""
+    if YouTubeTranscriptApi is None:
+        return ""
+    try:
+        transcript = YouTubeTranscriptApi().fetch(video_id, languages=["en", "en-US"])
+        return " ".join(snippet.text for snippet in transcript if getattr(snippet, "text", ""))
+    except Exception as exc:
+        print(f"Captions unavailable for video {video_id}; using episode description ({exc}).", file=sys.stderr)
+        return ""
+
+
+def update_podcasts() -> None:
+    """Store the latest episode and a source-labelled review for each curated podcast."""
+    previous = json.loads(PODCAST_FILE.read_text(encoding="utf-8")) if PODCAST_FILE.exists() else {}
+    prior_episodes = {item.get("source"): item for item in previous.get("episodes", [])}
+    episodes = []
+    errors = []
+    for name, channel_id in PODCAST_CHANNELS:
+        try:
+            uploads = fetch_youtube_channel(name, "podcast", channel_id)
+            if not uploads:
+                raise ValueError("the channel feed returned no eligible episodes")
+            latest = max(uploads, key=lambda item: item.get("publishedAt", ""))
+            old = prior_episodes.get(name, {})
+            transcript = ""
+            if old.get("id") == latest["id"] and old.get("summarySource") == "transcript":
+                summary = old.get("summary", "")
+                takeaways = old.get("takeaways", [])
+                summary_source = "transcript"
+            else:
+                transcript = fetch_video_transcript(latest["id"])
+                summary, takeaways, summary_source = make_podcast_summary(
+                    transcript, latest.get("summary", ""), latest["title"], name
+                )
+            episodes.append({
+                "id": latest["id"],
+                "source": name,
+                "channelUrl": latest["channelUrl"],
+                "title": latest["title"],
+                "description": latest.get("description", ""),
+                "summary": summary,
+                "takeaways": takeaways,
+                "summarySource": summary_source,
+                "thumbnail": latest["thumbnail"],
+                "url": latest["url"],
+                "publishedAt": latest["publishedAt"],
+            })
+        except (urllib.error.URLError, TimeoutError, ET.ParseError, OSError, ValueError) as exc:
+            errors.append(f"{name}: {exc}")
+            if name in prior_episodes:
+                episodes.append(prior_episodes[name])
+    if not episodes and not previous.get("episodes"):
+        print("No podcast episodes were retrieved; the section will show its empty state.", file=sys.stderr)
+    PODCAST_FILE.write_text(json.dumps({
+        "updatedAt": dt.datetime.now(UTC).replace(microsecond=0).isoformat(),
+        "episodes": episodes,
+    }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"Collected {len(episodes)} latest podcast episode(s).")
+    if errors:
+        print("Some podcasts could not be refreshed:\n" + "\n".join(errors), file=sys.stderr)
+
+
 def update_videos(today: dt.date) -> None:
     previous = json.loads(VIDEO_FILE.read_text(encoding="utf-8")) if VIDEO_FILE.exists() else {}
     by_id: dict[str, dict] = {
@@ -432,6 +569,7 @@ def update_videos(today: dt.date) -> None:
 def main() -> None:
     today = dt.datetime.now(ZoneInfo("Europe/London")).date()
     update_videos(today)
+    update_podcasts()
     previous = json.loads(DATA_FILE.read_text(encoding="utf-8")) if DATA_FILE.exists() else {}
     fetched: list[dict] = []
     errors = []
