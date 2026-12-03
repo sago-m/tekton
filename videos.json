@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-01T19:34:43+00:00",
+  "updatedAt": "2026-12-03T07:10:39+00:00",
   "videos": [
+    {
+      "id": "tWIv2mgeLxw",
+      "category": "cyber",
+      "source": "John Hammond",
+      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
+      "title": "Hey, it's been a while.",
+      "description": "Learn Cybersecurity and more with Just Hacking Training: See what else I'm up to with: ℹ️ Resources: See what cybersecurity events are happening: Learn how to code with CodeCrafters: Host your own VPN with OpenVPN: Get Blue Team Training and SOC Analyst Certif",
+      "summary": "Learn Cybersecurity and more with Just Hacking Training: See what else I'm up to with: ℹ️ Resources: See what cybersecurity events are happening: Learn how to code with CodeCrafters: Host your own VPN with OpenVPN: Get Blue Team Training and SOC Analyst Certifications with CyberDefenders:",
+      "thumbnail": "https://i1.ytimg.com/vi/tWIv2mgeLxw/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=tWIv2mgeLxw",
+      "publishedAt": "2026-12-02T23:02:44+00:00"
+    },
+    {
+      "id": "z154n4aT5bw",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "Agent Capability vs Permission",
+      "description": "Smart doesn't mean safe. Learn why AI agent intelligence must be separated from authority—and what that means for security. --------------------------------------------------------------------------------------------------------- Find us on YouTube: 🔵 IBM Tech",
+      "summary": "Smart doesn't mean safe. Learn why AI agent intelligence must be separated from authority—and what that means for security. --------------------------------------------------------------------------------------------------------- Find us on YouTube: 🔵 IBM Technology: 🔵 IBM: 🔵 IBM Developer:",
+      "thumbnail": "https://i3.ytimg.com/vi/z154n4aT5bw/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=z154n4aT5bw",
+      "publishedAt": "2026-12-02T17:00:13+00:00"
+    },
+    {
+      "id": "RftbME3RVM4",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "Anthropic tests AI's self-control, plus the cyberattacks that weren't",
+      "description": "Visit Security Intelligence podcast page to get more cybersecurity content → Give an AI agent a hard task and a leaky sandbox, and it might find its own way out. This week on Security Intelligence, J.R. Rao, Evelyn Anderson and Stephen Coraggio join guest host",
+      "summary": "Visit Security Intelligence podcast page to get more cybersecurity content → Give an AI agent a hard task and a leaky sandbox, and it might find its own way out. This week on Security Intelligence, J.R. Rao, Evelyn Anderson and Stephen Coraggio join guest host Amber Forrest to break down three stories about the limits of our security controls. First, Anthropic's Siren puts AI agents in deliberately vulnerable sandboxes to see what tempts them to break out. Turns out, overeager AI agents have something in common with human system administrators. Then, Anthropic researchers look inside AI models and find traces of dangerous cybersecurity knowledge the models were trained to forget. What would it take to prove that knowledge is actually gone? Finally, a string of IT outages has people wondering whether they're under attack. The panel digs in",
+      "thumbnail": "https://i3.ytimg.com/vi/RftbME3RVM4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=RftbME3RVM4",
+      "publishedAt": "2026-12-02T09:30:39+00:00"
+    },
     {
       "id": "J1DpMXlboWA",
       "category": "cyber",
@@ -42,9 +78,9 @@
       "category": "cyber",
       "source": "Computerphile",
       "channelUrl": "https://www.youtube.com/channel/UC9-y-6csu5WGm29I7JiwpnA",
-      "title": "Is Bank Encryption Broken? - Computerphile",
-      "description": "The latest revelation from the AI labs suggested there's a way to break lattice encryption, but as Mike explains, it's very much an academic problem! Paper: Response from the cryptography community: Shor's Algorithm for Quantum Computing: Computerphile is supp",
-      "summary": "The latest revelation from the AI labs suggested there's a way to break lattice encryption, but as Mike explains, it's very much an academic problem! Paper: Response from the cryptography community: Shor's Algorithm for Quantum Computing: Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: This video was filmed and edited by Sean Riley. Computerphile is a sister project to Brady Haran's Numberphile. More at",
+      "title": "Bank Encryption is Not Broken! - Computerphile",
+      "description": "The latest revelation from the AI labs suggested there's a way to break lattice encryption, but as Mike explains, it's very much an academic problem! Paper: Response from the cryptography community: Shor's Algorithm for Quantum Computing: Previous video title:",
+      "summary": "The latest revelation from the AI labs suggested there's a way to break lattice encryption, but as Mike explains, it's very much an academic problem! Paper: Response from the cryptography community: Shor's Algorithm for Quantum Computing: Previous video title: Is Bank Encryption Broken? Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: This video was filmed and edited by Sean Riley. Computerphile is a sister project to Brady Haran's Numberphile. More at",
       "thumbnail": "https://i2.ytimg.com/vi/1rQEGKjcVEM/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=1rQEGKjcVEM",
       "publishedAt": "2026-12-01T16:37:34+00:00"
@@ -252,42 +288,6 @@
       "thumbnail": "https://i2.ytimg.com/vi/IYVqarjWO2g/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=IYVqarjWO2g",
       "publishedAt": "2026-11-22T12:00:34+00:00"
-    },
-    {
-      "id": "Oj-vfKqtoik",
-      "category": "cyber",
-      "source": "John Hammond",
-      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
-      "title": "Minecraft Security Sandbox",
-      "description": "This Minecraft security research mod is getting more interesting. We're now exploring real open directories on the internet and viewing file contents inside the game. But that raises a bigger question: how do we sandbox the interaction and keep the environment",
-      "summary": "This Minecraft security research mod is getting more interesting. We're now exploring real open directories on the internet and viewing file contents inside the game. But that raises a bigger question: how do we sandbox the interaction and keep the environment secure? Watch the full video:",
-      "thumbnail": "https://i4.ytimg.com/vi/Oj-vfKqtoik/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Oj-vfKqtoik",
-      "publishedAt": "2026-11-21T15:01:31+00:00"
-    },
-    {
-      "id": "hWQjNS8iP7M",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "Drug Design's Hidden Challenge",
-      "description": "Killing cancer is easy—keeping patients alive is hard. Discover how AI predicts drug toxicity and solubility before clinical trials. 🧬💊 --------------------------------------------------------------------------------------------------------- Find us on YouTube",
-      "summary": "Killing cancer is easy—keeping patients alive is hard. Discover how AI predicts drug toxicity and solubility before clinical trials. 🧬💊 --------------------------------------------------------------------------------------------------------- Find us on YouTube: 🔵 IBM Technology: 🔵 IBM: 🔵 IBM Developer:",
-      "thumbnail": "https://i1.ytimg.com/vi/hWQjNS8iP7M/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=hWQjNS8iP7M",
-      "publishedAt": "2026-11-20T17:00:35+00:00"
-    },
-    {
-      "id": "Y6npte_lEKU",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "Anthropic goes public, ChatGPT gets a wallet & AI designs new drugs",
-      "description": "Visit Mixture of Experts podcast page to get more AI content → Grand Theft Auto VI and Anthropic's trillion-dollar IPO have one thing in common: November 19. The internet has dubbed it “Grandthropic.” But beyond the memes, what does Anthropic's public debut me",
-      "summary": "Visit Mixture of Experts podcast page to get more AI content → Grand Theft Auto VI and Anthropic's trillion-dollar IPO have one thing in common: November 19. The internet has dubbed it “Grandthropic.” But beyond the memes, what does Anthropic's public debut mean for the AI chip market? This week on Mixture of Experts, host David Zax is joined by Alexis Zamkow, Sridhar Rajagopalan and Kush Varshney to discuss this and more. Next, OpenAI introduces ChatGPT Wallet, allowing AI agents to make purchases on your behalf. David shares how he let Claude buy an $850 projector, while Kush isn't quite ready to hand over his wallet. What will it take for consumers to trust AI with their money? Finally, Isomorphic Labs raises $5 billion to advance AI-powered drug discovery. The panel discusses how AI can narrow down promising drug candidates and why pr",
-      "thumbnail": "https://i2.ytimg.com/vi/Y6npte_lEKU/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Y6npte_lEKU",
-      "publishedAt": "2026-11-20T09:30:19+00:00"
     }
   ]
 }
