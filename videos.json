@@ -1,6 +1,78 @@
 {
-  "updatedAt": "2026-12-03T07:10:39+00:00",
+  "updatedAt": "2026-12-04T14:47:24+00:00",
   "videos": [
+    {
+      "id": "nPVx2GXAG4Y",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "The year AI broke math: 2026 in review",
+      "description": "Visit Mixture of Experts podcast page to get more AI content → This week on Mixture of Experts, host David Zax is joined by Kush Varshney for a special look back at the year AI shook up math. First, Anthropic mathematician Levent Alpöge released a claimed proo",
+      "summary": "Visit Mixture of Experts podcast page to get more AI content → This week on Mixture of Experts, host David Zax is joined by Kush Varshney for a special look back at the year AI shook up math. First, Anthropic mathematician Levent Alpöge released a claimed proof of the Riemann hypothesis with help from Claude. Next, Kush reflects on what makes mathematics meaningful, tracing how a paper from 1966 found new applications in machine learning decades later. Then, David and Kush revisit the defining moments of 2026, season by season. In winter, GPT-5.2 Pro solved Erdős problem . By spring, the mathematics community responded with the Leiden Declaration, establishing principles for AI use in mathematical research. In summer, Claude disproved the 87-year-old Jacobian conjecture, and Terence Tao called for a rethinking of the field’s incentives. F",
+      "thumbnail": "https://i3.ytimg.com/vi/nPVx2GXAG4Y/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=nPVx2GXAG4Y",
+      "publishedAt": "2026-12-04T09:30:31+00:00"
+    },
+    {
+      "id": "cmRi26X8i00",
+      "category": "cyber",
+      "source": "John Hammond",
+      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
+      "title": "ContinuumCon in 2027!",
+      "description": "Just Hacking Training livestream with Anthony Bendas for ContinuumCon in 2027!",
+      "summary": "Just Hacking Training livestream with Anthony Bendas for ContinuumCon in 2027!",
+      "thumbnail": "https://i4.ytimg.com/vi/cmRi26X8i00/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=cmRi26X8i00",
+      "publishedAt": "2026-12-04T06:49:27+00:00"
+    },
+    {
+      "id": "XIuZWuY_MB0",
+      "category": "ai",
+      "source": "Google DeepMind",
+      "channelUrl": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "title": "AI, jobs and the future of the economy",
+      "description": "Will AI change the way we work, earn, and grow the economy? In this episode of Google DeepMind: The Podcast, Professor Hannah Fry talks with Alex Imas, Director of AGI Economics and contributor to the DeepMind Institute. Offering one perspective in a much wide",
+      "summary": "Will AI change the way we work, earn, and grow the economy? In this episode of Google DeepMind: The Podcast, Professor Hannah Fry talks with Alex Imas, Director of AGI Economics and contributor to the DeepMind Institute. Offering one perspective in a much wider debate among economists and researchers, Alex looks at what the evidence shows so far: why productivity gains take time to spread, what is happening to entry-level jobs, and three scenarios for how AGI could affect work and income. He also shares his view on the economic policies that could help distribute the benefits widely. 00:00 Intro 00:35 The rise of agentic AI and economic diffusion 04:04 Productivity, growth, and Solow's paradox 05:52 Impact on entry-level jobs and labor markets 11:03 Economic scenarios for AGI disruption 18:42 Distribution, inequality, and policy 38:52 Rad",
+      "thumbnail": "https://i1.ytimg.com/vi/XIuZWuY_MB0/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=XIuZWuY_MB0",
+      "publishedAt": "2026-12-03T18:09:58+00:00"
+    },
+    {
+      "id": "yqXJsX9E5tk",
+      "category": "cyber",
+      "source": "Computerphile",
+      "channelUrl": "https://www.youtube.com/channel/UC9-y-6csu5WGm29I7JiwpnA",
+      "title": "This is Why Your Bank Security is Just Fine (for now!) - Computerphile",
+      "description": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: This video was filmed and edited by Sean Riley. Computerphile is a sister project to Brady Haran's Numberphile. More at",
+      "summary": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: This video was filmed and edited by Sean Riley. Computerphile is a sister project to Brady Haran's Numberphile. More at",
+      "thumbnail": "https://i2.ytimg.com/vi/yqXJsX9E5tk/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=yqXJsX9E5tk",
+      "publishedAt": "2026-12-03T14:38:22+00:00"
+    },
+    {
+      "id": "2xupbb_ULxg",
+      "category": "ai",
+      "source": "Computerphile",
+      "channelUrl": "https://www.youtube.com/channel/UC9-y-6csu5WGm29I7JiwpnA",
+      "title": "Can We Trust an AI Proof of the Riemann Hypothesis? - Computerphile",
+      "description": "With AI math proofs and discoveries never out of the news, we discuss what it actually means for an AI to spit out thousands of lines of Lean code. Thanks to Professor Alastair F. Donaldson of Imperial College London. Visualisations at 7min 32secs from: pengow",
+      "summary": "With AI math proofs and discoveries never out of the news, we discuss what it actually means for an AI to spit out thousands of lines of Lean code. Thanks to Professor Alastair F. Donaldson of Imperial College London. Visualisations at 7min 32secs from: pengowray.github.io/riemann-zeta-proof-visualizer/ Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: This video was filmed and edited by Sean Riley. Computerphile is a sister project to Brady Haran's Numberphile. More at",
+      "thumbnail": "https://i3.ytimg.com/vi/2xupbb_ULxg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=2xupbb_ULxg",
+      "publishedAt": "2026-12-03T13:09:31+00:00"
+    },
+    {
+      "id": "q90cWKfItQU",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "7 AI Skills You Actually Need",
+      "description": "Learn more about Artificial Intelligence (AI) here → You don't need to master every new AI tool. Bri Kopecki breaks down seven durable AI skills, from literacy and verification to synthesis and judgment. Learn how to work with AI effectively while knowing when",
+      "summary": "Learn more about Artificial Intelligence (AI) here → You don't need to master every new AI tool. Bri Kopecki breaks down seven durable AI skills, from literacy and verification to synthesis and judgment. Learn how to work with AI effectively while knowing when human decisions still matter. 00:00 – Discover the 7 AI Skills You Actually Need 01:52 – Build Real AI Literacy 03:51 – Ask AI Sharper Questions 05:04 – Collaborate with AI, Don't Just Query It 06:38 – Verify AI Outputs Before You Trust Them 08:08 – Synthesize AI, Human & Expert Knowledge 09:14 – Make Judgment Calls AI Can't Make 10:45 – Know What Not to Delegate to AI 11:32 – Build AI Skills That Outlast the Tools AI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → AI was used in the creation of the transcript and metadata for this video. ----------------",
+      "thumbnail": "https://i2.ytimg.com/vi/q90cWKfItQU/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=q90cWKfItQU",
+      "publishedAt": "2026-12-03T12:00:38+00:00"
+    },
     {
       "id": "tWIv2mgeLxw",
       "category": "cyber",
@@ -48,18 +120,6 @@
       "thumbnail": "https://i3.ytimg.com/vi/J1DpMXlboWA/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=J1DpMXlboWA",
       "publishedAt": "2026-12-01T18:26:47+00:00"
-    },
-    {
-      "id": "cmRi26X8i00",
-      "category": "cyber",
-      "source": "John Hammond",
-      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
-      "title": "ContinuumCon in 2027!",
-      "description": "Just Hacking Training livestream with Anthony Bendas for ContinuumCon in 2027!",
-      "summary": "Just Hacking Training livestream with Anthony Bendas for ContinuumCon in 2027!",
-      "thumbnail": "https://i4.ytimg.com/vi/cmRi26X8i00/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=cmRi26X8i00",
-      "publishedAt": "2026-12-01T18:04:26+00:00"
     },
     {
       "id": "OMJP67YRNXc",
@@ -228,66 +288,6 @@
       "thumbnail": "https://i4.ytimg.com/vi/K8rdrWQRd20/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=K8rdrWQRd20",
       "publishedAt": "2026-11-24T17:51:08+00:00"
-    },
-    {
-      "id": "HtlAZphgVG8",
-      "category": "cyber",
-      "source": "John Hammond",
-      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
-      "title": "Minecraft Security Chicken",
-      "description": "What does an exploit chicken have to do with security research? I'm experimenting with ways to explore real internet files inside Minecraft, and apparently even the chicken gets caught up in the process. There's some interesting engineering behind making that ",
-      "summary": "What does an exploit chicken have to do with security research? I'm experimenting with ways to explore real internet files inside Minecraft, and apparently even the chicken gets caught up in the process. There's some interesting engineering behind making that work safely. Watch the full video:",
-      "thumbnail": "https://i1.ytimg.com/vi/HtlAZphgVG8/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=HtlAZphgVG8",
-      "publishedAt": "2026-11-24T16:52:49+00:00"
-    },
-    {
-      "id": "OX9-zSfT4xI",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "What Is Sovereign AI? Data, Models & AI Agents Explained",
-      "description": "Learn more about AI Sovereignty here → Sovereign AI goes far beyond controlling where data lives. Sam Anthony explains how sovereignty extends across AI models, infrastructure, inference, governance, and AI agents. Learn how visibility, continuous controls, an",
-      "summary": "Learn more about AI Sovereignty here → Sovereign AI goes far beyond controlling where data lives. Sam Anthony explains how sovereignty extends across AI models, infrastructure, inference, governance, and AI agents. Learn how visibility, continuous controls, and hybrid deployment help teams use AI on their own terms. 00:00 – See Why AI Growth Creates a Control Problem 00:42 – Understand What Sovereign AI Prevents 01:27 – Go Beyond Data Sovereignty 02:08 – Govern the Full AI Lifecycle 02:42 – Control Where AI Inference Runs 03:27 – Treat AI Sovereignty as a Spectrum 04:51 – Make AI Explainable, Governed & Auditable 05:29 – Turn AI Policies into Continuous Controls 06:06 – Govern AI Agents and Autonomous Actions 07:12 – Scale AI with Built-In Sovereignty AI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → AI was us",
-      "thumbnail": "https://i4.ytimg.com/vi/OX9-zSfT4xI/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=OX9-zSfT4xI",
-      "publishedAt": "2026-11-24T12:00:16+00:00"
-    },
-    {
-      "id": "p0ZlaR-K5Xc",
-      "category": "cyber",
-      "source": "LiveOverflow",
-      "channelUrl": "https://www.youtube.com/channel/UClcE-kVhqyiHCcjYwcpfj9w",
-      "title": "Reversing the HEIC iPhone Photo Format // libheif",
-      "description": "Let's look at the first bytes of a HEIF file, by looking into how libheif parses it. This video is sponsored by Hextree.io, our cybersecurity learning platform. LEARN ON HEXTREE (ad) Learn hacking on Hextree: Join the Hextree Discord: PREVIOUS VIDEOS How OpenA",
-      "summary": "Let's look at the first bytes of a HEIF file, by looking into how libheif parses it. This video is sponsored by Hextree.io, our cybersecurity learning platform. LEARN ON HEXTREE (ad) Learn hacking on Hextree: Join the Hextree Discord: PREVIOUS VIDEOS How OpenAI got hacked with an image: OpenAI Hacked with a 1-Year-Old Bug: How an Image Causes a Heap Buffer Overflow // libheif: RESOURCES Nokia’s HEIF technical overview: MP4 Registration Authority, registered box types: MP4 Registration Authority, file brands: Corkami’s file format diagrams: CHAPTERS 00:00 - Recap 01:05 - Exploring HEIF with AI 02:41 - Setup Test Environment 04:50 - Tracing libheif Parsing Code 08:02 - The file-type box and compatible brands 10:09 - Can You Beat the Machine? (ad) 12:03 - Visualizing the hex dump 12:54 - Outro SUPPORT Per video: Per month: Buy my handwriting",
-      "thumbnail": "https://i1.ytimg.com/vi/p0ZlaR-K5Xc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=p0ZlaR-K5Xc",
-      "publishedAt": "2026-11-23T15:38:22+00:00"
-    },
-    {
-      "id": "h4tHDFCPmQE",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "Vibe Coding vs. Agentic Coding: Which Should You Use?",
-      "description": "Learn more about Agentic Coding here → Not every AI coding task needs the same workflow. Grace Ableidinger compares Vibe Coding with Agentic Coding across context, planning, testing, validation, and security. Learn which approach fits prototypes, production fe",
-      "summary": "Learn more about Agentic Coding here → Not every AI coding task needs the same workflow. Grace Ableidinger compares Vibe Coding with Agentic Coding across context, planning, testing, validation, and security. Learn which approach fits prototypes, production features, and complex code changes. 00:00 – Define Vibe Coding vs. Agentic Coding 01:23 – Understand How Vibe Coding Works 01:51 – Use Vibe Coding for Rapid Prototypes 02:12 – Identify Risks in AI-Generated Code 02:41 – Build with Agentic Coding Workflows 03:38 – Compare Vibe and Agentic Coding Side by Side 04:46 – Give AI Coding Agents Focused Context 06:04 – Secure Agentic Coding with Guardrails 07:17 – Choose the Right AI Coding Approach AI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → AI was used in the creation of the transcript and metadata for this",
-      "thumbnail": "https://i1.ytimg.com/vi/h4tHDFCPmQE/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=h4tHDFCPmQE",
-      "publishedAt": "2026-11-23T12:00:09+00:00"
-    },
-    {
-      "id": "IYVqarjWO2g",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "AI Accelerators vs. CPUs: Why They Think Differently",
-      "description": "Learn more about AI Accelerators here → The same math can behave very differently across AI hardware. Swagath Venkataramani compares CPUs, GPUs, and AI accelerators through scheduling, parallelism, and data movement. Learn why control flow, dataflow, latency, ",
-      "summary": "Learn more about AI Accelerators here → The same math can behave very differently across AI hardware. Swagath Venkataramani compares CPUs, GPUs, and AI accelerators through scheduling, parallelism, and data movement. Learn why control flow, dataflow, latency, and throughput shape performance. 00:00 – Compare How AI Hardware Decides What Runs Next 00:23 – Understand CPUs, GPUs & AI Accelerators 01:13 – Compare CPU Latency with GPU Throughput 02:44 – See How CPU Control Flow Works 04:21 – Understand GPU Parallelism & Warp Scheduling 06:47 – Follow Data Through the Memory Hierarchy 07:29 – Explore Dataflow AI Accelerators 08:27 – Schedule Compute and Data Movement Explicitly 09:17 – Understand Systolic Arrays for AI 10:20 – Match AI Hardware to the Workload Continue your education in the course Dataflow Execution Models on Coursera here → AI",
-      "thumbnail": "https://i2.ytimg.com/vi/IYVqarjWO2g/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=IYVqarjWO2g",
-      "publishedAt": "2026-11-22T12:00:34+00:00"
     }
   ]
 }
