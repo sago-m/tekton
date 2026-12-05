@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-04T14:47:24+00:00",
+  "updatedAt": "2026-12-05T15:34:18+00:00",
   "videos": [
+    {
+      "id": "XXQ0UUxUV90",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "Why Play Matters More Than Productivity",
+      "description": "What do mathematicians, musicians, and poets have in common? Their work isn't always about productivity or economic value. Sometimes, it's simply about the joy of exploring ideas. In this clip from IBM's Mixture of Experts podcast, we explore why playing with ",
+      "summary": "What do mathematicians, musicians, and poets have in common? Their work isn't always about productivity or economic value. Sometimes, it's simply about the joy of exploring ideas. In this clip from IBM's Mixture of Experts podcast, we explore why playing with numbers, symbols, and ideas is more than just creativity. It's an essential part of what makes us human and helps us stay adaptable. AI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → AI was used in the creation of the transcript and metadata for this video. --------------------------------------------------------------------------------------------------------- Find us on YouTube: 🔵 IBM Technology: 🔵 IBM: 🔵 IBM Developer:",
+      "thumbnail": "https://i1.ytimg.com/vi/XXQ0UUxUV90/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=XXQ0UUxUV90",
+      "publishedAt": "2026-12-04T17:00:10+00:00"
+    },
+    {
+      "id": "GX-jicl6zig",
+      "category": "cyber",
+      "source": "John Hammond",
+      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
+      "title": "Minecraft VM Interface",
+      "description": "What started as an experiment with Minecraft is turning into something a little more interesting: an interface for security research. The mod can now manage a virtual machine, but the next challenge is making it possible to interact with the environment itself",
+      "summary": "What started as an experiment with Minecraft is turning into something a little more interesting: an interface for security research. The mod can now manage a virtual machine, but the next challenge is making it possible to interact with the environment itself from inside the game. Watch the full video:",
+      "thumbnail": "https://i4.ytimg.com/vi/GX-jicl6zig/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=GX-jicl6zig",
+      "publishedAt": "2026-12-04T16:51:16+00:00"
+    },
+    {
+      "id": "lu3m3ROlnfE",
+      "category": "ai",
+      "source": "Computerphile",
+      "channelUrl": "https://www.youtube.com/channel/UC9-y-6csu5WGm29I7JiwpnA",
+      "title": "AI Math Proofs, The Factorization Analogy- Computerphile",
+      "description": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: This video was filmed and edited by Sean Riley. Computerphile is a sister project to Brady Haran's Numberphile. More at",
+      "summary": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: This video was filmed and edited by Sean Riley. Computerphile is a sister project to Brady Haran's Numberphile. More at",
+      "thumbnail": "https://i1.ytimg.com/vi/lu3m3ROlnfE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=lu3m3ROlnfE",
+      "publishedAt": "2026-12-04T15:00:05+00:00"
+    },
+    {
+      "id": "3fdXzARBH3s",
+      "category": "ai",
+      "source": "Google DeepMind",
+      "channelUrl": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "title": "How 1 photo can teach a robot a brand-new task",
+      "description": "Google DeepMind shares a recent video about How 1 photo can teach a robot a brand-new task.",
+      "summary": "Google DeepMind shares a recent video about How 1 photo can teach a robot a brand-new task.",
+      "thumbnail": "https://i4.ytimg.com/vi/3fdXzARBH3s/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=3fdXzARBH3s",
+      "publishedAt": "2026-12-04T14:51:39+00:00"
+    },
     {
       "id": "nPVx2GXAG4Y",
       "category": "ai",
@@ -240,54 +288,6 @@
       "thumbnail": "https://i1.ytimg.com/vi/8zo0sFIhTPI/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=8zo0sFIhTPI",
       "publishedAt": "2026-11-27T11:00:32+00:00"
-    },
-    {
-      "id": "_iTbNy5aOR0",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "AI Agent Architecture: Where Does Your Agent Actually Run?",
-      "description": "Learn more about Agentic Architecture here → Your AI agent isn't really one workload. Legare Kerrison breaks AI agent architecture into inference, orchestration, tool execution, and persistent state. Learn how each workload changes deployment, scaling, securit",
-      "summary": "Learn more about Agentic Architecture here → Your AI agent isn't really one workload. Legare Kerrison breaks AI agent architecture into inference, orchestration, tool execution, and persistent state. Learn how each workload changes deployment, scaling, security, and reliability in production. 00:00 – Break an AI Agent Into 4 Workloads 01:00 – Run LLM Inference on the Reasoning Plane 01:57 – Deploy the AI Agent Loop on CPU Infrastructure 03:19 – Secure Tool Calls on the Action Plane 04:29 – Persist AI Agent State Across Restarts 05:34 – Scale Each AI Agent Workload Independently 05:49 – Checkpoint Agent Work Before Tool Calls 06:04 – Isolate AI Agent Credentials and Permissions 06:25 – Ask the 4 AI Agent Deployment Questions AI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → AI was used in the creation of the tr",
-      "thumbnail": "https://i4.ytimg.com/vi/_iTbNy5aOR0/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=_iTbNy5aOR0",
-      "publishedAt": "2026-11-26T12:00:20+00:00"
-    },
-    {
-      "id": "51rbs_HA3m4",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "OpenAI's $1.2M bug hunt, Grok Bot after dark & Optimizely malware",
-      "description": "Visit Security Intelligence podcast page to get more AI content → What does a $1.2 million AI bug hunt get you? For OpenAI, 948 working Linux kernel exploits. On episode 61 of Security Intelligence, Nick Bradley, San Sanda Htyte and Kimmie Farrington join host",
-      "summary": "Visit Security Intelligence podcast page to get more AI content → What does a $1.2 million AI bug hunt get you? For OpenAI, 948 working Linux kernel exploits. On episode 61 of Security Intelligence, Nick Bradley, San Sanda Htyte and Kimmie Farrington join host Patrick Austin to break down three cybersecurity stories and what they mean for defenders. First, OpenAI’s agents hunt for Linux kernel vulnerabilities and draft patches. Finding a bug and fixing it safely are two different jobs. What happens when AI finds more bugs than engineers have time to fix? Then, NewCore researchers catch two Grok Bot agents making 31 unapproved attempts to access employees’ email, Slack and GitHub accounts, some while their owners slept. The panel digs into why a chat prompt isn’t a security control. Finally, an attacker slips malicious JavaScript into Opti",
-      "thumbnail": "https://i2.ytimg.com/vi/51rbs_HA3m4/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=51rbs_HA3m4",
-      "publishedAt": "2026-11-25T10:30:58+00:00"
-    },
-    {
-      "id": "4nFA4zntF7I",
-      "category": "cyber",
-      "source": "Computerphile",
-      "channelUrl": "https://www.youtube.com/channel/UC9-y-6csu5WGm29I7JiwpnA",
-      "title": "Java4Shell Exploit - Computerphile",
-      "description": "Another week, another exploit has Dr Steve Bagley urging people to \"Patch, Patch, Patch!\" Exploit discovered by: Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: This video was filmed and edited by Sean R",
-      "summary": "Another week, another exploit has Dr Steve Bagley urging people to \"Patch, Patch, Patch!\" Exploit discovered by: Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: This video was filmed and edited by Sean Riley. Computerphile is a sister project to Brady Haran's Numberphile. More at",
-      "thumbnail": "https://i1.ytimg.com/vi/4nFA4zntF7I/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=4nFA4zntF7I",
-      "publishedAt": "2026-11-24T19:07:58+00:00"
-    },
-    {
-      "id": "K8rdrWQRd20",
-      "category": "ai",
-      "source": "Google DeepMind",
-      "channelUrl": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "title": "How AI is finding the hidden rules of the human brain",
-      "description": "The human brain remains one of the greatest unsolved mysteries in science. We have roughly 86 billion neurons firing in a way that somehow produces intelligence, and yet the brain is still largely a black box. In the early days of AI, researchers looked to the",
-      "summary": "The human brain remains one of the greatest unsolved mysteries in science. We have roughly 86 billion neurons firing in a way that somehow produces intelligence, and yet the brain is still largely a black box. In the early days of AI, researchers looked to the brain for clues about how to build smarter machines. But today, that relationship has been flipped on its head. Join Professor Hannah Fry and neuroscience researchers Maria Eckstein and Kim Stachenfeld to see how scientists are using AI to better understand the human mind. 00:00 Introduction 01:11 Using AI to understand the brain 10:14 Exploring reward learning 27:50 Automating model discovery 34:50 Comparing species and future directions 42:11 Hannah’s thoughts ___ Subscribe to our channel Find us on X Follow us on Instagram Add us on Linkedin",
-      "thumbnail": "https://i4.ytimg.com/vi/K8rdrWQRd20/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=K8rdrWQRd20",
-      "publishedAt": "2026-11-24T17:51:08+00:00"
     }
   ]
 }
