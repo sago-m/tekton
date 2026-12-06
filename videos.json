@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-05T15:34:18+00:00",
+  "updatedAt": "2026-12-06T15:36:56+00:00",
   "videos": [
+    {
+      "id": "7ho6vc1HCuE",
+      "category": "cyber",
+      "source": "Computerphile",
+      "channelUrl": "https://www.youtube.com/channel/UC9-y-6csu5WGm29I7JiwpnA",
+      "title": "The End of \"Set & Forget\" Security - Computerphile",
+      "description": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: This video was filmed and edited by Sean Riley. Computerphile is a sister project to Brady Haran's Numberphile. More at",
+      "summary": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: This video was filmed and edited by Sean Riley. Computerphile is a sister project to Brady Haran's Numberphile. More at",
+      "thumbnail": "https://i4.ytimg.com/vi/7ho6vc1HCuE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=7ho6vc1HCuE",
+      "publishedAt": "2026-12-06T13:00:30+00:00"
+    },
+    {
+      "id": "TmtNq5pELvk",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "What Is Semantic Routing? Smarter Model Selection for AI Agents",
+      "description": "Learn more about AI Agents here → One LLM shouldn't handle every AI agent request. Grace Ableidinger explains how semantic routing chooses models based on difficulty, reasoning, security, language, and cached context. Learn how smarter routing can reduce cost ",
+      "summary": "Learn more about AI Agents here → One LLM shouldn't handle every AI agent request. Grace Ableidinger explains how semantic routing chooses models based on difficulty, reasoning, security, language, and cached context. Learn how smarter routing can reduce cost and latency without sacrificing capability. 00:00 – See Why One LLM Isn't Enough for AI Agents 00:43 – Understand What Semantic Routing Does 01:14 – Route Models, Reasoning, Security & Cached Answers 01:57 – Follow Semantic Routing Through an AI Coding Agent 03:06 – Send Simple Requests to Smaller Local Models 03:33 – Route Hard Problems to Reasoning Models 03:53 – Keep Sensitive Data on Safer AI Routes 04:42 – Stop Prompt Injection Before It Reaches the Model 05:05 – Route by Language & Reuse Semantic Cache 05:48 – Handle Misroutes with Guardrails and Fallbacks AI news moves fast. S",
+      "thumbnail": "https://i1.ytimg.com/vi/TmtNq5pELvk/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=TmtNq5pELvk",
+      "publishedAt": "2026-12-06T12:00:05+00:00"
+    },
     {
       "id": "XXQ0UUxUV90",
       "category": "ai",
@@ -264,30 +288,6 @@
       "thumbnail": "https://i2.ytimg.com/vi/iR4Cy-RURbo/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=iR4Cy-RURbo",
       "publishedAt": "2026-11-29T12:00:11+00:00"
-    },
-    {
-      "id": "n8V1TlUGGc4",
-      "category": "cyber",
-      "source": "John Hammond",
-      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
-      "title": "Minecraft Malware Lab",
-      "description": "I've been pushing this Minecraft security research project quite a bit further. There's now real infrastructure behind the experiment, and we're working out how to make the game interface useful for malware research. Watch the full video:",
-      "summary": "I've been pushing this Minecraft security research project quite a bit further. There's now real infrastructure behind the experiment, and we're working out how to make the game interface useful for malware research. Watch the full video:",
-      "thumbnail": "https://i3.ytimg.com/vi/n8V1TlUGGc4/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=n8V1TlUGGc4",
-      "publishedAt": "2026-11-28T17:46:27+00:00"
-    },
-    {
-      "id": "8zo0sFIhTPI",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "Is AI too pessimistic? Plus, Jensen Huang returns to NVIDIA",
-      "description": "Visit Mixture of Experts podcast page to get more AI content → Could a more pessimistic AI model be a better one? This week on Mixture of Experts, host David Zax is joined by Mihai Criveti, Skyler Speakman and Martin Keen. First, Jensen Huang is back at NVIDIA",
-      "summary": "Visit Mixture of Experts podcast page to get more AI content → Could a more pessimistic AI model be a better one? This week on Mixture of Experts, host David Zax is joined by Mihai Criveti, Skyler Speakman and Martin Keen. First, Jensen Huang is back at NVIDIA after less than two weeks away. The panel looks beyond the chips to what makes NVIDIA’s developer ecosystem so valuable. As Mihai puts it, why not give away the recipe if you’re selling the oven? Next, Microsoft introduces licensed weight models, offering a middle ground between open and closed models. Martin explains why making an AI model better at one thing could make it worse at others. Finally, new research out of Oxford suggests AI models have a bleaker outlook on the world than humans do. The findings raise a bigger philosophical question: how much should we want AI to think",
-      "thumbnail": "https://i1.ytimg.com/vi/8zo0sFIhTPI/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=8zo0sFIhTPI",
-      "publishedAt": "2026-11-27T11:00:32+00:00"
     }
   ]
 }
