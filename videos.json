@@ -1,6 +1,90 @@
 {
-  "updatedAt": "2026-12-06T15:36:56+00:00",
+  "updatedAt": "2026-12-08T18:17:46+00:00",
   "videos": [
+    {
+      "id": "tzsInx2b0wY",
+      "category": "cyber",
+      "source": "John Hammond",
+      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
+      "title": "Industrial Control Logic",
+      "description": "An HMI can send commands to a PLC, but that doesn't mean every requested state change will be accepted by the control logic. Understanding how the controller evaluates and enforces process states is an important part of industrial control system security. Work",
+      "summary": "An HMI can send commands to a PLC, but that doesn't mean every requested state change will be accepted by the control logic. Understanding how the controller evaluates and enforces process states is an important part of industrial control system security. Working through Dahvid Schloss's water tower Hackalong: Full video:",
+      "thumbnail": "https://i1.ytimg.com/vi/tzsInx2b0wY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=tzsInx2b0wY",
+      "publishedAt": "2026-12-08T17:06:13+00:00"
+    },
+    {
+      "id": "Np09kWcQXzU",
+      "category": "ai",
+      "source": "Google DeepMind",
+      "channelUrl": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "title": "Nano Banana 3: Built for creative work",
+      "description": "Nano Banana 3 moves beyond one-shot image generation to give you hands-on control over your visuals. Instead of starting over with every turn, the model understands the individual parts of your image, so you can isolate, move, or resize elements while keeping ",
+      "summary": "Nano Banana 3 moves beyond one-shot image generation to give you hands-on control over your visuals. Instead of starting over with every turn, the model understands the individual parts of your image, so you can isolate, move, or resize elements while keeping the rest of your picture consistent, using a simple tap, movement, scribble, or prompt. Nano Banana 3 is rolling out globally across Google products including the Gemini app, the Gemini API, Gemini for business and more. Features, limits and availability vary by product, country, and plan (18+). Learn more: Start building in Google AI Studio:",
+      "thumbnail": "https://i3.ytimg.com/vi/Np09kWcQXzU/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
+      "publishedAt": "2026-12-08T16:56:53+00:00"
+    },
+    {
+      "id": "jWO6xPTQ2ac",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "Pick a Side: AI Edition | AGI, ASI, Prompt Injection & Other AI Debates",
+      "description": "Learn more about the Different Types of Artificial Intelligence here → Five AI questions. Two experts. No sitting on the fence. Martin Keen and Jeff Crume debate superintelligence, AI understanding, prompt injection, disclosure, and whether AI is making us les",
+      "summary": "Learn more about the Different Types of Artificial Intelligence here → Five AI questions. Two experts. No sitting on the fence. Martin Keen and Jeff Crume debate superintelligence, AI understanding, prompt injection, disclosure, and whether AI is making us less capable. Graeme Noseworthy decides who made the stronger case. 00:00 – Enter the Pick a Side AI Debate 00:23 – Is Artificial Superintelligence Two Years Away? 03:31 – Can AI Really Understand Anything? 06:22 – Is Prompt Injection a Solvable Problem? 10:08 – Should AI Always Disclose It Is AI? 10:39 – Is AI Making Us Less Intelligent? 11:27 – See Who Wins the AI Debate AI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → AI was used in the creation of the transcript and metadata for this video. ---------------------------------------------------------------",
+      "thumbnail": "https://i3.ytimg.com/vi/jWO6xPTQ2ac/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=jWO6xPTQ2ac",
+      "publishedAt": "2026-12-08T12:00:13+00:00"
+    },
+    {
+      "id": "c9PXZNY2zQ8",
+      "category": "cyber",
+      "source": "John Hammond",
+      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
+      "title": "Payload Podcast 013 - Privilege Inheritance via MCP",
+      "description": "Learn Cybersecurity and more with Just Hacking Training: See what else I'm up to with: ℹ️ Resources: See what cybersecurity events are happening: Learn how to code with CodeCrafters: Host your own VPN with OpenVPN: Get Blue Team Training and SOC Analyst Certif",
+      "summary": "Learn Cybersecurity and more with Just Hacking Training: See what else I'm up to with: ℹ️ Resources: See what cybersecurity events are happening: Learn how to code with CodeCrafters: Host your own VPN with OpenVPN: Get Blue Team Training and SOC Analyst Certifications with CyberDefenders:",
+      "thumbnail": "https://i4.ytimg.com/vi/c9PXZNY2zQ8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=c9PXZNY2zQ8",
+      "publishedAt": "2026-12-08T06:34:36+00:00"
+    },
+    {
+      "id": "Qsh7MimQoVs",
+      "category": "cyber",
+      "source": "LiveOverflow",
+      "channelUrl": "https://www.youtube.com/channel/UClcE-kVhqyiHCcjYwcpfj9w",
+      "title": "Heap Buffer Overflow With a Custom HEIF Image // libheif",
+      "description": "AI built the libheif exploit for the OpenAI Discourse hack, but I still want to understand it. So we walked through the HEIF parser, wrote an image builder in Python, and trigger the heap buffer overflow. This video is sponsored by Hextree.io, our online cyber",
+      "summary": "AI built the libheif exploit for the OpenAI Discourse hack, but I still want to understand it. So we walked through the HEIF parser, wrote an image builder in Python, and trigger the heap buffer overflow. This video is sponsored by Hextree.io, our online cybersecurity training platform. LEARN ON HEXTREE (ad) Learn hacking on Hextree: Join the Hextree Discord: WATCH THE SERIES Previous video: HEIF format episode: Full playlist: RESOURCES Hacktron's original research: libheif source code: Upstream overlay fix: Discourse security advisory: HEIF technical overview: Registered box types: Corkami file format diagrams: CHAPTERS 00:00 - Why understand the exploit if AI built it? 01:19 - How HEIF boxes are structured 02:37 - Parsing nested metadata and full boxes 06:04 - Building the meta and handler boxes in Python 07:21 - Adding image IDs and pr",
+      "thumbnail": "https://i2.ytimg.com/vi/Qsh7MimQoVs/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Qsh7MimQoVs",
+      "publishedAt": "2026-12-07T17:30:13+00:00"
+    },
+    {
+      "id": "ueLPr_YjAnY",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "DevSecOps for AI Coding Agents: Why Scanning Isn’t Enough",
+      "description": "Learn more about DevSecOps here → Secure code is only part of securing AI development. Jeff Crume explains how DevSecOps governs AI coding agents through scanning, testing, access controls, validation, and human approval. Learn why agentic security must extend",
+      "summary": "Learn more about DevSecOps here → Secure code is only part of securing AI development. Jeff Crume explains how DevSecOps governs AI coding agents through scanning, testing, access controls, validation, and human approval. Learn why agentic security must extend beyond generated code. 00:00 – See How AI Agents Expand Software Security Risk 01:18 – Understand DevSecOps for AI Development 02:49 – Compare DevSecOps with Shift Left Security 04:12 – Control What AI Coding Agents Can Do 05:26 – Build a DevSecOps Pipeline for AI-Assisted Development 06:35 – Turn Security Findings into a Feedback Loop 07:03 – Go Beyond Vulnerability Scanning 07:56 – Keep Humans in Control of AI Development 08:49 – Secure the Expanded Agentic AI Attack Surface 09:37 – Govern AI-Driven Software Delivery End to End AI news moves fast. Sign up for a monthly newsletter",
+      "thumbnail": "https://i2.ytimg.com/vi/ueLPr_YjAnY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ueLPr_YjAnY",
+      "publishedAt": "2026-12-07T12:00:14+00:00"
+    },
+    {
+      "id": "pqTjVXF_1jc",
+      "category": "cyber",
+      "source": "John Hammond",
+      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
+      "title": "Cybersecurity Never Stops",
+      "description": "Cybersecurity is a huge field, and nobody has every corner of it figured out. Working through PLC Nightmare is a reminder that learning often means experimenting, troubleshooting, and getting comfortable with the parts you haven't mastered yet. This training b",
+      "summary": "Cybersecurity is a huge field, and nobody has every corner of it figured out. Working through PLC Nightmare is a reminder that learning often means experimenting, troubleshooting, and getting comfortable with the parts you haven't mastered yet. This training builds on the work of Dahvid Schloss: Watch the full video:",
+      "thumbnail": "https://i1.ytimg.com/vi/pqTjVXF_1jc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=pqTjVXF_1jc",
+      "publishedAt": "2026-12-06T17:40:42+00:00"
+    },
     {
       "id": "7ho6vc1HCuE",
       "category": "cyber",
@@ -204,90 +288,6 @@
       "thumbnail": "https://i4.ytimg.com/vi/OMJP67YRNXc/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=OMJP67YRNXc",
       "publishedAt": "2026-12-01T17:05:42+00:00"
-    },
-    {
-      "id": "1rQEGKjcVEM",
-      "category": "cyber",
-      "source": "Computerphile",
-      "channelUrl": "https://www.youtube.com/channel/UC9-y-6csu5WGm29I7JiwpnA",
-      "title": "Bank Encryption is Not Broken! - Computerphile",
-      "description": "The latest revelation from the AI labs suggested there's a way to break lattice encryption, but as Mike explains, it's very much an academic problem! Paper: Response from the cryptography community: Shor's Algorithm for Quantum Computing: Previous video title:",
-      "summary": "The latest revelation from the AI labs suggested there's a way to break lattice encryption, but as Mike explains, it's very much an academic problem! Paper: Response from the cryptography community: Shor's Algorithm for Quantum Computing: Previous video title: Is Bank Encryption Broken? Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: This video was filmed and edited by Sean Riley. Computerphile is a sister project to Brady Haran's Numberphile. More at",
-      "thumbnail": "https://i2.ytimg.com/vi/1rQEGKjcVEM/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=1rQEGKjcVEM",
-      "publishedAt": "2026-12-01T16:37:34+00:00"
-    },
-    {
-      "id": "c9PXZNY2zQ8",
-      "category": "cyber",
-      "source": "John Hammond",
-      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
-      "title": "Payload Podcast 013 - Catchup",
-      "description": "Learn Cybersecurity and more with Just Hacking Training: See what else I'm up to with: ℹ️ Resources: See what cybersecurity events are happening: Learn how to code with CodeCrafters: Host your own VPN with OpenVPN: Get Blue Team Training and SOC Analyst Certif",
-      "summary": "Learn Cybersecurity and more with Just Hacking Training: See what else I'm up to with: ℹ️ Resources: See what cybersecurity events are happening: Learn how to code with CodeCrafters: Host your own VPN with OpenVPN: Get Blue Team Training and SOC Analyst Certifications with CyberDefenders:",
-      "thumbnail": "https://i4.ytimg.com/vi/c9PXZNY2zQ8/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=c9PXZNY2zQ8",
-      "publishedAt": "2026-12-01T16:27:26+00:00"
-    },
-    {
-      "id": "j04HOCQgRrA",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "Can You Prove What Data Your AI Is Using?",
-      "description": "Learn more about Data Provenance here → Your AI cited a source, but was it real? Martin Keen explains how pretraining, fine-tuning, RAG, prompts, and tools supply data to AI models. Learn how visibility, lineage, residency, and evidence improve AI traceability",
-      "summary": "Learn more about Data Provenance here → Your AI cited a source, but was it real? Martin Keen explains how pretraining, fine-tuning, RAG, prompts, and tools supply data to AI models. Learn how visibility, lineage, residency, and evidence improve AI traceability and trust. 00:00 – Question Where AI Gets Its Answers 00:41 – Identify the 4 Sources of AI Data 01:09 – Trace Pretraining and Fine-Tuning Data 01:58 – Retrieve AI Context with RAG 02:42 – Add Prompts and Tool Data to AI Context 03:11 – Attribute AI Answers to the Context Window 03:50 – Understand the Limits of Training Data Attribution 05:16 – Build AI Trust with 5 Data Controls 05:31 – Add Visibility and Lineage to RAG Data 07:54 – Track Residency, Evidence & Trust AI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → AI was used in the creation of the tran",
-      "thumbnail": "https://i3.ytimg.com/vi/j04HOCQgRrA/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=j04HOCQgRrA",
-      "publishedAt": "2026-12-01T12:00:16+00:00"
-    },
-    {
-      "id": "sJf0dOU2JJs",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "Why \"Fixing\" Vulnerabilities Fails",
-      "description": "Patching vulnerabilities isn't always simple. One fix can break 300 legacy apps. Discover why 'fixing' security is more complex than it seems. --------------------------------------------------------------------------------------------------------- Find us on ",
-      "summary": "Patching vulnerabilities isn't always simple. One fix can break 300 legacy apps. Discover why 'fixing' security is more complex than it seems. --------------------------------------------------------------------------------------------------------- Find us on YouTube: 🔵 IBM Technology: 🔵 IBM: 🔵 IBM Developer:",
-      "thumbnail": "https://i4.ytimg.com/vi/sJf0dOU2JJs/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=sJf0dOU2JJs",
-      "publishedAt": "2026-11-30T17:00:11+00:00"
-    },
-    {
-      "id": "abDF1dmWFdE",
-      "category": "cyber",
-      "source": "John Hammond",
-      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
-      "title": "We Hacked a Water Tower",
-      "description": "Use Keeper Security's Developer Center to keep your team and AI agents in check: Check out Dahvid and his channel: Learn Cybersecurity and more with Just Hacking Training: See what else I'm up to with: ℹ️ Resources: See what cybersecurity events are happening:",
-      "summary": "Use Keeper Security's Developer Center to keep your team and AI agents in check: Check out Dahvid and his channel: Learn Cybersecurity and more with Just Hacking Training: See what else I'm up to with: ℹ️ Resources: See what cybersecurity events are happening: Learn how to code with CodeCrafters: Host your own VPN with OpenVPN: Get Blue Team Training and SOC Analyst Certifications with CyberDefenders:",
-      "thumbnail": "https://i2.ytimg.com/vi/abDF1dmWFdE/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=abDF1dmWFdE",
-      "publishedAt": "2026-11-30T16:00:10+00:00"
-    },
-    {
-      "id": "A4mVHSblhXM",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "AI Coding Agents: Can You Trust the Code Enough to Ship?",
-      "description": "Learn more about Code Governance here → AI can generate code fast, but can you trust it? Sam Anthony explains how validation and governance help teams verify AI coding agents across testing, security, requirements, and outcomes. Learn what AI-generated code ne",
-      "summary": "Learn more about Code Governance here → AI can generate code fast, but can you trust it? Sam Anthony explains how validation and governance help teams verify AI coding agents across testing, security, requirements, and outcomes. Learn what AI-generated code needs before it's ready to ship. 00:00 – Ask If AI-Generated Code Is Ready to Ship 01:04 – Govern AI Coding Agents Across the SDLC 01:37 – Build Guardrails and Validation Into Development 02:16 – Validate AI Outcomes, Not Just Code Outputs 02:48 – Scale Verification with AI Agent Autonomy 03:33 – Make AI Governance Continuous 03:56 – Catch AI-Generated Bugs Earlier 04:41 – Validate Every Feature, Commit & Pull Request 05:01 – Use Governance to Ship AI Code Faster 05:28 – Move AI Code from Prompt to Production AI news moves fast. Sign up for a monthly newsletter for AI updates from IBM",
-      "thumbnail": "https://i2.ytimg.com/vi/A4mVHSblhXM/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=A4mVHSblhXM",
-      "publishedAt": "2026-11-30T12:00:21+00:00"
-    },
-    {
-      "id": "iR4Cy-RURbo",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "Why AI Agents Need Sandboxes for Security & Access Control",
-      "description": "Learn more about AI Agent Security here → Giving AI agents more access also creates more risk. Legare Kerrison explains how sandboxes protect AI agents with default-deny policies, secret isolation, and access controls. Learn how sandboxing limits prompt inject",
-      "summary": "Learn more about AI Agent Security here → Giving AI agents more access also creates more risk. Legare Kerrison explains how sandboxes protect AI agents with default-deny policies, secret isolation, and access controls. Learn how sandboxing limits prompt injection and protects production systems. 00:00 – See Why Powerful AI Agents Create Security Risk 00:30 – Understand Prompt Injection Against AI Agents 00:56 – Sandbox AI Agents with Policy Controls 01:32 – Restrict Agent Access with Default Deny 02:14 – Protect AI Agent Secrets and Credentials 03:14 – Enforce AI Agent Policies with a Supervisor 04:10 – Manage Agent Sandboxes from a Gateway 04:35 – Deploy Sandboxes Across Containers and Kubernetes 05:00 – Monitor and Update AI Agent Policies 05:36 – Keep AI Agents Inside Their Security Boundary AI news moves fast. Sign up for a monthly ne",
-      "thumbnail": "https://i2.ytimg.com/vi/iR4Cy-RURbo/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=iR4Cy-RURbo",
-      "publishedAt": "2026-11-29T12:00:11+00:00"
     }
   ]
 }
