@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-08T18:17:46+00:00",
+  "updatedAt": "2026-12-09T20:52:25+00:00",
   "videos": [
+    {
+      "id": "Tr6yWDB0f0c",
+      "category": "cyber",
+      "source": "John Hammond",
+      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
+      "title": "Patching NemesIIS Isn't Enough",
+      "description": "Learn Cybersecurity and more with Just Hacking Training: See what else I'm up to with: ℹ️ Resources: See what cybersecurity events are happening: Learn how to code with CodeCrafters: Host your own VPN with OpenVPN: Get Blue Team Training and SOC Analyst Certif",
+      "summary": "Learn Cybersecurity and more with Just Hacking Training: See what else I'm up to with: ℹ️ Resources: See what cybersecurity events are happening: Learn how to code with CodeCrafters: Host your own VPN with OpenVPN: Get Blue Team Training and SOC Analyst Certifications with CyberDefenders:",
+      "thumbnail": "https://i1.ytimg.com/vi/Tr6yWDB0f0c/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Tr6yWDB0f0c",
+      "publishedAt": "2026-12-09T20:00:30+00:00"
+    },
+    {
+      "id": "wQmqdYomwac",
+      "category": "cyber",
+      "source": "John Hammond",
+      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
+      "title": "nemesIIS",
+      "description": "Talking to robots... || Give OneLeet some love for all their support!",
+      "summary": "Talking to robots... || Give OneLeet some love for all their support!",
+      "thumbnail": "https://i4.ytimg.com/vi/wQmqdYomwac/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=wQmqdYomwac",
+      "publishedAt": "2026-12-09T18:49:19+00:00"
+    },
+    {
+      "id": "_S9hfFa-REU",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "Quantum deadlines move up, and AI targets government agencies",
+      "description": "Visit Security Intelligence podcast page to get more security content → If your post-quantum migration plan targets 2030, it may be time to move the date up. This week on Security Intelligence, Dave McGinnis and Jeff Crume join host Patrick Austin to break dow",
+      "summary": "Visit Security Intelligence podcast page to get more security content → If your post-quantum migration plan targets 2030, it may be time to move the date up. This week on Security Intelligence, Dave McGinnis and Jeff Crume join host Patrick Austin to break down three cybersecurity stories and what they mean for defenders. Then J.R. Rao sits down with Patrick for a one-on-one on post-quantum cryptography. First, CISA says it has responded to numerous incidents involving agentic offensive frameworks: AI-powered penetration testing platforms used against federal, state and local government agencies. The tactics are familiar, but the speed and volume are not. Can defenders keep pace? Then, the React2Keys campaign exploited the React2Shell vulnerability to breach about 400 organizations in roughly 10 days, according to researchers at CloudSEK.",
+      "thumbnail": "https://i4.ytimg.com/vi/_S9hfFa-REU/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=_S9hfFa-REU",
+      "publishedAt": "2026-12-09T09:30:15+00:00"
+    },
     {
       "id": "tzsInx2b0wY",
       "category": "cyber",
@@ -20,7 +56,7 @@
       "channelUrl": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
       "title": "Nano Banana 3: Built for creative work",
       "description": "Nano Banana 3 moves beyond one-shot image generation to give you hands-on control over your visuals. Instead of starting over with every turn, the model understands the individual parts of your image, so you can isolate, move, or resize elements while keeping ",
-      "summary": "Nano Banana 3 moves beyond one-shot image generation to give you hands-on control over your visuals. Instead of starting over with every turn, the model understands the individual parts of your image, so you can isolate, move, or resize elements while keeping the rest of your picture consistent, using a simple tap, movement, scribble, or prompt. Nano Banana 3 is rolling out globally across Google products including the Gemini app, the Gemini API, Gemini for business and more. Features, limits and availability vary by product, country, and plan (18+). Learn more: Start building in Google AI Studio:",
+      "summary": "Nano Banana 3 moves beyond one-shot image generation to give you hands-on control over your visuals. Instead of starting over with every turn, the model understands the individual parts of your image, so you can isolate, move, or resize elements while keeping the rest of your picture consistent, using a simple tap, movement, scribble, or prompt. Nano Banana 3 is rolling out globally across Google products including the Gemini app, the Gemini API, Gemini for business and more. Features, limits and availability vary by product, country, and plan (18+). Learn more: Start building in Google AI Studio: ___ Subscribe to our channel Find us on X Follow us on Instagram Add us on LinkedIn:",
       "thumbnail": "https://i3.ytimg.com/vi/Np09kWcQXzU/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
       "publishedAt": "2026-12-08T16:56:53+00:00"
@@ -252,42 +288,6 @@
       "thumbnail": "https://i3.ytimg.com/vi/z154n4aT5bw/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=z154n4aT5bw",
       "publishedAt": "2026-12-02T17:00:13+00:00"
-    },
-    {
-      "id": "RftbME3RVM4",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "Anthropic tests AI's self-control, plus the cyberattacks that weren't",
-      "description": "Visit Security Intelligence podcast page to get more cybersecurity content → Give an AI agent a hard task and a leaky sandbox, and it might find its own way out. This week on Security Intelligence, J.R. Rao, Evelyn Anderson and Stephen Coraggio join guest host",
-      "summary": "Visit Security Intelligence podcast page to get more cybersecurity content → Give an AI agent a hard task and a leaky sandbox, and it might find its own way out. This week on Security Intelligence, J.R. Rao, Evelyn Anderson and Stephen Coraggio join guest host Amber Forrest to break down three stories about the limits of our security controls. First, Anthropic's Siren puts AI agents in deliberately vulnerable sandboxes to see what tempts them to break out. Turns out, overeager AI agents have something in common with human system administrators. Then, Anthropic researchers look inside AI models and find traces of dangerous cybersecurity knowledge the models were trained to forget. What would it take to prove that knowledge is actually gone? Finally, a string of IT outages has people wondering whether they're under attack. The panel digs in",
-      "thumbnail": "https://i3.ytimg.com/vi/RftbME3RVM4/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=RftbME3RVM4",
-      "publishedAt": "2026-12-02T09:30:39+00:00"
-    },
-    {
-      "id": "J1DpMXlboWA",
-      "category": "cyber",
-      "source": "John Hammond",
-      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
-      "title": "Minecraft Meets Infosec",
-      "description": "I've been exploring a pretty unconventional way to approach security research. The more I work on this Minecraft project, the more interesting the possibilities become. There's a lot of room to experiment when you rethink what an interface for security tooling",
-      "summary": "I've been exploring a pretty unconventional way to approach security research. The more I work on this Minecraft project, the more interesting the possibilities become. There's a lot of room to experiment when you rethink what an interface for security tooling could look like. Watch the full video:",
-      "thumbnail": "https://i3.ytimg.com/vi/J1DpMXlboWA/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=J1DpMXlboWA",
-      "publishedAt": "2026-12-01T18:26:47+00:00"
-    },
-    {
-      "id": "OMJP67YRNXc",
-      "category": "ai",
-      "source": "Google DeepMind",
-      "channelUrl": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "title": "CellGemma: Simulating how cells respond to drugs",
-      "description": "Taking a new drug from conception to approval can take 10 to 15 years and cost more than a billion dollars. CellGemma is an open AI model that simulates how cells respond to drugs and other biological perturbations in silico, turning months of physical trial a",
-      "summary": "Taking a new drug from conception to approval can take 10 to 15 years and cost more than a billion dollars. CellGemma is an open AI model that simulates how cells respond to drugs and other biological perturbations in silico, turning months of physical trial and error into hours on a single GPU. It works by representing a cell's RNA gene expression in text format and sorting genes by expression count, enabling it to learn cellular states and predict responses to interventions before entering the wet lab. In a research collaboration with cellular immunologist Daniel Baker, PhD at the University of Pennsylvania, Google DeepMind researchers ran a large virtual screen using CellGemma to look for drugs and gene targets that could increase expression of GPNMB—a protective protein against cellular stress—on thyroid cancer cells, turning GPNMB-ne",
-      "thumbnail": "https://i4.ytimg.com/vi/OMJP67YRNXc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=OMJP67YRNXc",
-      "publishedAt": "2026-12-01T17:05:42+00:00"
     }
   ]
 }
