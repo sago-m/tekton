@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-09T20:52:25+00:00",
+  "updatedAt": "2026-12-10T22:35:12+00:00",
   "videos": [
+    {
+      "id": "Id6T3Bv5BKc",
+      "category": "cyber",
+      "source": "Computerphile",
+      "channelUrl": "https://www.youtube.com/channel/UC9-y-6csu5WGm29I7JiwpnA",
+      "title": "Microsoft's ASP.net vulnerability: NemesIIS - Computerphile",
+      "description": "Is your server actually secure? Dr. Steve Bagley breaks down NemesIIS, a critical vulnerability found in ASP.NET that allows for Remote Code Execution (RCE). While many believe switching to memory-safe languages eliminates these risks, this exploit proves that",
+      "summary": "Is your server actually secure? Dr. Steve Bagley breaks down NemesIIS, a critical vulnerability found in ASP.NET that allows for Remote Code Execution (RCE). While many believe switching to memory-safe languages eliminates these risks, this exploit proves that logic flaws and injection attacks can bypass those protections entirely. In this episode of the Vulnerability File, we explore: How ASP.NET compiles code on the fly. The \"clever\" use of Unicode characters to bypass Windows file naming restrictions. Why this is essentially a \"SQL Injection\" for the server's own compiled code. The danger of exploit chaining and privilege escalation. Adam Kues of Searchlight Labs' writeup: Running an SQL Injection: Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: This video was filmed and edited b",
+      "thumbnail": "https://i2.ytimg.com/vi/Id6T3Bv5BKc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Id6T3Bv5BKc",
+      "publishedAt": "2026-12-10T19:59:25+00:00"
+    },
+    {
+      "id": "C2cUt8y7uo4",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "Stop Hardcoding Your Credentials",
+      "description": "Hardcoded credentials are every security team's nightmare. Discover why this common developer habit is so dangerous and what you should do instead. 🔐 Security news moves fast. Sign up for a monthly newsletter for security updates from IBM → AI was used in the ",
+      "summary": "Hardcoded credentials are every security team's nightmare. Discover why this common developer habit is so dangerous and what you should do instead. 🔐 Security news moves fast. Sign up for a monthly newsletter for security updates from IBM → AI was used in the creation of the transcript and metadata for this video. --------------------------------------------------------------------------------------------------------- Find us on YouTube: 🔵 IBM Technology: 🔵 IBM: 🔵 IBM Developer:",
+      "thumbnail": "https://i4.ytimg.com/vi/C2cUt8y7uo4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=C2cUt8y7uo4",
+      "publishedAt": "2026-12-10T17:00:11+00:00"
+    },
+    {
+      "id": "FjtrS3hzXh0",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "Why AI Agents Need Reliable Systems: Fault Tolerance & Recovery",
+      "description": "Learn more about What is AgentOps here → AI agents can understand the task perfectly and still fail when the systems around them break. Prachi Modi explains why reliable AI agents need fault tolerance, safe recovery, workload isolation, observability, and high",
+      "summary": "Learn more about What is AgentOps here → AI agents can understand the task perfectly and still fail when the systems around them break. Prachi Modi explains why reliable AI agents need fault tolerance, safe recovery, workload isolation, observability, and high availability. Learn how production agentic AI handles partial failures, shared resources, and human-in-the-loop escalation. 00:00 – See What Happens When an AI Agent Call Times Out 00:39 – Understand Why AI Agents Need Reliable Systems 00:57 – Build Fault Tolerance Around Agent Failures 01:22 – Recover Interrupted AI Agent Workflows 01:53 – Isolate AI Agent Workloads and Shared Resources 02:40 – Connect Fault Tolerance, Recovery & Resiliency 03:04 – Turn System Resiliency into Availability 03:19 – Apply Proven Reliability Patterns to AI Agents 04:20 – Trace AI Agent Actions Before R",
+      "thumbnail": "https://i3.ytimg.com/vi/FjtrS3hzXh0/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=FjtrS3hzXh0",
+      "publishedAt": "2026-12-10T12:00:00+00:00"
+    },
     {
       "id": "Tr6yWDB0f0c",
       "category": "cyber",
@@ -252,42 +288,6 @@
       "thumbnail": "https://i3.ytimg.com/vi/2xupbb_ULxg/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=2xupbb_ULxg",
       "publishedAt": "2026-12-03T13:09:31+00:00"
-    },
-    {
-      "id": "q90cWKfItQU",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "7 AI Skills You Actually Need",
-      "description": "Learn more about Artificial Intelligence (AI) here → You don't need to master every new AI tool. Bri Kopecki breaks down seven durable AI skills, from literacy and verification to synthesis and judgment. Learn how to work with AI effectively while knowing when",
-      "summary": "Learn more about Artificial Intelligence (AI) here → You don't need to master every new AI tool. Bri Kopecki breaks down seven durable AI skills, from literacy and verification to synthesis and judgment. Learn how to work with AI effectively while knowing when human decisions still matter. 00:00 – Discover the 7 AI Skills You Actually Need 01:52 – Build Real AI Literacy 03:51 – Ask AI Sharper Questions 05:04 – Collaborate with AI, Don't Just Query It 06:38 – Verify AI Outputs Before You Trust Them 08:08 – Synthesize AI, Human & Expert Knowledge 09:14 – Make Judgment Calls AI Can't Make 10:45 – Know What Not to Delegate to AI 11:32 – Build AI Skills That Outlast the Tools AI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → AI was used in the creation of the transcript and metadata for this video. ----------------",
-      "thumbnail": "https://i2.ytimg.com/vi/q90cWKfItQU/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=q90cWKfItQU",
-      "publishedAt": "2026-12-03T12:00:38+00:00"
-    },
-    {
-      "id": "tWIv2mgeLxw",
-      "category": "cyber",
-      "source": "John Hammond",
-      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
-      "title": "Hey, it's been a while.",
-      "description": "Learn Cybersecurity and more with Just Hacking Training: See what else I'm up to with: ℹ️ Resources: See what cybersecurity events are happening: Learn how to code with CodeCrafters: Host your own VPN with OpenVPN: Get Blue Team Training and SOC Analyst Certif",
-      "summary": "Learn Cybersecurity and more with Just Hacking Training: See what else I'm up to with: ℹ️ Resources: See what cybersecurity events are happening: Learn how to code with CodeCrafters: Host your own VPN with OpenVPN: Get Blue Team Training and SOC Analyst Certifications with CyberDefenders:",
-      "thumbnail": "https://i1.ytimg.com/vi/tWIv2mgeLxw/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=tWIv2mgeLxw",
-      "publishedAt": "2026-12-02T23:02:44+00:00"
-    },
-    {
-      "id": "z154n4aT5bw",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "Agent Capability vs Permission",
-      "description": "Smart doesn't mean safe. Learn why AI agent intelligence must be separated from authority—and what that means for security. --------------------------------------------------------------------------------------------------------- Find us on YouTube: 🔵 IBM Tech",
-      "summary": "Smart doesn't mean safe. Learn why AI agent intelligence must be separated from authority—and what that means for security. --------------------------------------------------------------------------------------------------------- Find us on YouTube: 🔵 IBM Technology: 🔵 IBM: 🔵 IBM Developer:",
-      "thumbnail": "https://i3.ytimg.com/vi/z154n4aT5bw/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=z154n4aT5bw",
-      "publishedAt": "2026-12-02T17:00:13+00:00"
     }
   ]
 }
