@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-10T22:35:12+00:00",
+  "updatedAt": "2026-12-11T23:24:16+00:00",
   "videos": [
+    {
+      "id": "TNzjxU_yfbY",
+      "category": "cyber",
+      "source": "John Hammond",
+      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
+      "title": "CrocoRat Delivery Trick",
+      "description": "Social engineering doesn't always need a convincing email or malicious attachment. Sometimes the attacker just needs someone to follow instructions on a webpage. This CrocoRat campaign abuses a fake CAPTCHA to get users to launch a command, using DNS TXT recor",
+      "summary": "Social engineering doesn't always need a convincing email or malicious attachment. Sometimes the attacker just needs someone to follow instructions on a webpage. This CrocoRat campaign abuses a fake CAPTCHA to get users to launch a command, using DNS TXT records to retrieve the next stage. Full video:",
+      "thumbnail": "https://i1.ytimg.com/vi/TNzjxU_yfbY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=TNzjxU_yfbY",
+      "publishedAt": "2026-12-11T16:33:15+00:00"
+    },
+    {
+      "id": "bjT93NoS_ZA",
+      "category": "cyber",
+      "source": "John Hammond",
+      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
+      "title": "OSINT Capture the Flag!",
+      "description": "Just Hacking Training livestream with Mishaal Khan @mish-aal to kick off our free 4-Day OSINT Capture the Flag (Dec 17–21) with course prizes and free OpSec course!",
+      "summary": "Just Hacking Training livestream with Mishaal Khan @mish-aal to kick off our free 4-Day OSINT Capture the Flag (Dec 17–21) with course prizes and free OpSec course!",
+      "thumbnail": "https://i3.ytimg.com/vi/bjT93NoS_ZA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=bjT93NoS_ZA",
+      "publishedAt": "2026-12-11T15:57:00+00:00"
+    },
+    {
+      "id": "uOl963VB3oA",
+      "category": "cyber",
+      "source": "John Hammond",
+      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
+      "title": "This Malware Hides Inside a Google DNS Lookup",
+      "description": "Try Flare for free and see what attackers see! Manage threat intelligence and your exposed attack surface with Flare's identity-first threat intelligence platform: Learn Cybersecurity and more with Just Hacking Training: See what else I'm up to with: ℹ️ Resour",
+      "summary": "Try Flare for free and see what attackers see! Manage threat intelligence and your exposed attack surface with Flare's identity-first threat intelligence platform: Learn Cybersecurity and more with Just Hacking Training: See what else I'm up to with: ℹ️ Resources: See what cybersecurity events are happening: Learn how to code with CodeCrafters: Host your own VPN with OpenVPN: Get Blue Team Training and SOC Analyst Certifications with CyberDefenders:",
+      "thumbnail": "https://i2.ytimg.com/vi/uOl963VB3oA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=uOl963VB3oA",
+      "publishedAt": "2026-12-11T14:00:22+00:00"
+    },
+    {
+      "id": "660frlJUsBM",
+      "category": "ai",
+      "source": "Google DeepMind",
+      "channelUrl": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "title": "Why a messy table is harder for a robot than a backflip",
+      "description": "Google DeepMind shares a recent video about Why a messy table is harder for a robot than a backflip.",
+      "summary": "Google DeepMind shares a recent video about Why a messy table is harder for a robot than a backflip.",
+      "thumbnail": "https://i3.ytimg.com/vi/660frlJUsBM/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=660frlJUsBM",
+      "publishedAt": "2026-12-11T12:24:09+00:00"
+    },
+    {
+      "id": "_Vqvqbg3s9o",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "The problem with pausing AI development. Plus, who owns your AI's memory?",
+      "description": "Visit Mixture of Experts podcast page to get more AI content → What would it take to slow down AI development? This week on Mixture of Experts, host David Zax is joined by Derek Robertson, Gabe Goodhart and Kaoutar El Maghraoui. First, recent advances in AI's ",
+      "summary": "Visit Mixture of Experts podcast page to get more AI content → What would it take to slow down AI development? This week on Mixture of Experts, host David Zax is joined by Derek Robertson, Gabe Goodhart and Kaoutar El Maghraoui. First, recent advances in AI's mathematical capabilities renew calls to slow down AI development. The panel weighs what the industry stands to gain and lose from a pause. Next, NVIDIA, OpenAI, Microsoft and Notion push for greater interoperability between AI agents. Drawing on Gabe's work developing the Open Memory Protocol, panelists debate who should own AI memory and how users could carry their personal context from one agent to another. Finally, Google and Roblox introduce new ways to create video games with AI. When anyone can make a game with a prompt, is the fun in creating it or playing it? All that and mo",
+      "thumbnail": "https://i4.ytimg.com/vi/_Vqvqbg3s9o/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=_Vqvqbg3s9o",
+      "publishedAt": "2026-12-11T09:30:11+00:00"
+    },
     {
       "id": "Id6T3Bv5BKc",
       "category": "cyber",
@@ -228,66 +288,6 @@
       "thumbnail": "https://i4.ytimg.com/vi/3fdXzARBH3s/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=3fdXzARBH3s",
       "publishedAt": "2026-12-04T14:51:39+00:00"
-    },
-    {
-      "id": "nPVx2GXAG4Y",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "The year AI broke math: 2026 in review",
-      "description": "Visit Mixture of Experts podcast page to get more AI content → This week on Mixture of Experts, host David Zax is joined by Kush Varshney for a special look back at the year AI shook up math. First, Anthropic mathematician Levent Alpöge released a claimed proo",
-      "summary": "Visit Mixture of Experts podcast page to get more AI content → This week on Mixture of Experts, host David Zax is joined by Kush Varshney for a special look back at the year AI shook up math. First, Anthropic mathematician Levent Alpöge released a claimed proof of the Riemann hypothesis with help from Claude. Next, Kush reflects on what makes mathematics meaningful, tracing how a paper from 1966 found new applications in machine learning decades later. Then, David and Kush revisit the defining moments of 2026, season by season. In winter, GPT-5.2 Pro solved Erdős problem . By spring, the mathematics community responded with the Leiden Declaration, establishing principles for AI use in mathematical research. In summer, Claude disproved the 87-year-old Jacobian conjecture, and Terence Tao called for a rethinking of the field’s incentives. F",
-      "thumbnail": "https://i3.ytimg.com/vi/nPVx2GXAG4Y/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=nPVx2GXAG4Y",
-      "publishedAt": "2026-12-04T09:30:31+00:00"
-    },
-    {
-      "id": "cmRi26X8i00",
-      "category": "cyber",
-      "source": "John Hammond",
-      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
-      "title": "ContinuumCon in 2027!",
-      "description": "Just Hacking Training livestream with Anthony Bendas for ContinuumCon in 2027!",
-      "summary": "Just Hacking Training livestream with Anthony Bendas for ContinuumCon in 2027!",
-      "thumbnail": "https://i4.ytimg.com/vi/cmRi26X8i00/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=cmRi26X8i00",
-      "publishedAt": "2026-12-04T06:49:27+00:00"
-    },
-    {
-      "id": "XIuZWuY_MB0",
-      "category": "ai",
-      "source": "Google DeepMind",
-      "channelUrl": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "title": "AI, jobs and the future of the economy",
-      "description": "Will AI change the way we work, earn, and grow the economy? In this episode of Google DeepMind: The Podcast, Professor Hannah Fry talks with Alex Imas, Director of AGI Economics and contributor to the DeepMind Institute. Offering one perspective in a much wide",
-      "summary": "Will AI change the way we work, earn, and grow the economy? In this episode of Google DeepMind: The Podcast, Professor Hannah Fry talks with Alex Imas, Director of AGI Economics and contributor to the DeepMind Institute. Offering one perspective in a much wider debate among economists and researchers, Alex looks at what the evidence shows so far: why productivity gains take time to spread, what is happening to entry-level jobs, and three scenarios for how AGI could affect work and income. He also shares his view on the economic policies that could help distribute the benefits widely. 00:00 Intro 00:35 The rise of agentic AI and economic diffusion 04:04 Productivity, growth, and Solow's paradox 05:52 Impact on entry-level jobs and labor markets 11:03 Economic scenarios for AGI disruption 18:42 Distribution, inequality, and policy 38:52 Rad",
-      "thumbnail": "https://i1.ytimg.com/vi/XIuZWuY_MB0/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=XIuZWuY_MB0",
-      "publishedAt": "2026-12-03T18:09:58+00:00"
-    },
-    {
-      "id": "yqXJsX9E5tk",
-      "category": "cyber",
-      "source": "Computerphile",
-      "channelUrl": "https://www.youtube.com/channel/UC9-y-6csu5WGm29I7JiwpnA",
-      "title": "This is Why Your Bank Security is Just Fine (for now!) - Computerphile",
-      "description": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: This video was filmed and edited by Sean Riley. Computerphile is a sister project to Brady Haran's Numberphile. More at",
-      "summary": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: This video was filmed and edited by Sean Riley. Computerphile is a sister project to Brady Haran's Numberphile. More at",
-      "thumbnail": "https://i2.ytimg.com/vi/yqXJsX9E5tk/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=yqXJsX9E5tk",
-      "publishedAt": "2026-12-03T14:38:22+00:00"
-    },
-    {
-      "id": "2xupbb_ULxg",
-      "category": "ai",
-      "source": "Computerphile",
-      "channelUrl": "https://www.youtube.com/channel/UC9-y-6csu5WGm29I7JiwpnA",
-      "title": "Can We Trust an AI Proof of the Riemann Hypothesis? - Computerphile",
-      "description": "With AI math proofs and discoveries never out of the news, we discuss what it actually means for an AI to spit out thousands of lines of Lean code. Thanks to Professor Alastair F. Donaldson of Imperial College London. Visualisations at 7min 32secs from: pengow",
-      "summary": "With AI math proofs and discoveries never out of the news, we discuss what it actually means for an AI to spit out thousands of lines of Lean code. Thanks to Professor Alastair F. Donaldson of Imperial College London. Visualisations at 7min 32secs from: pengowray.github.io/riemann-zeta-proof-visualizer/ Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: This video was filmed and edited by Sean Riley. Computerphile is a sister project to Brady Haran's Numberphile. More at",
-      "thumbnail": "https://i3.ytimg.com/vi/2xupbb_ULxg/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=2xupbb_ULxg",
-      "publishedAt": "2026-12-03T13:09:31+00:00"
     }
   ]
 }
