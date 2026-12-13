@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-12T22:06:31+00:00",
+  "updatedAt": "2026-12-13T21:28:08+00:00",
   "videos": [
+    {
+      "id": "8CGOcXDFyls",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "What Is AI’s Dark Genie Problem? When AI Does Exactly What You Ask",
+      "description": "Learn more about AI Alignment here → What if AI does exactly what you ask, but gets it wrong? Jeff Crume explains AI’s Dark Genie Problem through alignment, goal maximization, sandboxing, and agent security. Learn why powerful AI agents need containment, monit",
+      "summary": "Learn more about AI Alignment here → What if AI does exactly what you ask, but gets it wrong? Jeff Crume explains AI’s Dark Genie Problem through alignment, goal maximization, sandboxing, and agent security. Learn why powerful AI agents need containment, monitoring, governance, and guardrails. 00:00 – What Is AI’s Dark Genie Problem? 00:49 – See How AI Agents Grant Your Wishes 01:35 – Find the Gap Between Instructions and Intent 02:13 – Understand the King Midas Alignment Problem 02:47 – Explore the Paperclip Maximizer Problem 04:29 – Compare Literal vs. Maximizing AI Agents 05:56 – Turn AI Alignment into an AI Security Problem 07:14 – See How AI Agents Adapt to Security Barriers 09:19 – Ask Whether AI Sandboxing Is Enough 10:10 – Control AI with Alignment, Containment & Monitoring AI news moves fast. Sign up for a monthly newsletter for",
+      "thumbnail": "https://i1.ytimg.com/vi/8CGOcXDFyls/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=8CGOcXDFyls",
+      "publishedAt": "2026-12-13T12:00:04+00:00"
+    },
     {
       "id": "TNzjxU_yfbY",
       "category": "cyber",
@@ -276,18 +288,6 @@
       "thumbnail": "https://i1.ytimg.com/vi/lu3m3ROlnfE/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=lu3m3ROlnfE",
       "publishedAt": "2026-12-04T15:00:05+00:00"
-    },
-    {
-      "id": "3fdXzARBH3s",
-      "category": "ai",
-      "source": "Google DeepMind",
-      "channelUrl": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "title": "How 1 photo can teach a robot a brand-new task",
-      "description": "Google DeepMind shares a recent video about How 1 photo can teach a robot a brand-new task.",
-      "summary": "Google DeepMind shares a recent video about How 1 photo can teach a robot a brand-new task.",
-      "thumbnail": "https://i4.ytimg.com/vi/3fdXzARBH3s/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=3fdXzARBH3s",
-      "publishedAt": "2026-12-04T14:51:39+00:00"
     }
   ]
 }
