@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-13T21:28:08+00:00",
+  "updatedAt": "2026-12-15T01:32:38+00:00",
   "videos": [
+    {
+      "id": "PG61RxSb-Sk",
+      "category": "ai",
+      "source": "Google DeepMind",
+      "channelUrl": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "title": "Behind the scenes of Dear Upstairs Neighbors",
+      "description": "Explore the creative process behind an animated film created by Pixar and DreamWorks alums, an Academy award-winner and AI researchers at Google DeepMind. ___ Keep an eye on socials for more information on Dear Upstairs Neighbor. Subscribe to our channel Find ",
+      "summary": "Explore the creative process behind an animated film created by Pixar and DreamWorks alums, an Academy award-winner and AI researchers at Google DeepMind. ___ Keep an eye on socials for more information on Dear Upstairs Neighbor. Subscribe to our channel Find us on X Follow us on Instagram Add us on LinkedIn",
+      "thumbnail": "https://i1.ytimg.com/vi/PG61RxSb-Sk/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=PG61RxSb-Sk",
+      "publishedAt": "2026-12-14T21:03:59+00:00"
+    },
+    {
+      "id": "AFCkfNi4eHQ",
+      "category": "cyber",
+      "source": "John Hammond",
+      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
+      "title": "Malware Packaging Explained",
+      "description": "There's more than one way to bring the tools you need with you. A look at an interesting approach to packaging and concealing a malware payload. Full video:",
+      "summary": "There's more than one way to bring the tools you need with you. A look at an interesting approach to packaging and concealing a malware payload. Full video:",
+      "thumbnail": "https://i2.ytimg.com/vi/AFCkfNi4eHQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=AFCkfNi4eHQ",
+      "publishedAt": "2026-12-14T18:55:25+00:00"
+    },
+    {
+      "id": "-Mip_TAht3M",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "BMAD vs. GSD: Which Is Better for Agentic Coding?",
+      "description": "Learn more about AI Agent Frameworks here → Big coding tasks can overwhelm even capable AI agents. Sam Anthony compares BMAD and GSD across planning, specs, subagents, and context engineering. Learn which agentic coding approach fits complex planning, focused ",
+      "summary": "Learn more about AI Agent Frameworks here → Big coding tasks can overwhelm even capable AI agents. Sam Anthony compares BMAD and GSD across planning, specs, subagents, and context engineering. Learn which agentic coding approach fits complex planning, focused execution, or neither. 00:00 – See Why Large Agentic Coding Tasks Break Down 00:29 – Compare BMAD vs. GSD for AI Coding 01:15 – Understand the BMAD Method 02:19 – Use Spec-Driven Development to Ground AI Agents 03:37 – Understand How GSD Tackles Context Rot 05:01 – Give Coding Agents Focused Context 05:29 – Delegate Work to Fresh Subagents 06:12 – Compare BMAD and GSD Side by Side 07:18 – Choose BMAD, GSD or Neither 08:01 – Balance Structure, Context & Agentic Coding Overhead AI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → AI was used in the creation of",
+      "thumbnail": "https://i2.ytimg.com/vi/-Mip_TAht3M/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=-Mip_TAht3M",
+      "publishedAt": "2026-12-14T12:00:00+00:00"
+    },
     {
       "id": "8CGOcXDFyls",
       "category": "ai",
@@ -252,42 +288,6 @@
       "thumbnail": "https://i1.ytimg.com/vi/TmtNq5pELvk/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=TmtNq5pELvk",
       "publishedAt": "2026-12-06T12:00:05+00:00"
-    },
-    {
-      "id": "XXQ0UUxUV90",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "Why Play Matters More Than Productivity",
-      "description": "What do mathematicians, musicians, and poets have in common? Their work isn't always about productivity or economic value. Sometimes, it's simply about the joy of exploring ideas. In this clip from IBM's Mixture of Experts podcast, we explore why playing with ",
-      "summary": "What do mathematicians, musicians, and poets have in common? Their work isn't always about productivity or economic value. Sometimes, it's simply about the joy of exploring ideas. In this clip from IBM's Mixture of Experts podcast, we explore why playing with numbers, symbols, and ideas is more than just creativity. It's an essential part of what makes us human and helps us stay adaptable. AI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → AI was used in the creation of the transcript and metadata for this video. --------------------------------------------------------------------------------------------------------- Find us on YouTube: 🔵 IBM Technology: 🔵 IBM: 🔵 IBM Developer:",
-      "thumbnail": "https://i1.ytimg.com/vi/XXQ0UUxUV90/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=XXQ0UUxUV90",
-      "publishedAt": "2026-12-04T17:00:10+00:00"
-    },
-    {
-      "id": "GX-jicl6zig",
-      "category": "cyber",
-      "source": "John Hammond",
-      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
-      "title": "Minecraft VM Interface",
-      "description": "What started as an experiment with Minecraft is turning into something a little more interesting: an interface for security research. The mod can now manage a virtual machine, but the next challenge is making it possible to interact with the environment itself",
-      "summary": "What started as an experiment with Minecraft is turning into something a little more interesting: an interface for security research. The mod can now manage a virtual machine, but the next challenge is making it possible to interact with the environment itself from inside the game. Watch the full video:",
-      "thumbnail": "https://i4.ytimg.com/vi/GX-jicl6zig/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=GX-jicl6zig",
-      "publishedAt": "2026-12-04T16:51:16+00:00"
-    },
-    {
-      "id": "lu3m3ROlnfE",
-      "category": "ai",
-      "source": "Computerphile",
-      "channelUrl": "https://www.youtube.com/channel/UC9-y-6csu5WGm29I7JiwpnA",
-      "title": "AI Math Proofs, The Factorization Analogy- Computerphile",
-      "description": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: This video was filmed and edited by Sean Riley. Computerphile is a sister project to Brady Haran's Numberphile. More at",
-      "summary": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: This video was filmed and edited by Sean Riley. Computerphile is a sister project to Brady Haran's Numberphile. More at",
-      "thumbnail": "https://i1.ytimg.com/vi/lu3m3ROlnfE/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=lu3m3ROlnfE",
-      "publishedAt": "2026-12-04T15:00:05+00:00"
     }
   ]
 }
