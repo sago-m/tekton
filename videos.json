@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-15T01:32:38+00:00",
+  "updatedAt": "2026-12-16T02:17:05+00:00",
   "videos": [
+    {
+      "id": "7xRooahzm-8",
+      "category": "ai",
+      "source": "Google DeepMind",
+      "channelUrl": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "title": "Making a track with Mathame and Lyria 4",
+      "description": "We invited electronic duo Mathame (Matteo and Amedeo), local session musicians, a creative technologist, and a research engineer to Milan for a creative session using Lyria 4. With no rigid goal other than seeing what they could build together, they started fr",
+      "summary": "We invited electronic duo Mathame (Matteo and Amedeo), local session musicians, a creative technologist, and a research engineer to Milan for a creative session using Lyria 4. With no rigid goal other than seeing what they could build together, they started from rough fragments—a hummed phone melody and a lyric or two—moving back and forth between live instruments, vocals, and the model. Along the way, they worked with stems, reshaped melodies on the fly, swapped genres, and pushed the track in new directions as the day unfolded. Lyria 4 is built to give musicians deeper studio control while staying approachable for anyone exploring an idea. It is developed responsibly to support human creativity, with copyright and recitation safeguards, SynthID watermarking for transparency, and ongoing collaboration with the music community. Learn more",
+      "thumbnail": "https://i4.ytimg.com/vi/7xRooahzm-8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=7xRooahzm-8",
+      "publishedAt": "2026-12-15T17:57:04+00:00"
+    },
+    {
+      "id": "K-ZKr2Icgfg",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "What Is AI Existential Risk? Can Today’s Safeguards Address It?",
+      "description": "Learn more about AI Safety here → What happens when advanced AI starts behaving in ways we didn’t intend? Martin Keen explores five existential AI risks, from misalignment and recursive self-improvement to deceptive alignment. Learn which safeguards researcher",
+      "summary": "Learn more about AI Safety here → What happens when advanced AI starts behaving in ways we didn’t intend? Martin Keen explores five existential AI risks, from misalignment and recursive self-improvement to deceptive alignment. Learn which safeguards researchers are exploring and where the gaps remain. 00:00 – What Is AI Existential Risk? 00:54 – Risk 1: AI Misalignment & Specification Gaming 03:32 – Safeguard 1: AI Interpretability 04:24 – Risk 2: Recursive Self-Improvement 06:20 – Safeguard 2: Capability Thresholds 06:50 – Risk 3: Deceptive Alignment 07:58 – Safeguard 3: Chain-of-Thought Monitoring 08:58 – Risk 4: Instrumental Convergence & Corrigibility 10:36 – Risk 5: Gradual Disempowerment & Human Oversight 12:54 – Can Today’s AI Safeguards Address These Risks? AI news moves fast. Sign up for a monthly newsletter for AI updates from I",
+      "thumbnail": "https://i4.ytimg.com/vi/K-ZKr2Icgfg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=K-ZKr2Icgfg",
+      "publishedAt": "2026-12-15T12:00:27+00:00"
+    },
     {
       "id": "PG61RxSb-Sk",
       "category": "ai",
@@ -264,30 +288,6 @@
       "thumbnail": "https://i1.ytimg.com/vi/pqTjVXF_1jc/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=pqTjVXF_1jc",
       "publishedAt": "2026-12-06T17:40:42+00:00"
-    },
-    {
-      "id": "7ho6vc1HCuE",
-      "category": "cyber",
-      "source": "Computerphile",
-      "channelUrl": "https://www.youtube.com/channel/UC9-y-6csu5WGm29I7JiwpnA",
-      "title": "The End of \"Set & Forget\" Security - Computerphile",
-      "description": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: This video was filmed and edited by Sean Riley. Computerphile is a sister project to Brady Haran's Numberphile. More at",
-      "summary": "Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: This video was filmed and edited by Sean Riley. Computerphile is a sister project to Brady Haran's Numberphile. More at",
-      "thumbnail": "https://i4.ytimg.com/vi/7ho6vc1HCuE/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=7ho6vc1HCuE",
-      "publishedAt": "2026-12-06T13:00:30+00:00"
-    },
-    {
-      "id": "TmtNq5pELvk",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "What Is Semantic Routing? Smarter Model Selection for AI Agents",
-      "description": "Learn more about AI Agents here → One LLM shouldn't handle every AI agent request. Grace Ableidinger explains how semantic routing chooses models based on difficulty, reasoning, security, language, and cached context. Learn how smarter routing can reduce cost ",
-      "summary": "Learn more about AI Agents here → One LLM shouldn't handle every AI agent request. Grace Ableidinger explains how semantic routing chooses models based on difficulty, reasoning, security, language, and cached context. Learn how smarter routing can reduce cost and latency without sacrificing capability. 00:00 – See Why One LLM Isn't Enough for AI Agents 00:43 – Understand What Semantic Routing Does 01:14 – Route Models, Reasoning, Security & Cached Answers 01:57 – Follow Semantic Routing Through an AI Coding Agent 03:06 – Send Simple Requests to Smaller Local Models 03:33 – Route Hard Problems to Reasoning Models 03:53 – Keep Sensitive Data on Safer AI Routes 04:42 – Stop Prompt Injection Before It Reaches the Model 05:05 – Route by Language & Reuse Semantic Cache 05:48 – Handle Misroutes with Guardrails and Fallbacks AI news moves fast. S",
-      "thumbnail": "https://i1.ytimg.com/vi/TmtNq5pELvk/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=TmtNq5pELvk",
-      "publishedAt": "2026-12-06T12:00:05+00:00"
     }
   ]
 }
