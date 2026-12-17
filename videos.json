@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-16T17:10:44+00:00",
+  "updatedAt": "2026-12-17T12:57:42+00:00",
   "videos": [
+    {
+      "id": "aCTQE97erXo",
+      "category": "ai",
+      "source": "Google DeepMind",
+      "channelUrl": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "title": "Swap genres & restyle tracks | How to with Lyria 4 (Ep.3)",
+      "description": "Learn how to swap genres, restyle arrangements, and transform tracks in Lyria 4 while preserving core musical ideas. In Episode 3 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate restyling by turning a track int",
+      "summary": "Learn how to swap genres, restyle arrangements, and transform tracks in Lyria 4 while preserving core musical ideas. In Episode 3 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate restyling by turning a track into early 2000s Jungle and a classical arrangement—showing how to extract new stems or reimagine older projects even without original working files. We built Lyria 4 to give musicians deeper studio control while keeping the workflow approachable for anyone testing an idea. Lyria is developed responsibly to support rather than replace human creativity, backed by copyright and recitation safeguards, SynthID watermarking for transparency, and ongoing collaboration with the music community. Learn more on Try it for yourself at or start building in Missed episode 1 and 2? Watch now for an i",
+      "thumbnail": "https://i2.ytimg.com/vi/aCTQE97erXo/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=aCTQE97erXo",
+      "publishedAt": "2026-12-17T12:10:42+00:00"
+    },
+    {
+      "id": "czFRwQSDkgw",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "AI Existential Risk: Does Smarter AI Mean Greater Danger?",
+      "description": "Learn more about AI Safety here → Does smarter AI necessarily mean a more dangerous future? Jeff Crume examines AI existential risk by separating intelligence from intent, capability from power, and catastrophic risk from extinction risk. Learn how AI alignmen",
+      "summary": "Learn more about AI Safety here → Does smarter AI necessarily mean a more dangerous future? Jeff Crume examines AI existential risk by separating intelligence from intent, capability from power, and catastrophic risk from extinction risk. Learn how AI alignment, cybersecurity, defense in depth, and governance can help manage advanced AI risks. 00:00 – Question Whether AI Catastrophic Risk Is Inevitable 01:11 – Separate Real AI Risks from Worst-Case Predictions 02:21 – Understand AI Intelligence vs. Intent 03:21 – Explore the AI Alignment Problem 04:17 – Can Smarter AI Reduce Unintended Harm? 05:35 – Why Superintelligence Doesn't Mean Unlimited Power 07:36 – Separate Catastrophic AI Risk from Extinction Risk 11:19 – Apply Defense in Depth to AI Safety 14:02 – Can Today's Safeguards Handle Advanced AI? 15:17 – Evaluate AI Risks Without Assu",
+      "thumbnail": "https://i4.ytimg.com/vi/czFRwQSDkgw/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=czFRwQSDkgw",
+      "publishedAt": "2026-12-17T12:00:22+00:00"
+    },
+    {
+      "id": "Z7rI-vjfLvo",
+      "category": "cyber",
+      "source": "John Hammond",
+      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
+      "title": "Stripe as C2?",
+      "description": "A scheduled task, a Defender exclusion, and a process chatting with api.stripe.com. Each one might have an explanation. All three on the same host within minutes is something your detections should be catching. Full video:",
+      "summary": "A scheduled task, a Defender exclusion, and a process chatting with api.stripe.com. Each one might have an explanation. All three on the same host within minutes is something your detections should be catching. Full video:",
+      "thumbnail": "https://i3.ytimg.com/vi/Z7rI-vjfLvo/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Z7rI-vjfLvo",
+      "publishedAt": "2026-12-16T19:50:07+00:00"
+    },
+    {
+      "id": "a22ukUDFHgY",
+      "category": "ai",
+      "source": "Google DeepMind",
+      "channelUrl": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "title": "Edit stems & extend tracks | How to with Lyria 4 (Ep. 2)",
+      "description": "Learn how to edit stems, extend arrangements, and in-paint audio in Lyria 4 without destroying your mix. In Episode 2 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate how to isolate specific stem elements and ma",
+      "summary": "Learn how to edit stems, extend arrangements, and in-paint audio in Lyria 4 without destroying your mix. In Episode 2 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate how to isolate specific stem elements and make precise, targeted changes—giving creatives granular control over individual song layers while keeping the rest of the production intact. We built Lyria 4 to give musicians deeper studio control while keeping the workflow approachable for anyone testing an idea. Lyria is developed responsibly to support rather than replace human creativity, backed by copyright and recitation safeguards, SynthID watermarking for transparency, and ongoing collaboration with the music community. Learn more on Try it for yourself at or start building in Missed episode 1? Watch now for an intro to Lyria",
+      "thumbnail": "https://i2.ytimg.com/vi/a22ukUDFHgY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=a22ukUDFHgY",
+      "publishedAt": "2026-12-16T18:15:50+00:00"
+    },
     {
       "id": "Nw1gbMhA894",
       "category": "ai",
@@ -44,7 +92,7 @@
       "channelUrl": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
       "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
       "description": "Learn how to build a track from audio, edit lyrics, and translate vocal lines in Lyria 4. In Episode 1 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea show how to kick-start your production process using audio references a",
-      "summary": "Learn how to build a track from audio, edit lyrics, and translate vocal lines in Lyria 4. In Episode 1 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea show how to kick-start your production process using audio references and localized controls. Starting from an audio reference and a Baile Funk sketch with piano and vocals, they demonstrate how to adjust specific lyrics and translate lines while keeping the melody and surrounding track intact. We built Lyria 4 to give musicians deeper studio control while keeping the workflow approachable for anyone testing an idea. Lyria is developed responsibly to support rather than replace human creativity, backed by copyright and recitation safeguards, SynthID watermarking for transparency, and ongoing collaboration with the music community. — Learn more on Try it",
+      "summary": "Learn how to build a track from audio, edit lyrics, and translate vocal lines in Lyria 4. In Episode 1 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea show how to kick-start your production process using audio references and localized controls. Starting from an audio reference and a Baile Funk sketch with piano and vocals, they demonstrate how to adjust specific lyrics and translate lines while keeping the melody and surrounding track intact. We built Lyria 4 to give musicians deeper studio control while keeping the workflow approachable for anyone testing an idea. Lyria is developed responsibly to support rather than replace human creativity, backed by copyright and recitation safeguards, SynthID watermarking for transparency, and ongoing collaboration with the music community. See Episode 2 for more",
       "thumbnail": "https://i4.ytimg.com/vi/kqsnjxIbCTg/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
       "publishedAt": "2026-12-16T12:05:24+00:00"
@@ -240,54 +288,6 @@
       "thumbnail": "https://i3.ytimg.com/vi/FjtrS3hzXh0/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=FjtrS3hzXh0",
       "publishedAt": "2026-12-10T12:00:00+00:00"
-    },
-    {
-      "id": "Tr6yWDB0f0c",
-      "category": "cyber",
-      "source": "John Hammond",
-      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
-      "title": "Patching NemesIIS Isn't Enough",
-      "description": "Learn Cybersecurity and more with Just Hacking Training: See what else I'm up to with: ℹ️ Resources: See what cybersecurity events are happening: Learn how to code with CodeCrafters: Host your own VPN with OpenVPN: Get Blue Team Training and SOC Analyst Certif",
-      "summary": "Learn Cybersecurity and more with Just Hacking Training: See what else I'm up to with: ℹ️ Resources: See what cybersecurity events are happening: Learn how to code with CodeCrafters: Host your own VPN with OpenVPN: Get Blue Team Training and SOC Analyst Certifications with CyberDefenders:",
-      "thumbnail": "https://i1.ytimg.com/vi/Tr6yWDB0f0c/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Tr6yWDB0f0c",
-      "publishedAt": "2026-12-09T20:00:30+00:00"
-    },
-    {
-      "id": "wQmqdYomwac",
-      "category": "cyber",
-      "source": "John Hammond",
-      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
-      "title": "nemesIIS",
-      "description": "Talking to robots... || Give OneLeet some love for all their support!",
-      "summary": "Talking to robots... || Give OneLeet some love for all their support!",
-      "thumbnail": "https://i4.ytimg.com/vi/wQmqdYomwac/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=wQmqdYomwac",
-      "publishedAt": "2026-12-09T18:49:19+00:00"
-    },
-    {
-      "id": "_S9hfFa-REU",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "Quantum deadlines move up, and AI targets government agencies",
-      "description": "Visit Security Intelligence podcast page to get more security content → If your post-quantum migration plan targets 2030, it may be time to move the date up. This week on Security Intelligence, Dave McGinnis and Jeff Crume join host Patrick Austin to break dow",
-      "summary": "Visit Security Intelligence podcast page to get more security content → If your post-quantum migration plan targets 2030, it may be time to move the date up. This week on Security Intelligence, Dave McGinnis and Jeff Crume join host Patrick Austin to break down three cybersecurity stories and what they mean for defenders. Then J.R. Rao sits down with Patrick for a one-on-one on post-quantum cryptography. First, CISA says it has responded to numerous incidents involving agentic offensive frameworks: AI-powered penetration testing platforms used against federal, state and local government agencies. The tactics are familiar, but the speed and volume are not. Can defenders keep pace? Then, the React2Keys campaign exploited the React2Shell vulnerability to breach about 400 organizations in roughly 10 days, according to researchers at CloudSEK.",
-      "thumbnail": "https://i4.ytimg.com/vi/_S9hfFa-REU/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=_S9hfFa-REU",
-      "publishedAt": "2026-12-09T09:30:15+00:00"
-    },
-    {
-      "id": "tzsInx2b0wY",
-      "category": "cyber",
-      "source": "John Hammond",
-      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
-      "title": "Industrial Control Logic",
-      "description": "An HMI can send commands to a PLC, but that doesn't mean every requested state change will be accepted by the control logic. Understanding how the controller evaluates and enforces process states is an important part of industrial control system security. Work",
-      "summary": "An HMI can send commands to a PLC, but that doesn't mean every requested state change will be accepted by the control logic. Understanding how the controller evaluates and enforces process states is an important part of industrial control system security. Working through Dahvid Schloss's water tower Hackalong: Full video:",
-      "thumbnail": "https://i1.ytimg.com/vi/tzsInx2b0wY/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=tzsInx2b0wY",
-      "publishedAt": "2026-12-08T17:06:13+00:00"
     }
   ]
 }
