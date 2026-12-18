@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-17T12:57:42+00:00",
+  "updatedAt": "2026-12-18T12:39:38+00:00",
   "videos": [
+    {
+      "id": "yvkDQRxMd84",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "OpenAI's Skydive can run your Mac. Should you let it?",
+      "description": "Visit Mixture of Experts podcast page to get more AI content → Should you trust an AI agent like a spouse or like a new hire? This week on Mixture of Experts, host David Zax is joined by Olivia Buzek, Volkmar Uhlig and Aaron Baughman. First, OpenAI releases GP",
+      "summary": "Visit Mixture of Experts podcast page to get more AI content → Should you trust an AI agent like a spouse or like a new hire? This week on Mixture of Experts, host David Zax is joined by Olivia Buzek, Volkmar Uhlig and Aaron Baughman. First, OpenAI releases GPT-6.3 Astra, which can keep reasoning toward a goal for up to 24 hours, and Skydive, which lets people control a Mac by voice. The panel debates how much access an AI agent should get on a personal computer, and whether today's access controls are fine-grained enough to keep one in a box. Next, Glowforge CEO Dan Shapiro documents search smuggling, where a model searches for its own guess and then cites the pages that agree with it. His analysis suggests the problem can get worse the longer models think, raising questions about whether reasoning models can learn to research objectivel",
+      "thumbnail": "https://i2.ytimg.com/vi/yvkDQRxMd84/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=yvkDQRxMd84",
+      "publishedAt": "2026-12-18T09:30:10+00:00"
+    },
+    {
+      "id": "bjT93NoS_ZA",
+      "category": "cyber",
+      "source": "John Hammond",
+      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
+      "title": "OSINT Capture the Flag!",
+      "description": "Play the CTF at 00:00 Just Hacking Training Intro & Holiday Deals (XMAS25, New Labs) 10:12 Mishaal Khan Joins — Learning More in 2026 Than the Last 5 Years 12:47 Human First, AI Augmented: Why Basics = 100x Output 15:15 Hacking a Samsung TV With Claude in 30 M",
+      "summary": "Play the CTF at 00:00 Just Hacking Training Intro & Holiday Deals (XMAS25, New Labs) 10:12 Mishaal Khan Joins — Learning More in 2026 Than the Last 5 Years 12:47 Human First, AI Augmented: Why Basics = 100x Output 15:15 Hacking a Samsung TV With Claude in 30 Minutes 18:59 AI Chat OPSEC: Burner Accounts, VPNs & Compartmentalization 22:43 Mishaal's 46-Video OPSEC Course FREE Through Dec 31 24:11 Live Walkthrough: Free 4-Day OSINT CTF (62 Challenges + Prizes) 26:31 Live Demo: Browser Fingerprinting & Cash App Mobile View Trick 33:17 Live Demo: Sock Puppets, PayPal APIs & Deep Web Google Docs OSINT 38:23 Who Has My Address? Mind Map & Flipper Zero Cat Microchip OSINT 43:16 Live Demo: NextDNS Ad & Tracker Filtering 45:43 AI vs. OSINT CTFs & Multi-Step Challenges 55:00 Scoring, Decay, Hints & Wrap-Up (Closes Mon Dec 21 1 PM ET) Just Hacking Tra",
+      "thumbnail": "https://i3.ytimg.com/vi/bjT93NoS_ZA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=bjT93NoS_ZA",
+      "publishedAt": "2026-12-17T19:07:00+00:00"
+    },
+    {
+      "id": "l3FJZzTTXl0",
+      "category": "ai",
+      "source": "Google DeepMind",
+      "channelUrl": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "title": "A look back at AI in 2026 with Hannah Fry",
+      "description": "That’s a wrap! 2026 has been a landmark year for AI research—from understanding the human brain and forecasting extreme weather to exploring how models reason and what a post-AGI world may look like. In this special year-in-review episode of Google DeepMind: T",
+      "summary": "That’s a wrap! 2026 has been a landmark year for AI research—from understanding the human brain and forecasting extreme weather to exploring how models reason and what a post-AGI world may look like. In this special year-in-review episode of Google DeepMind: The Podcast, Professor Hannah Fry revisits standout moments and conversations across Google DeepMind to look back at how AI and science have reshaped what’s possible. In this episode, Hannah revisits conversations with: • Koray Kavukcuoglu on recursive self-improvement, agentic research loops, and building the next generation of Gemini • Neel Nanda on reading a model's chain of thought—and why that visibility may be fragile in future systems • Zoubin Ghahramani on continual learning and the concept of uncertainty • Kim Stachenfeld and Maria Eckstein on neuroscience and whether an algo",
+      "thumbnail": "https://i1.ytimg.com/vi/l3FJZzTTXl0/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
+      "publishedAt": "2026-12-17T18:00:28+00:00"
+    },
     {
       "id": "aCTQE97erXo",
       "category": "ai",
@@ -206,18 +242,6 @@
       "publishedAt": "2026-12-11T16:33:15+00:00"
     },
     {
-      "id": "bjT93NoS_ZA",
-      "category": "cyber",
-      "source": "John Hammond",
-      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
-      "title": "OSINT Capture the Flag!",
-      "description": "Just Hacking Training livestream with Mishaal Khan @mish-aal to kick off our free 4-Day OSINT Capture the Flag (Dec 17–21) with course prizes and free OpSec course!",
-      "summary": "Just Hacking Training livestream with Mishaal Khan @mish-aal to kick off our free 4-Day OSINT Capture the Flag (Dec 17–21) with course prizes and free OpSec course!",
-      "thumbnail": "https://i3.ytimg.com/vi/bjT93NoS_ZA/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=bjT93NoS_ZA",
-      "publishedAt": "2026-12-11T15:57:00+00:00"
-    },
-    {
       "id": "uOl963VB3oA",
       "category": "cyber",
       "source": "John Hammond",
@@ -264,30 +288,6 @@
       "thumbnail": "https://i2.ytimg.com/vi/Id6T3Bv5BKc/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Id6T3Bv5BKc",
       "publishedAt": "2026-12-10T19:59:25+00:00"
-    },
-    {
-      "id": "C2cUt8y7uo4",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "Stop Hardcoding Your Credentials",
-      "description": "Hardcoded credentials are every security team's nightmare. Discover why this common developer habit is so dangerous and what you should do instead. 🔐 Security news moves fast. Sign up for a monthly newsletter for security updates from IBM → AI was used in the ",
-      "summary": "Hardcoded credentials are every security team's nightmare. Discover why this common developer habit is so dangerous and what you should do instead. 🔐 Security news moves fast. Sign up for a monthly newsletter for security updates from IBM → AI was used in the creation of the transcript and metadata for this video. --------------------------------------------------------------------------------------------------------- Find us on YouTube: 🔵 IBM Technology: 🔵 IBM: 🔵 IBM Developer:",
-      "thumbnail": "https://i4.ytimg.com/vi/C2cUt8y7uo4/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=C2cUt8y7uo4",
-      "publishedAt": "2026-12-10T17:00:11+00:00"
-    },
-    {
-      "id": "FjtrS3hzXh0",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "Why AI Agents Need Reliable Systems: Fault Tolerance & Recovery",
-      "description": "Learn more about What is AgentOps here → AI agents can understand the task perfectly and still fail when the systems around them break. Prachi Modi explains why reliable AI agents need fault tolerance, safe recovery, workload isolation, observability, and high",
-      "summary": "Learn more about What is AgentOps here → AI agents can understand the task perfectly and still fail when the systems around them break. Prachi Modi explains why reliable AI agents need fault tolerance, safe recovery, workload isolation, observability, and high availability. Learn how production agentic AI handles partial failures, shared resources, and human-in-the-loop escalation. 00:00 – See What Happens When an AI Agent Call Times Out 00:39 – Understand Why AI Agents Need Reliable Systems 00:57 – Build Fault Tolerance Around Agent Failures 01:22 – Recover Interrupted AI Agent Workflows 01:53 – Isolate AI Agent Workloads and Shared Resources 02:40 – Connect Fault Tolerance, Recovery & Resiliency 03:04 – Turn System Resiliency into Availability 03:19 – Apply Proven Reliability Patterns to AI Agents 04:20 – Trace AI Agent Actions Before R",
-      "thumbnail": "https://i3.ytimg.com/vi/FjtrS3hzXh0/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=FjtrS3hzXh0",
-      "publishedAt": "2026-12-10T12:00:00+00:00"
     }
   ]
 }
