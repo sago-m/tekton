@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-18T12:39:38+00:00",
+  "updatedAt": "2026-12-19T11:58:52+00:00",
   "videos": [
+    {
+      "id": "Ky6YeISP5KY",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "Setting AI Ground Rules",
+      "description": "AI models are simultaneously toddlers and PhDs—your job is to give them enough context to behave like experts. Discover how setting ground rules and pushing models into \"PhD mode\" transforms AI responses from generic to domain-specific brilliance. This practic",
+      "summary": "AI models are simultaneously toddlers and PhDs—your job is to give them enough context to behave like experts. Discover how setting ground rules and pushing models into \"PhD mode\" transforms AI responses from generic to domain-specific brilliance. This practical approach to prompt engineering shows you how to structure context for better AI programming outcomes. AI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → AI was used in the creation of the transcript and metadata for this video. --------------------------------------------------------------------------------------------------------- Find us on YouTube: 🔵 IBM Technology: 🔵 IBM: 🔵 IBM Developer:",
+      "thumbnail": "https://i4.ytimg.com/vi/Ky6YeISP5KY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Ky6YeISP5KY",
+      "publishedAt": "2026-12-18T17:00:03+00:00"
+    },
+    {
+      "id": "EHzi9AIwm7I",
+      "category": "cyber",
+      "source": "Computerphile",
+      "channelUrl": "https://www.youtube.com/channel/UC9-y-6csu5WGm29I7JiwpnA",
+      "title": "ROOT ACCESS IN SECONDS? 😱 - Computerphile",
+      "description": "The Linux Dirty Wrap exploit has been spotted - watch the full video for details: Discovered by: Kyle Zeng, Eddy Tsalolikhin, and Juan Agustin Niccolini Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: Th",
+      "summary": "The Linux Dirty Wrap exploit has been spotted - watch the full video for details: Discovered by: Kyle Zeng, Eddy Tsalolikhin, and Juan Agustin Niccolini Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: This video was filmed and edited by Sean Riley. Computerphile is a sister project to Brady Haran's Numberphile. More at",
+      "thumbnail": "https://i2.ytimg.com/vi/EHzi9AIwm7I/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=EHzi9AIwm7I",
+      "publishedAt": "2026-12-18T15:30:28+00:00"
+    },
+    {
+      "id": "GjPUCgL7YdA",
+      "category": "cyber",
+      "source": "Computerphile",
+      "channelUrl": "https://www.youtube.com/channel/UC9-y-6csu5WGm29I7JiwpnA",
+      "title": "Root Access in One Second: Linux Dirty Wrap - Computerphile",
+      "description": "Can a simple Python script give an attacker full control over a Linux server? In this episode, Dr. Steve Bagley breaks down the \"Dirty Wrap\" exploit—a local privilege escalation vulnerability. Learn how a bug in the Linux kernel's TLS module allows attackers t",
+      "summary": "Can a simple Python script give an attacker full control over a Linux server? In this episode, Dr. Steve Bagley breaks down the \"Dirty Wrap\" exploit—a local privilege escalation vulnerability. Learn how a bug in the Linux kernel's TLS module allows attackers to overwrite file caches in memory, bypassing security permissions to gain superuser (root) access. Contributor: Dr. Steve Bagley Key Topics: Local Privilege Escalation, Linux Kernel, TLS Module, Ring Buffers, and Memory Caching. Discovered by: Kyle Zeng, Eddy Tsalolikhin, and Juan Agustin Niccolini - find out more here: Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: This video was filmed and edited by Sean Riley. Computerphile is a sister project to Brady Haran's Numberphile. More at",
+      "thumbnail": "https://i4.ytimg.com/vi/GjPUCgL7YdA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=GjPUCgL7YdA",
+      "publishedAt": "2026-12-18T15:15:01+00:00"
+    },
     {
       "id": "yvkDQRxMd84",
       "category": "ai",
@@ -252,42 +288,6 @@
       "thumbnail": "https://i2.ytimg.com/vi/uOl963VB3oA/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=uOl963VB3oA",
       "publishedAt": "2026-12-11T14:00:22+00:00"
-    },
-    {
-      "id": "660frlJUsBM",
-      "category": "ai",
-      "source": "Google DeepMind",
-      "channelUrl": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "title": "Why a messy table is harder for a robot than a backflip",
-      "description": "Google DeepMind shares a recent video about Why a messy table is harder for a robot than a backflip.",
-      "summary": "Google DeepMind shares a recent video about Why a messy table is harder for a robot than a backflip.",
-      "thumbnail": "https://i3.ytimg.com/vi/660frlJUsBM/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=660frlJUsBM",
-      "publishedAt": "2026-12-11T12:24:09+00:00"
-    },
-    {
-      "id": "_Vqvqbg3s9o",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "The problem with pausing AI development. Plus, who owns your AI's memory?",
-      "description": "Visit Mixture of Experts podcast page to get more AI content → What would it take to slow down AI development? This week on Mixture of Experts, host David Zax is joined by Derek Robertson, Gabe Goodhart and Kaoutar El Maghraoui. First, recent advances in AI's ",
-      "summary": "Visit Mixture of Experts podcast page to get more AI content → What would it take to slow down AI development? This week on Mixture of Experts, host David Zax is joined by Derek Robertson, Gabe Goodhart and Kaoutar El Maghraoui. First, recent advances in AI's mathematical capabilities renew calls to slow down AI development. The panel weighs what the industry stands to gain and lose from a pause. Next, NVIDIA, OpenAI, Microsoft and Notion push for greater interoperability between AI agents. Drawing on Gabe's work developing the Open Memory Protocol, panelists debate who should own AI memory and how users could carry their personal context from one agent to another. Finally, Google and Roblox introduce new ways to create video games with AI. When anyone can make a game with a prompt, is the fun in creating it or playing it? All that and mo",
-      "thumbnail": "https://i4.ytimg.com/vi/_Vqvqbg3s9o/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=_Vqvqbg3s9o",
-      "publishedAt": "2026-12-11T09:30:11+00:00"
-    },
-    {
-      "id": "Id6T3Bv5BKc",
-      "category": "cyber",
-      "source": "Computerphile",
-      "channelUrl": "https://www.youtube.com/channel/UC9-y-6csu5WGm29I7JiwpnA",
-      "title": "Microsoft's ASP.net vulnerability: NemesIIS - Computerphile",
-      "description": "Is your server actually secure? Dr. Steve Bagley breaks down NemesIIS, a critical vulnerability found in ASP.NET that allows for Remote Code Execution (RCE). While many believe switching to memory-safe languages eliminates these risks, this exploit proves that",
-      "summary": "Is your server actually secure? Dr. Steve Bagley breaks down NemesIIS, a critical vulnerability found in ASP.NET that allows for Remote Code Execution (RCE). While many believe switching to memory-safe languages eliminates these risks, this exploit proves that logic flaws and injection attacks can bypass those protections entirely. In this episode of the Vulnerability File, we explore: How ASP.NET compiles code on the fly. The \"clever\" use of Unicode characters to bypass Windows file naming restrictions. Why this is essentially a \"SQL Injection\" for the server's own compiled code. The danger of exploit chaining and privilege escalation. Adam Kues of Searchlight Labs' writeup: Running an SQL Injection: Computerphile is supported by Jane Street. Learn more about them (and exciting career opportunities) at: This video was filmed and edited b",
-      "thumbnail": "https://i2.ytimg.com/vi/Id6T3Bv5BKc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Id6T3Bv5BKc",
-      "publishedAt": "2026-12-10T19:59:25+00:00"
     }
   ]
 }
