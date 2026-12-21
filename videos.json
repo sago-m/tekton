@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-20T12:08:15+00:00",
+  "updatedAt": "2026-12-21T15:08:37+00:00",
   "videos": [
+    {
+      "id": "2esNdX4-djY",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "AI Trends 2027: What's Next for AI Agents & Agentic AI?",
+      "description": "Learn more about AI Agents here → What's next for AI in 2027? Martin Keen and Aaron Baughman explore eight AI predictions spanning AI-native architecture, continual learning, long-horizon agents, and autonomous scientific discovery. Learn how these emerging tr",
+      "summary": "Learn more about AI Agents here → What's next for AI in 2027? Martin Keen and Aaron Baughman explore eight AI predictions spanning AI-native architecture, continual learning, long-horizon agents, and autonomous scientific discovery. Learn how these emerging trends could reshape AI systems, software, and human-AI collaboration. 00:00 – Explore the Biggest AI Trends for 2027 00:53 – Organize AI Predictions Around Build, Think & Act 01:40 – Build AI-Native Architecture with Agent Swarms 04:00 – Design the Agent-Native Web 06:15 – Explore Neuro-Architected AI Models 08:39 – Enable Continual Learning for AI Agents 10:49 – Scale Long-Horizon AI Agents 12:51 – Accelerate Scientific Discovery with AI Agents 14:14 – Secure AI Agent Identity & Certification 15:53 – Expand Human-AI Pairing Beyond Coding AI news moves fast. Sign up for a monthly news",
+      "thumbnail": "https://i3.ytimg.com/vi/2esNdX4-djY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=2esNdX4-djY",
+      "publishedAt": "2026-12-21T12:00:04+00:00"
+    },
+    {
+      "id": "qgrZ2Em2sp8",
+      "category": "cyber",
+      "source": "John Hammond",
+      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
+      "title": "DNS TXT Staging",
+      "description": "The query says google.com, but the server it asks is the attacker's. This ClickFix chain uses a DNS TXT lookup to deliver its next command, and at a glance it looks like routine DNS traffic. Full video:",
+      "summary": "The query says google.com, but the server it asks is the attacker's. This ClickFix chain uses a DNS TXT lookup to deliver its next command, and at a glance it looks like routine DNS traffic. Full video:",
+      "thumbnail": "https://i2.ytimg.com/vi/qgrZ2Em2sp8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=qgrZ2Em2sp8",
+      "publishedAt": "2026-12-20T17:02:48+00:00"
+    },
     {
       "id": "tIbaq35JIe8",
       "category": "ai",
@@ -264,30 +288,6 @@
       "thumbnail": "https://i2.ytimg.com/vi/AFCkfNi4eHQ/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=AFCkfNi4eHQ",
       "publishedAt": "2026-12-14T18:55:25+00:00"
-    },
-    {
-      "id": "-Mip_TAht3M",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "BMAD vs. GSD: Which Is Better for Agentic Coding?",
-      "description": "Learn more about AI Agent Frameworks here → Big coding tasks can overwhelm even capable AI agents. Sam Anthony compares BMAD and GSD across planning, specs, subagents, and context engineering. Learn which agentic coding approach fits complex planning, focused ",
-      "summary": "Learn more about AI Agent Frameworks here → Big coding tasks can overwhelm even capable AI agents. Sam Anthony compares BMAD and GSD across planning, specs, subagents, and context engineering. Learn which agentic coding approach fits complex planning, focused execution, or neither. 00:00 – See Why Large Agentic Coding Tasks Break Down 00:29 – Compare BMAD vs. GSD for AI Coding 01:15 – Understand the BMAD Method 02:19 – Use Spec-Driven Development to Ground AI Agents 03:37 – Understand How GSD Tackles Context Rot 05:01 – Give Coding Agents Focused Context 05:29 – Delegate Work to Fresh Subagents 06:12 – Compare BMAD and GSD Side by Side 07:18 – Choose BMAD, GSD or Neither 08:01 – Balance Structure, Context & Agentic Coding Overhead AI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → AI was used in the creation of",
-      "thumbnail": "https://i2.ytimg.com/vi/-Mip_TAht3M/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=-Mip_TAht3M",
-      "publishedAt": "2026-12-14T12:00:00+00:00"
-    },
-    {
-      "id": "8CGOcXDFyls",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "What Is AI’s Dark Genie Problem? When AI Does Exactly What You Ask",
-      "description": "Learn more about AI Alignment here → What if AI does exactly what you ask, but gets it wrong? Jeff Crume explains AI’s Dark Genie Problem through alignment, goal maximization, sandboxing, and agent security. Learn why powerful AI agents need containment, monit",
-      "summary": "Learn more about AI Alignment here → What if AI does exactly what you ask, but gets it wrong? Jeff Crume explains AI’s Dark Genie Problem through alignment, goal maximization, sandboxing, and agent security. Learn why powerful AI agents need containment, monitoring, governance, and guardrails. 00:00 – What Is AI’s Dark Genie Problem? 00:49 – See How AI Agents Grant Your Wishes 01:35 – Find the Gap Between Instructions and Intent 02:13 – Understand the King Midas Alignment Problem 02:47 – Explore the Paperclip Maximizer Problem 04:29 – Compare Literal vs. Maximizing AI Agents 05:56 – Turn AI Alignment into an AI Security Problem 07:14 – See How AI Agents Adapt to Security Barriers 09:19 – Ask Whether AI Sandboxing Is Enough 10:10 – Control AI with Alignment, Containment & Monitoring AI news moves fast. Sign up for a monthly newsletter for",
-      "thumbnail": "https://i1.ytimg.com/vi/8CGOcXDFyls/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=8CGOcXDFyls",
-      "publishedAt": "2026-12-13T12:00:04+00:00"
     }
   ]
 }
