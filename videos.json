@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-21T15:08:37+00:00",
+  "updatedAt": "2026-12-22T13:56:42+00:00",
   "videos": [
+    {
+      "id": "uvnB5U1Iego",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "ETL Isn't Dead: Why AI Agents Need Real-Time Data Pipelines",
+      "description": "Learn more about Streamhouse here → ETL isn't dead, but the way it runs is changing. Michael Dobson explains how streaming ETL combines continuous transformations, Apache Kafka, and Apache Flink to deliver current, governed data to AI agents. Learn why real-ti",
+      "summary": "Learn more about Streamhouse here → ETL isn't dead, but the way it runs is changing. Michael Dobson explains how streaming ETL combines continuous transformations, Apache Kafka, and Apache Flink to deliver current, governed data to AI agents. Learn why real-time data pipelines can overcome batch delays while preserving familiar ETL practices. 00:00 – See Why AI Agents Need Current Data 00:34 – Connect AI Agents to Multiple Data Sources 01:05 – Understand Batch ETL and Its Limitations 01:30 – Compare ETL vs. ELT Data Pipelines 02:12 – See Why Streaming ETL Is Making a Comeback 02:59 – Understand Streamhouse Architecture 03:23 – Capture and Transport Events with CDC & Kafka 04:30 – Transform and Govern Streaming Data 06:36 – Build Continuous ETL with Apache Flink SQL 08:18 – Deliver Trusted Real-Time Data to AI Agents AI news moves fast. Si",
+      "thumbnail": "https://i2.ytimg.com/vi/uvnB5U1Iego/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=uvnB5U1Iego",
+      "publishedAt": "2026-12-22T12:00:23+00:00"
+    },
     {
       "id": "2esNdX4-djY",
       "category": "ai",
@@ -276,18 +288,6 @@
       "thumbnail": "https://i1.ytimg.com/vi/PG61RxSb-Sk/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=PG61RxSb-Sk",
       "publishedAt": "2026-12-14T21:03:59+00:00"
-    },
-    {
-      "id": "AFCkfNi4eHQ",
-      "category": "cyber",
-      "source": "John Hammond",
-      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
-      "title": "Malware Packaging Explained",
-      "description": "There's more than one way to bring the tools you need with you. A look at an interesting approach to packaging and concealing a malware payload. Full video:",
-      "summary": "There's more than one way to bring the tools you need with you. A look at an interesting approach to packaging and concealing a malware payload. Full video:",
-      "thumbnail": "https://i2.ytimg.com/vi/AFCkfNi4eHQ/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=AFCkfNi4eHQ",
-      "publishedAt": "2026-12-14T18:55:25+00:00"
     }
   ]
 }
