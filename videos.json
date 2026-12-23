@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-22T13:56:42+00:00",
+  "updatedAt": "2026-12-23T13:42:40+00:00",
   "videos": [
+    {
+      "id": "g51aR_1GHM0",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "VIP passports exposed, DoorDash hacked and NemesIIS spreads",
+      "description": "Visit Security Intelligence podcast page to get more AI content → If world leaders' passports aren't safe, how's yours doing? This week on Security Intelligence, Nikki Robinson, Giacomo Casoni and Curtis Pitts join host Patrick Austin to break down three cyber",
+      "summary": "Visit Security Intelligence podcast page to get more AI content → If world leaders' passports aren't safe, how's yours doing? This week on Security Intelligence, Nikki Robinson, Giacomo Casoni and Curtis Pitts join host Patrick Austin to break down three cybersecurity stories and what they mean for defenders. First, attackers are tearing through unpatched web servers using NemesIIS, a critical flaw in Microsoft's ASP.NET. Huntress has already counted more than 3,000 affected servers. The attacks are loud and easy to spot, so why are they so hard to contain? Then, a researcher finds his way into the passport and border control systems of six countries, where he could view travel records and even alter visas. His tools? Well-known web bugs and no AI. It's a lesson in getting the basics right, and in what can go wrong when an AI assistant ha",
+      "thumbnail": "https://i4.ytimg.com/vi/g51aR_1GHM0/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=g51aR_1GHM0",
+      "publishedAt": "2026-12-23T10:17:53+00:00"
+    },
     {
       "id": "uvnB5U1Iego",
       "category": "ai",
@@ -276,18 +288,6 @@
       "thumbnail": "https://i4.ytimg.com/vi/K-ZKr2Icgfg/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=K-ZKr2Icgfg",
       "publishedAt": "2026-12-15T12:00:27+00:00"
-    },
-    {
-      "id": "PG61RxSb-Sk",
-      "category": "ai",
-      "source": "Google DeepMind",
-      "channelUrl": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "title": "Behind the scenes of Dear Upstairs Neighbors",
-      "description": "Explore the creative process behind an animated film created by Pixar and DreamWorks alums, an Academy award-winner and AI researchers at Google DeepMind. ___ Keep an eye on socials for more information on Dear Upstairs Neighbor. Subscribe to our channel Find ",
-      "summary": "Explore the creative process behind an animated film created by Pixar and DreamWorks alums, an Academy award-winner and AI researchers at Google DeepMind. ___ Keep an eye on socials for more information on Dear Upstairs Neighbor. Subscribe to our channel Find us on X Follow us on Instagram Add us on LinkedIn",
-      "thumbnail": "https://i1.ytimg.com/vi/PG61RxSb-Sk/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=PG61RxSb-Sk",
-      "publishedAt": "2026-12-14T21:03:59+00:00"
     }
   ]
 }
