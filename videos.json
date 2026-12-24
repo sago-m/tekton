@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-23T13:42:40+00:00",
+  "updatedAt": "2026-12-24T13:48:01+00:00",
   "videos": [
+    {
+      "id": "TDVSP1ragTA",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "What Drives AI Costs? From Model Size to AI Agents",
+      "description": "Learn more about AI TCO & Usage here → What really drives the cost of AI? Martin Keen explains how model training, inference, latency, traffic, data, and infrastructure affect AI costs. Learn why chatbots, batch workloads, and AI agents have different cost dri",
+      "summary": "Learn more about AI TCO & Usage here → What really drives the cost of AI? Martin Keen explains how model training, inference, latency, traffic, data, and infrastructure affect AI costs. Learn why chatbots, batch workloads, and AI agents have different cost drivers, and why cost per completed task matters more than token pricing alone. 00:00 – What Actually Drives the Cost of AI? 00:32 – Compare AI Build Costs vs. Run Costs 01:00 – Understand Model Training Costs 01:31 – Break Down AI Inference, Latency & Traffic Costs 02:30 – Add Data and Infrastructure to AI Costs 03:16 – See How Workloads Change AI Cost Drivers 03:27 – Understand Real-Time Chatbot Costs 04:32 – Compare Batch AI Processing Costs 05:18 – See Why AI Agents Have Different Costs 06:25 – Compare Cost per Token vs. Cost per Task 07:12 – Include Engineering, Tools & Governance",
+      "thumbnail": "https://i1.ytimg.com/vi/TDVSP1ragTA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=TDVSP1ragTA",
+      "publishedAt": "2026-12-24T12:00:12+00:00"
+    },
+    {
+      "id": "P0qu8KeqbFY",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "Your Data Storage Problem",
+      "description": "Why are companies storing personal information they don't even need for their services? This short explores a critical question in modern cybersecurity: if you're going to collect data, you must protect it—but the better option might be not collecting it at al",
+      "summary": "Why are companies storing personal information they don't even need for their services? This short explores a critical question in modern cybersecurity: if you're going to collect data, you must protect it—but the better option might be not collecting it at all. Learn why local device storage empowers users and reduces organizational risk, and why trust in data protection is at an all-time low. Discover practical approaches to data minimization and privacy-first design. --------------------------------------------------------------------------------------------------------- Find us on YouTube: 🔵 IBM Technology: 🔵 IBM: 🔵 IBM Developer:",
+      "thumbnail": "https://i1.ytimg.com/vi/P0qu8KeqbFY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=P0qu8KeqbFY",
+      "publishedAt": "2026-12-23T17:00:05+00:00"
+    },
     {
       "id": "g51aR_1GHM0",
       "category": "ai",
@@ -264,30 +288,6 @@
       "thumbnail": "https://i4.ytimg.com/vi/WL6ADemWSUM/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=WL6ADemWSUM",
       "publishedAt": "2026-12-16T09:30:03+00:00"
-    },
-    {
-      "id": "7xRooahzm-8",
-      "category": "ai",
-      "source": "Google DeepMind",
-      "channelUrl": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "title": "Making a track with Mathame and Lyria 4",
-      "description": "We invited electronic duo Mathame (Matteo and Amedeo), local session musicians, a creative technologist, and a research engineer to Milan for a creative session using Lyria 4. With no rigid goal other than seeing what they could build together, they started fr",
-      "summary": "We invited electronic duo Mathame (Matteo and Amedeo), local session musicians, a creative technologist, and a research engineer to Milan for a creative session using Lyria 4. With no rigid goal other than seeing what they could build together, they started from rough fragments—a hummed phone melody and a lyric or two—moving back and forth between live instruments, vocals, and the model. Along the way, they worked with stems, reshaped melodies on the fly, swapped genres, and pushed the track in new directions as the day unfolded. Lyria 4 is built to give musicians deeper studio control while staying approachable for anyone exploring an idea. It is developed responsibly to support human creativity, with copyright and recitation safeguards, SynthID watermarking for transparency, and ongoing collaboration with the music community. Learn more",
-      "thumbnail": "https://i4.ytimg.com/vi/7xRooahzm-8/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=7xRooahzm-8",
-      "publishedAt": "2026-12-15T17:57:04+00:00"
-    },
-    {
-      "id": "K-ZKr2Icgfg",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "What Is AI Existential Risk? Can Today’s Safeguards Address It?",
-      "description": "Learn more about AI Safety here → What happens when advanced AI starts behaving in ways we didn’t intend? Martin Keen explores five existential AI risks, from misalignment and recursive self-improvement to deceptive alignment. Learn which safeguards researcher",
-      "summary": "Learn more about AI Safety here → What happens when advanced AI starts behaving in ways we didn’t intend? Martin Keen explores five existential AI risks, from misalignment and recursive self-improvement to deceptive alignment. Learn which safeguards researchers are exploring and where the gaps remain. 00:00 – What Is AI Existential Risk? 00:54 – Risk 1: AI Misalignment & Specification Gaming 03:32 – Safeguard 1: AI Interpretability 04:24 – Risk 2: Recursive Self-Improvement 06:20 – Safeguard 2: Capability Thresholds 06:50 – Risk 3: Deceptive Alignment 07:58 – Safeguard 3: Chain-of-Thought Monitoring 08:58 – Risk 4: Instrumental Convergence & Corrigibility 10:36 – Risk 5: Gradual Disempowerment & Human Oversight 12:54 – Can Today’s AI Safeguards Address These Risks? AI news moves fast. Sign up for a monthly newsletter for AI updates from I",
-      "thumbnail": "https://i4.ytimg.com/vi/K-ZKr2Icgfg/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=K-ZKr2Icgfg",
-      "publishedAt": "2026-12-15T12:00:27+00:00"
     }
   ]
 }
