@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-24T13:48:01+00:00",
+  "updatedAt": "2026-12-25T13:41:14+00:00",
   "videos": [
+    {
+      "id": "HZSI0NxhhFY",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "Humans aren't out of the loop yet: 4 AI predictions for 2027",
+      "description": "Visit Mixture of Experts podcast page to get more AI content → What will we trust AI to do in 2027 that we don't today? This week on Mixture of Experts, guest host Aili McConnon is joined by Jessica Nahulan, Deepa Krishnan and Judith Aquino to make their AI pr",
+      "summary": "Visit Mixture of Experts podcast page to get more AI content → What will we trust AI to do in 2027 that we don't today? This week on Mixture of Experts, guest host Aili McConnon is joined by Jessica Nahulan, Deepa Krishnan and Judith Aquino to make their AI predictions for 2027. First, Jessica predicts shoppers will start letting AI agents complete their purchases. But who's responsible when an order goes wrong? Next, drawing on what she's seeing in Georgia, Deepa discusses what the data center boom means for the communities hosting them. Then, Judith shares her predictions for recursive self-improvement, particularly in math and coding. The panel considers how to keep AI from getting really good at doing something wrong. Finally, as we start building our own AI teammates, will we find ourselves with less work or simply more work to revie",
+      "thumbnail": "https://i1.ytimg.com/vi/HZSI0NxhhFY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=HZSI0NxhhFY",
+      "publishedAt": "2026-12-25T09:30:28+00:00"
+    },
     {
       "id": "TDVSP1ragTA",
       "category": "ai",
@@ -276,18 +288,6 @@
       "thumbnail": "https://i4.ytimg.com/vi/gDcIGyv1BKI/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=gDcIGyv1BKI",
       "publishedAt": "2026-12-16T10:28:33+00:00"
-    },
-    {
-      "id": "WL6ADemWSUM",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "Will AI invent the next ransomware? An IBM dark web analyst weighs in",
-      "description": "Visit Security Intelligence podcast page to get more AI content → Why would an attacker go after your most secure system when your supplier is easier to reach? On this holiday special of Security Intelligence, Sophie Cunningham, Dark Web Analyst at IBM X-Force",
-      "summary": "Visit Security Intelligence podcast page to get more AI content → Why would an attacker go after your most secure system when your supplier is easier to reach? On this holiday special of Security Intelligence, Sophie Cunningham, Dark Web Analyst at IBM X-Force, joins host Patrick Lucas Austin to look back at 2026 and ahead to 2027. First, Sophie revisits the trends that defined the year: npm supply chain compromises, AI agents with more reach than guardrails and a wave of AI-discovered vulnerabilities she calls the “patchpocalypse.” When there are more patches than hours, what gets fixed first? Then, the conversation turns to 2027, from deepfakes that make old phishing red flags useless to why the basics still matter when attackers have AI. Plus, Sophie shares why she thinks defenders deserve more credit than they get. All that and more o",
-      "thumbnail": "https://i4.ytimg.com/vi/WL6ADemWSUM/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=WL6ADemWSUM",
-      "publishedAt": "2026-12-16T09:30:03+00:00"
     }
   ]
 }
