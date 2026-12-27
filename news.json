@@ -1,39 +1,78 @@
 {
-  "date": "2026-12-26",
-  "dailyStatement": "Explore what AI can unlock, and learn how to use it responsibly.",
-  "updatedAt": "2026-12-26T12:57:33+00:00",
-  "stories": [
-    {
-      "id": "e2f7fc1710f01712",
-      "category": "cyber",
-      "label": "CYBERSECURITY",
-      "time": "08:47 UTC",
-      "publishedAt": "2026-12-26T08:47:44+00:00",
-      "source": "The Hacker News",
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "description": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain p",
-      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led",
-      "detail": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led",
-      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheMNP5LewRTk4Xo0fvRFyiThkCXcvLZelq8rsqFeC6dgBneXbYqmjkgaC1IS0dnIJ0xYAP542TZjkxNkMNzKqd10OwYySQUhAhJf66QYeCQLFHiNgJaCmBEN0p1ip8l6iAneSmauYCeePZiW954DGn-uNe_fZDNyTOOUQfa4yPRCestTfv9y9UMEBSnLJw/s1600/nexi.jpg",
-      "featured": true
-    },
-    {
-      "id": "ae7e46dbea821d3f",
-      "category": "cyber",
-      "label": "CYBERSECURITY",
-      "time": "06:46 UTC",
-      "publishedAt": "2026-12-26T06:46:11+00:00",
-      "source": "The Hacker News",
-      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-      "description": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10",
-      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
-      "detail": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
-      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTelDWq9y4przbxE0Hw7powLII86BiEoAtNCkhy7eNEZ3VjeVB3tXHrSL98glQ3miIvvv8jyXM6mU9EMTrMmpKYBZLXXkrDjKeySOlBIC-dtabKtXGJVNdLoBgWfMTJKPT0sp99WICESP1d87anpzH8P33eRgzVA77yz_-T-L597YBLGX94T1kk8j2_w4J/s1600/1000132634.png"
-    }
-  ],
+  "date": "2026-12-27",
+  "dailyStatement": "Confidence grows when you keep learning about the tools around you.",
+  "updatedAt": "2026-12-27T13:10:17+00:00",
+  "stories": [],
   "archive": {
+    "2026-12-26": [
+      {
+        "id": "d83bcec0872da022",
+        "category": "cyber",
+        "label": "CYBERSECURITY",
+        "time": "16:49 UTC",
+        "publishedAt": "2026-12-26T16:49:38+00:00",
+        "source": "BleepingComputer",
+        "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+        "description": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+        "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+        "detail": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+      },
+      {
+        "id": "a5074d175fa4fdbc",
+        "category": "cyber",
+        "label": "CYBERSECURITY",
+        "time": "15:32 UTC",
+        "publishedAt": "2026-12-26T15:32:34+00:00",
+        "source": "BleepingComputer",
+        "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+        "description": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+        "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+        "detail": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+      },
+      {
+        "id": "d2c15a6e4daa0fc9",
+        "category": "cyber",
+        "label": "CYBERSECURITY",
+        "time": "14:31 UTC",
+        "publishedAt": "2026-12-26T14:31:40+00:00",
+        "source": "BleepingComputer",
+        "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+        "description": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+        "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+        "detail": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+        "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/"
+      },
+      {
+        "id": "e2f7fc1710f01712",
+        "category": "cyber",
+        "label": "CYBERSECURITY",
+        "time": "08:47 UTC",
+        "publishedAt": "2026-12-26T08:47:44+00:00",
+        "source": "The Hacker News",
+        "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+        "description": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain p",
+        "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led",
+        "detail": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led",
+        "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheMNP5LewRTk4Xo0fvRFyiThkCXcvLZelq8rsqFeC6dgBneXbYqmjkgaC1IS0dnIJ0xYAP542TZjkxNkMNzKqd10OwYySQUhAhJf66QYeCQLFHiNgJaCmBEN0p1ip8l6iAneSmauYCeePZiW954DGn-uNe_fZDNyTOOUQfa4yPRCestTfv9y9UMEBSnLJw/s1600/nexi.jpg"
+      },
+      {
+        "id": "ae7e46dbea821d3f",
+        "category": "cyber",
+        "label": "CYBERSECURITY",
+        "time": "06:46 UTC",
+        "publishedAt": "2026-12-26T06:46:11+00:00",
+        "source": "The Hacker News",
+        "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+        "description": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10",
+        "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
+        "detail": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
+        "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTelDWq9y4przbxE0Hw7powLII86BiEoAtNCkhy7eNEZ3VjeVB3tXHrSL98glQ3miIvvv8jyXM6mU9EMTrMmpKYBZLXXkrDjKeySOlBIC-dtabKtXGJVNdLoBgWfMTJKPT0sp99WICESP1d87anpzH8P33eRgzVA77yz_-T-L597YBLGX94T1kk8j2_w4J/s1600/1000132634.png"
+      }
+    ],
     "2026-12-25": [
       {
         "id": "b1b86a7fbec937cb",
