@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-26T12:57:28+00:00",
+  "updatedAt": "2026-12-27T13:10:13+00:00",
   "videos": [
+    {
+      "id": "AM5A4yig7UY",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "How Does Medallion Architecture Deliver Real-Time Data to AI Agents?",
+      "description": "Learn more about Medallion Architecture here → AI agents can act in milliseconds and still make decisions using stale data. Shelby Fink explains how Medallion Architecture refines data through Bronze, Silver, and Gold, and why scheduled pipelines can delay tha",
+      "summary": "Learn more about Medallion Architecture here → AI agents can act in milliseconds and still make decisions using stale data. Shelby Fink explains how Medallion Architecture refines data through Bronze, Silver, and Gold, and why scheduled pipelines can delay that process. Learn how streaming data, continuous refinement, and governance help deliver current, trusted information to real-time AI agents. 00:00 – Why AI Agents Need Real-Time Medallion Data 00:42 – Understand How Agentic AI Changes Data Requirements 01:27 – Explain Bronze, Silver & Gold Data Layers 02:13 – Find Delays in Scheduled Medallion Pipelines 02:41 – See Why Stale Data Creates AI Agent Problems 03:18 – Follow a Real-Time Fraud Detection Example 04:30 – Separate Medallion Architecture from Batch Delays 04:49 – Understand Streamhouse Architecture 05:20 – Build the 5 Pillars",
+      "thumbnail": "https://i2.ytimg.com/vi/AM5A4yig7UY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=AM5A4yig7UY",
+      "publishedAt": "2026-12-27T12:00:07+00:00"
+    },
     {
       "id": "HZSI0NxhhFY",
       "category": "ai",
@@ -276,18 +288,6 @@
       "thumbnail": "https://i4.ytimg.com/vi/kqsnjxIbCTg/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
       "publishedAt": "2026-12-16T12:05:24+00:00"
-    },
-    {
-      "id": "gDcIGyv1BKI",
-      "category": "ai",
-      "source": "Google DeepMind",
-      "channelUrl": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "title": "Proving passive 3D quantum memory with Gemini 4 and Lean",
-      "description": "Quantum computers are incredibly sensitive, spending 99.9% of their time correcting errors. A \"passive\" quantum memory, capable of storing fragile quantum bits (qubits) as reliably as a conventional hard drive stores classical bits, has been a dream in the fie",
-      "summary": "Quantum computers are incredibly sensitive, spending 99.9% of their time correcting errors. A \"passive\" quantum memory, capable of storing fragile quantum bits (qubits) as reliably as a conventional hard drive stores classical bits, has been a dream in the field since the early days. In just six weeks, Stanford physicist and visiting Google DeepMind researcher Professor Patrick Hayden used Gemini models in Google Antigravity to complete the final piece of the puzzle. Building on recent breakthroughs in the community, Professor Hayden established perturbative stability and formally verified that passive 3D quantum memory is mathematically possible. Read the blog post: ___ Subscribe to our channel Find us on X Follow us on Instagram Add us on LinkedIn:",
-      "thumbnail": "https://i4.ytimg.com/vi/gDcIGyv1BKI/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=gDcIGyv1BKI",
-      "publishedAt": "2026-12-16T10:28:33+00:00"
     }
   ]
 }
