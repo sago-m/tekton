@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-28T16:31:37+00:00",
+  "updatedAt": "2026-12-29T14:57:58+00:00",
   "videos": [
+    {
+      "id": "Z3rvGt5TVTM",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "AI APIs vs. Self Hosted AI: Which Should You Use?",
+      "description": "Learn more about choosing between AI APIs & Self-Hosted AI here → Should you use an AI API or host the model yourself? Prachi Modi compares hosted AI APIs and self-hosted models across cost, data privacy, customization, observability, and infrastructure. Learn",
+      "summary": "Learn more about choosing between AI APIs & Self-Hosted AI here → Should you use an AI API or host the model yourself? Prachi Modi compares hosted AI APIs and self-hosted models across cost, data privacy, customization, observability, and infrastructure. Learn when managed services, self-hosting, or hybrid AI deployment make sense and how each affects control over your AI systems. 00:00 – Choose Between AI APIs and Self-Hosted Models 00:13 – See How Hosted AI APIs Work 00:52 – Understand Data Privacy and Residency Concerns 01:07 – Explore Self-Hosted AI Models 01:22 – Customize Models for Specific Workloads 01:40 – Gain Observability with Self-Hosted AI 02:05 – Understand the Operational Cost of Self-Hosting 02:41 – Compare API Pricing vs. Self-Hosting Costs 03:08 – Combine Hosted and Self-Hosted AI Models 03:47 – Balance Convenience, Con",
+      "thumbnail": "https://i3.ytimg.com/vi/Z3rvGt5TVTM/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Z3rvGt5TVTM",
+      "publishedAt": "2026-12-29T12:00:25+00:00"
+    },
+    {
+      "id": "VShPYu3RlI4",
+      "category": "cyber",
+      "source": "John Hammond",
+      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
+      "title": "Stripe Turned C2",
+      "description": "Malware using the real Stripe API for command and control. There's no sketchy attacker domain in the network traffic, only encrypted requests to api.stripe.com. Research credit to Assaf Morag and the team at Flare. Full video:",
+      "summary": "Malware using the real Stripe API for command and control. There's no sketchy attacker domain in the network traffic, only encrypted requests to api.stripe.com. Research credit to Assaf Morag and the team at Flare. Full video:",
+      "thumbnail": "https://i3.ytimg.com/vi/VShPYu3RlI4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=VShPYu3RlI4",
+      "publishedAt": "2026-12-28T17:40:30+00:00"
+    },
     {
       "id": "Yw-A3DE1V0w",
       "category": "ai",
@@ -264,30 +288,6 @@
       "thumbnail": "https://i3.ytimg.com/vi/Nw1gbMhA894/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Nw1gbMhA894",
       "publishedAt": "2026-12-16T17:00:27+00:00"
-    },
-    {
-      "id": "UOmlck8Q148",
-      "category": "cyber",
-      "source": "John Hammond",
-      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
-      "title": "AI Copilot is Leaking Data",
-      "description": "Take the OpenText Cybersecurity Backup Gap Assessment here → Learn Cybersecurity and more with Just Hacking Training: See what else I'm up to with: ℹ️ Resources: See what cybersecurity events are happening: Learn how to code with CodeCrafters: Host your own VP",
-      "summary": "Take the OpenText Cybersecurity Backup Gap Assessment here → Learn Cybersecurity and more with Just Hacking Training: See what else I'm up to with: ℹ️ Resources: See what cybersecurity events are happening: Learn how to code with CodeCrafters: Host your own VPN with OpenVPN: Get Blue Team Training and SOC Analyst Certifications with CyberDefenders:",
-      "thumbnail": "https://i2.ytimg.com/vi/UOmlck8Q148/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=UOmlck8Q148",
-      "publishedAt": "2026-12-16T14:00:39+00:00"
-    },
-    {
-      "id": "1Wr-ofTIT8s",
-      "category": "cyber",
-      "source": "John Hammond",
-      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
-      "title": "NemesIIS added to CISA KEV live on stream",
-      "description": "Learn Cybersecurity and more with Just Hacking Training: See what else I'm up to with: ℹ️ Resources: See what cybersecurity events are happening: Learn how to code with CodeCrafters: Host your own VPN with OpenVPN: Get Blue Team Training and SOC Analyst Certif",
-      "summary": "Learn Cybersecurity and more with Just Hacking Training: See what else I'm up to with: ℹ️ Resources: See what cybersecurity events are happening: Learn how to code with CodeCrafters: Host your own VPN with OpenVPN: Get Blue Team Training and SOC Analyst Certifications with CyberDefenders:",
-      "thumbnail": "https://i2.ytimg.com/vi/1Wr-ofTIT8s/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=1Wr-ofTIT8s",
-      "publishedAt": "2026-12-16T13:42:49+00:00"
     }
   ]
 }
