@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-29T14:57:58+00:00",
+  "updatedAt": "2026-12-30T14:14:53+00:00",
   "videos": [
+    {
+      "id": "4PhI4smC4pw",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "Can AI fix the security problems it creates? IBM's Jeff Crume checks his crystal ball",
+      "description": "Visit Security Intelligence podcast page to get more AI content → We've spent decades making AI smarter. Will 2027 be the year we teach it how to behave? This week on Security Intelligence, IBM Distinguished Engineer Jeff Crume joins host Patrick Austin for a ",
+      "summary": "Visit Security Intelligence podcast page to get more AI content → We've spent decades making AI smarter. Will 2027 be the year we teach it how to behave? This week on Security Intelligence, IBM Distinguished Engineer Jeff Crume joins host Patrick Austin for a year-end special looking back at 2026 and ahead to what 2027 holds for defenders. First, the bad news: Cybercrime is increasingly operating like a business, rogue AI agents are misbehaving and the time it takes to detect a data breach has barely budged in a decade. Then, the good news: AI is uncovering vulnerabilities that have gone unnoticed for decades, and Jeff makes the case for using AI to keep other AI agents in check. Finally, Jeff pulls out his crystal ball and explains why the patch apocalypse might not last forever, whether breach costs will continue to climb and what defen",
+      "thumbnail": "https://i1.ytimg.com/vi/4PhI4smC4pw/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=4PhI4smC4pw",
+      "publishedAt": "2026-12-30T09:30:37+00:00"
+    },
+    {
+      "id": "jCSgEBL_Ev0",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "When AI Gets Really Good at Doing the Wrong Thing",
+      "description": "AI loops can make systems smarter and more effective, but what happens when AI becomes exceptionally good at doing the wrong thing? As AI systems become more autonomous, human oversight and guardrails are essential to keeping them on track. Discover why buildi",
+      "summary": "AI loops can make systems smarter and more effective, but what happens when AI becomes exceptionally good at doing the wrong thing? As AI systems become more autonomous, human oversight and guardrails are essential to keeping them on track. Discover why building better AI isn't just about improving performance, but also ensuring AI delivers the right results, the right way. AI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → AI was used in the creation of the transcript and metadata for this video. --------------------------------------------------------------------------------------------------------- Find us on YouTube: 🔵 IBM Technology: 🔵 IBM: 🔵 IBM Developer:",
+      "thumbnail": "https://i3.ytimg.com/vi/jCSgEBL_Ev0/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=jCSgEBL_Ev0",
+      "publishedAt": "2026-12-29T17:00:37+00:00"
+    },
     {
       "id": "Z3rvGt5TVTM",
       "category": "ai",
@@ -264,30 +288,6 @@
       "thumbnail": "https://i3.ytimg.com/vi/Z7rI-vjfLvo/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Z7rI-vjfLvo",
       "publishedAt": "2026-12-16T19:50:07+00:00"
-    },
-    {
-      "id": "a22ukUDFHgY",
-      "category": "ai",
-      "source": "Google DeepMind",
-      "channelUrl": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "title": "Edit stems & extend tracks | How to with Lyria 4 (Ep. 2)",
-      "description": "Learn how to edit stems, extend arrangements, and in-paint audio in Lyria 4 without destroying your mix. In Episode 2 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate how to isolate specific stem elements and ma",
-      "summary": "Learn how to edit stems, extend arrangements, and in-paint audio in Lyria 4 without destroying your mix. In Episode 2 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate how to isolate specific stem elements and make precise, targeted changes—giving creatives granular control over individual song layers while keeping the rest of the production intact. We built Lyria 4 to give musicians deeper studio control while keeping the workflow approachable for anyone testing an idea. Lyria is developed responsibly to support rather than replace human creativity, backed by copyright and recitation safeguards, SynthID watermarking for transparency, and ongoing collaboration with the music community. Learn more on Try it for yourself at or start building in Missed episode 1? Watch now for an intro to Lyria",
-      "thumbnail": "https://i2.ytimg.com/vi/a22ukUDFHgY/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=a22ukUDFHgY",
-      "publishedAt": "2026-12-16T18:15:50+00:00"
-    },
-    {
-      "id": "Nw1gbMhA894",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "AI-Powered Phishing Explained",
-      "description": "AI is making phishing attacks harder to spot. Learn why humans remain the weakest link and how AI changes everything about cybersecurity threats. AI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → AI was used in the creation of the ",
-      "summary": "AI is making phishing attacks harder to spot. Learn why humans remain the weakest link and how AI changes everything about cybersecurity threats. AI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → AI was used in the creation of the transcript and metadata for this video. --------------------------------------------------------------------------------------------------------- Find us on YouTube: 🔵 IBM Technology: 🔵 IBM: 🔵 IBM Developer:",
-      "thumbnail": "https://i3.ytimg.com/vi/Nw1gbMhA894/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Nw1gbMhA894",
-      "publishedAt": "2026-12-16T17:00:27+00:00"
     }
   ]
 }
