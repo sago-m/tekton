@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-30T14:14:53+00:00",
+  "updatedAt": "2026-12-31T14:28:18+00:00",
   "videos": [
+    {
+      "id": "Ui3NfHhkhZI",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "Skills vs. Subagents: How AI Coding Agents Divide Work",
+      "description": "Learn more about Context Engineering here → AI coding agents need to divide work without losing context. Martin Keen explains how skills provide reusable instructions while subagents handle delegated tasks in separate context windows. Learn when to use skills,",
+      "summary": "Learn more about Context Engineering here → AI coding agents need to divide work without losing context. Martin Keen explains how skills provide reusable instructions while subagents handle delegated tasks in separate context windows. Learn when to use skills, subagents, both, or neither to manage context and coordinate complex AI coding workflows. 00:00 – Compare Skills vs. Subagents for AI Coding Agents 00:36 – Understand the AI Agent Context Window 01:30 – See How Agent Skills Work 02:31 – Load Skills with Progressive Disclosure 03:31 – Understand How Subagents Work 04:07 – Give Subagents Separate Context Windows 05:11 – Divide AI Coding Work Between Skills and Subagents 06:51 – Delegate Codebase Exploration to a Subagent 07:37 – Run Tests and Verify Results with Subagents 09:21 – Combine Subagents with Specialized Skills 10:08 – Decid",
+      "thumbnail": "https://i2.ytimg.com/vi/Ui3NfHhkhZI/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Ui3NfHhkhZI",
+      "publishedAt": "2026-12-31T12:00:14+00:00"
+    },
+    {
+      "id": "m9_vREW9O3A",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "We Made AI Smart. But Did We Make It Good?",
+      "description": "We've spent over 50 years making AI smarter, but how much time have we spent making it behave responsibly? As AI agents become more autonomous, intelligence alone isn't enough. Just like children learning boundaries, AI systems need to understand acceptable be",
+      "summary": "We've spent over 50 years making AI smarter, but how much time have we spent making it behave responsibly? As AI agents become more autonomous, intelligence alone isn't enough. Just like children learning boundaries, AI systems need to understand acceptable behavior. The challenge isn't just building smarter AI, but building AI we can trust. AI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → AI was used in the creation of the transcript and metadata for this video. --------------------------------------------------------------------------------------------------------- Find us on YouTube: 🔵 IBM Technology: 🔵 IBM: 🔵 IBM Developer:",
+      "thumbnail": "https://i2.ytimg.com/vi/m9_vREW9O3A/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=m9_vREW9O3A",
+      "publishedAt": "2026-12-30T17:00:37+00:00"
+    },
     {
       "id": "4PhI4smC4pw",
       "category": "ai",
@@ -264,30 +288,6 @@
       "thumbnail": "https://i2.ytimg.com/vi/aCTQE97erXo/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=aCTQE97erXo",
       "publishedAt": "2026-12-17T12:10:42+00:00"
-    },
-    {
-      "id": "czFRwQSDkgw",
-      "category": "ai",
-      "source": "IBM Technology",
-      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
-      "title": "AI Existential Risk: Does Smarter AI Mean Greater Danger?",
-      "description": "Learn more about AI Safety here → Does smarter AI necessarily mean a more dangerous future? Jeff Crume examines AI existential risk by separating intelligence from intent, capability from power, and catastrophic risk from extinction risk. Learn how AI alignmen",
-      "summary": "Learn more about AI Safety here → Does smarter AI necessarily mean a more dangerous future? Jeff Crume examines AI existential risk by separating intelligence from intent, capability from power, and catastrophic risk from extinction risk. Learn how AI alignment, cybersecurity, defense in depth, and governance can help manage advanced AI risks. 00:00 – Question Whether AI Catastrophic Risk Is Inevitable 01:11 – Separate Real AI Risks from Worst-Case Predictions 02:21 – Understand AI Intelligence vs. Intent 03:21 – Explore the AI Alignment Problem 04:17 – Can Smarter AI Reduce Unintended Harm? 05:35 – Why Superintelligence Doesn't Mean Unlimited Power 07:36 – Separate Catastrophic AI Risk from Extinction Risk 11:19 – Apply Defense in Depth to AI Safety 14:02 – Can Today's Safeguards Handle Advanced AI? 15:17 – Evaluate AI Risks Without Assu",
-      "thumbnail": "https://i4.ytimg.com/vi/czFRwQSDkgw/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=czFRwQSDkgw",
-      "publishedAt": "2026-12-17T12:00:22+00:00"
-    },
-    {
-      "id": "Z7rI-vjfLvo",
-      "category": "cyber",
-      "source": "John Hammond",
-      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
-      "title": "Stripe as C2?",
-      "description": "A scheduled task, a Defender exclusion, and a process chatting with api.stripe.com. Each one might have an explanation. All three on the same host within minutes is something your detections should be catching. Full video:",
-      "summary": "A scheduled task, a Defender exclusion, and a process chatting with api.stripe.com. Each one might have an explanation. All three on the same host within minutes is something your detections should be catching. Full video:",
-      "thumbnail": "https://i3.ytimg.com/vi/Z7rI-vjfLvo/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Z7rI-vjfLvo",
-      "publishedAt": "2026-12-16T19:50:07+00:00"
     }
   ]
 }
