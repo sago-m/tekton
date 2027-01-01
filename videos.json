@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-31T14:28:18+00:00",
+  "updatedAt": "2027-01-01T14:54:47+00:00",
   "videos": [
+    {
+      "id": "6M6NGnJP1WA",
+      "category": "ai",
+      "source": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ",
+      "title": "Inside AI's black box: The year in interpretability",
+      "description": "Visit Mixture of Experts podcast page to get more AI content → This week on Mixture of Experts, host David Zax is joined by Martin Keen for a special episode on the year in mechanistic interpretability, the science of looking inside AI models. First, they cove",
+      "summary": "Visit Mixture of Experts podcast page to get more AI content → This week on Mixture of Experts, host David Zax is joined by Martin Keen for a special episode on the year in mechanistic interpretability, the science of looking inside AI models. First, they cover the basics: what a model is made of, why models are grown rather than programmed and why a single neuron can respond to both a cat's face and a car. Next, they examine why understanding how models work matters for AI safety. Then, they revisit the year's research, from Anthropic's efforts to keep models in their intended roles to the discovery of a hidden scratch pad that may help models plan ahead. Finally, new research from Goodfire challenges a longstanding assumption about how AI models store information. Have researchers been making interpretability more complicated than it ne",
+      "thumbnail": "https://i3.ytimg.com/vi/6M6NGnJP1WA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=6M6NGnJP1WA",
+      "publishedAt": "2027-01-01T09:30:02+00:00"
+    },
+    {
+      "id": "asvCQSIO1xU",
+      "category": "cyber",
+      "source": "John Hammond",
+      "channelUrl": "https://www.youtube.com/channel/UCVeW9qkBjo3zosnqUbG7CFw",
+      "title": "Hunting Seed Phrases",
+      "description": "This is a short piece of a longer video on CrocoRat, a ClickFix infection that goes looking for crypto wallets and recovery phrases. You can see the whole thing here: Research from Flare.",
+      "summary": "This is a short piece of a longer video on CrocoRat, a ClickFix infection that goes looking for crypto wallets and recovery phrases. You can see the whole thing here: Research from Flare.",
+      "thumbnail": "https://i2.ytimg.com/vi/asvCQSIO1xU/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=asvCQSIO1xU",
+      "publishedAt": "2026-12-31T18:00:38+00:00"
+    },
     {
       "id": "Ui3NfHhkhZI",
       "category": "ai",
@@ -264,30 +288,6 @@
       "thumbnail": "https://i3.ytimg.com/vi/bjT93NoS_ZA/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=bjT93NoS_ZA",
       "publishedAt": "2026-12-17T19:07:00+00:00"
-    },
-    {
-      "id": "l3FJZzTTXl0",
-      "category": "ai",
-      "source": "Google DeepMind",
-      "channelUrl": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "title": "A look back at AI in 2026 with Hannah Fry",
-      "description": "That’s a wrap! 2026 has been a landmark year for AI research—from understanding the human brain and forecasting extreme weather to exploring how models reason and what a post-AGI world may look like. In this special year-in-review episode of Google DeepMind: T",
-      "summary": "That’s a wrap! 2026 has been a landmark year for AI research—from understanding the human brain and forecasting extreme weather to exploring how models reason and what a post-AGI world may look like. In this special year-in-review episode of Google DeepMind: The Podcast, Professor Hannah Fry revisits standout moments and conversations across Google DeepMind to look back at how AI and science have reshaped what’s possible. In this episode, Hannah revisits conversations with: • Koray Kavukcuoglu on recursive self-improvement, agentic research loops, and building the next generation of Gemini • Neel Nanda on reading a model's chain of thought—and why that visibility may be fragile in future systems • Zoubin Ghahramani on continual learning and the concept of uncertainty • Kim Stachenfeld and Maria Eckstein on neuroscience and whether an algo",
-      "thumbnail": "https://i1.ytimg.com/vi/l3FJZzTTXl0/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
-      "publishedAt": "2026-12-17T18:00:28+00:00"
-    },
-    {
-      "id": "aCTQE97erXo",
-      "category": "ai",
-      "source": "Google DeepMind",
-      "channelUrl": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
-      "title": "Swap genres & restyle tracks | How to with Lyria 4 (Ep.3)",
-      "description": "Learn how to swap genres, restyle arrangements, and transform tracks in Lyria 4 while preserving core musical ideas. In Episode 3 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate restyling by turning a track int",
-      "summary": "Learn how to swap genres, restyle arrangements, and transform tracks in Lyria 4 while preserving core musical ideas. In Episode 3 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate restyling by turning a track into early 2000s Jungle and a classical arrangement—showing how to extract new stems or reimagine older projects even without original working files. We built Lyria 4 to give musicians deeper studio control while keeping the workflow approachable for anyone testing an idea. Lyria is developed responsibly to support rather than replace human creativity, backed by copyright and recitation safeguards, SynthID watermarking for transparency, and ongoing collaboration with the music community. Learn more on Try it for yourself at or start building in Missed episode 1 and 2? Watch now for an i",
-      "thumbnail": "https://i2.ytimg.com/vi/aCTQE97erXo/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=aCTQE97erXo",
-      "publishedAt": "2026-12-17T12:10:42+00:00"
     }
   ]
 }
